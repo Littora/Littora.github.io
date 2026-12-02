@@ -1,0 +1,172 @@
+hero:
+  title: あなたを形づくる、
+  accent: 人生の節目に。
+  description: 重要な成果、ターニングポイント、ライフイベントを記録します。オプションの AI で言葉を洗練し、美しいプレゼンテーションを選択し、戻ってくる価値のあるコレクションを構築します。
+  note: アカウントは必要ありません。コレクションはデバイス上に残ります。
+examples:
+  graduation:
+    title: 私の卒業
+    date: 6月 18, 2026
+    datetime: '2026-06-18'
+    category: 個人の成長
+    image: "/assets/became/became-horizon.svg"
+    description: 3年間学び、夜遅くまで、そして着実に働きました。今日、私は卒業しました。ここに至るまでの努力を誇りに思います。
+  career:
+    title: 私のキャリアの新たな章
+    date: 4月 7, 2026
+    datetime: '2026-04-07'
+    category: キャリア
+    image: "/assets/became/became-ascent.svg"
+    description: 私は何年も努力してきた役割に足を踏み入れました。新たな責任、そして自分がどこまで到達したかについての有意義な認識。
+  marathon:
+    title: 初めてのマラソン
+    date: 10月 20, 2025
+    datetime: '2025-10-20'
+    category: 個人の成長
+    image: "/assets/became/became-horizon.svg"
+    description: 半年間の継続的なトレーニングの後、私は初めてのマラソンを完走しました。ゴールラインを越えたことは個人的に大きな成果であり、何か月も努力してきた目標の達成を意味しました。
+presentations:
+- id: gallery
+  name: ギャラリー
+  description: 印象的なタイトルとイメージ主導の表紙。実績に独自のスペースを与えます。
+- id: editorial
+  name: 社説
+  description: 検討された日付、見出し、説明。自分の言葉を主導しましょう。
+- id: postcard
+  name: ポストカード
+  description: 美しくフレームに収められた画像と個人的なキャプション。共有できるマイルストーン。
+faqs:
+- question: Became には何が含まれますか?
+  answer: '重要な成果、転機、ライフイベント: 卒業、キャリアの節目、人間関係、有意義な経験、または方向性を変える決断。永続的な記録に値するものを選択してください。'
+- question: AIを使用する必要がありますか?
+  answer: いいえ。プレゼンテーションは自分で作成、編集、保存、選択できます。独自の写真を追加したり、デザインされた表紙を維持したり、オプションの AI 改良やイラストを選択したりできます。
+- question: Became はオフラインでも使用できますか?
+  answer: 手動録画、保存したコレクション、プレゼンテーションの選択はオフラインでも機能します。 AI の生成と App Store の購入または復元にはインターネット接続が必要です。
+- question: 私の記録はどこにありますか。
+  answer: あなたのレコードと写真は、あなたのデバイス上のアプリにとどまり、そのデバイスのバックアップに含まれています. あなたはまた、Becameのバックアップをエクスポートしてインポートすることができます
+    設定. Becameは、アカウントを必要としませんし、クラウドコレクションの同期を提供します。
+- question: どのデバイスと言語がサポートされていますか?
+  answer: Became は、iOS 17 以降の iPhone 用に設計されています。このアプリは、英語、ドイツ語、フランス語、イタリア語、日本語、韓国語、ノルウェー語ブークモール語をサポートしています。
+download_modal:
+  title: Became はほぼ準備が整いました。
+  body: Became は App Store レビューのために提出されています。承認後、ここからダウンロードできるようになります。すぐにもう一度ご確認ください。
+  close: 分かりました
+ui:
+  became_home: "← Became ホーム"
+  became_is_being_submitted_for_app_store_review_downloads_will_ope: Became は App
+    Store レビューのために提出されています。承認後、ダウンロードがここで開きます。サポートが必要な場合は、電子メールで問い合わせてください
+  your_personal_milestone_collection: あなたの個人的なマイルストーンコレクション
+  meet_became: Became の紹介
+  illustrative_examples_of_recorded_milestones: 記録されたマイルストーンの実例
+  worth: 価値
+  remembering: 思い出して
+  illustrative_milestone_previews: マイルストーンの図解プレビュー。
+  some_things_deserve: 価値のあるものもあります
+  a_lasting_record: 永続的な記録だ
+  personal_growth: 個人の成長
+  career: キャリア
+  relationships: 人間関係
+  experiences: 体験談
+  life_events: ライフイベント
+  from_a_few_words_to_a_lasting_record: いくつかの言葉から永続的な記録まで
+  simple_to_record: 簡単に記録できます。
+  meaningful_to_return_to: 戻ってくることに意味がある。
+  bring_the_significance_became_helps_you_give_it_shape: 重要性をもたらします。 Became はそれを形にするのに役立ちます。
+  example_event_notes: イベントノートの例
+  event_notes: イベントメモ
+  finished_my_first_marathon: 初めてのマラソンを完走しました。
+  six_months_of_training: 6ヶ月間のトレーニング。
+  proud_i_kept_going: 続けられたことを誇りに思います。
+  oct_20_2025: 10 月 20, 2025
+  start_in_your_own_words: 自分の言葉で始めましょう。
+  describe_the_event_choose_a_date_and_add_a_category_a_few_details: イベントについて説明し、日付を選択し、カテゴリを追加します。始めるには、いくつかの詳細を説明するだけで十分です。
+  optional_ai_refinement: オプションの AI 改良
+  after_six_months_of_consistent_training_i_completed_my_first_mara: "「6カ月間の一貫したトレーニングの後、最初のマラソンを完走しました」。"
+  illustrative_refinement_always_editable: イラストの改良 · いつでも編集可能
+  give_the_details_their_due: 詳細を明らかにしてください。
+  refine_your_description_and_create_an_illustration_with_ai_or_kee: 説明を洗練して AI でイラストを作成するか、自分の言葉や写真を保存します。あなたが決めてください。
+  my_first_marathon: 初めてのマラソン
+  milestone_saved: マイルストーンが保存されました
+  make_it_yours_keep_it: それをあなたのものにしてください。そのままにしておいてください。
+  choose_a_presentation_review_the_title_and_description_and_save_b: プレゼンテーションを選択し、タイトルと説明を確認して保存します。美しい記​​録をあなたがコントロールしながら。
+  a_milestone_deserves_a_considered_design: マイルストーンには熟慮された設計が必要です
+  the_same_achievement: 同じ成績です。
+  your_way_to_keep_it: それを維持するためのあなたの方法。
+  image_led_editorial_or_beautifully_framed_three_presentations_to_: 画像主導、エディトリアル、または美しく構成されたもの。マイルストーンの重要性に応じた
+    3 つのプレゼンテーション。
+  choose_a_milestone_presentation: マイルストーンプレゼンテーションを選択する
+  all_three_styles_are_included_change_the_presentation_whenever_yo: 3 つのスタイルがすべて含まれています。いつでもプレゼンテーションを変更できます。
+  interactive_illustration_of_the_app_s_card_styles: アプリのカード スタイルのインタラクティブなイラスト。
+  illustrative_collection_preview: イラスト集のプレビュー
+  my_milestones: 私のマイルストーン
+  your_progress_preserved: あなたの進歩、保存された
+  jun: ジュン
+  my_graduation: 私の卒業
+  apr: 4月
+  a_new_chapter_in_my_career: 私のキャリアの新たな章
+  on_this_day: この日は
+  a_milestone_worth_revisiting: 再訪する価値のあるマイルストーン。
+  illustrative_collection_and_anniversary_preview: イラスト集とアニバーサリープレビュー。
+  keep_the_perspective_you_ve_earned: これまで得た視点を維持する
+  look_back: 振り返ってみてください。
+  see_how_far_you_ve_come: どこまで到達したかを確認してください。
+  a_collection_of_significant_events_easy_to_browse_and_beautiful_t: 重要なイベントのコレクション。閲覧しやすく、再訪するのに最適です。
+  find_what_matters: 重要なことを見つけてください。
+  search_your_records_browse_by_category_or_return_to_your_favorite: 記録を検索したり、カテゴリ別に参照したり、お気に入りに戻ったりできます。
+  let_anniversaries_bring_you_back: 記念日を思い出させてください。
+  revisit_a_milestone_on_the_date_it_happened: それが起こった日のマイルストーンを再確認します。
+  share_what_you_choose: あなたが選んだものを共有してください。
+  share_the_description_or_a_beautifully_rendered_milestone_card: 説明や美しくレンダリングされたマイルストーン
+    カードを共有します。
+  personal_by_design: 個性的なデザイン
+  your_records_your_device: レコードもデバイスも
+  no_account_or_social_feed_your_milestones_and_photos_stay_in_your: アカウントもソーシャルフィードもありません。マイルストーンと写真はローカル
+    コレクションに保存され、必要なときにバックアップをエクスポートおよびインポートできます。
+  ai_is_your_choice_generation_sends_your_description_and_selected_: AI はあなたの選択です。生成は、同意後に説明と選択したスタイルを
+    AI サービスに送信します。インポートされた写真はアップロードされません。
+  begin_freely_create_more_with_premium: 自由に始めましょう。 Premium でさらに作成します。
+  room_for_every_milestone: あらゆるマイルストーンに対応できるスペース。
+  start_with_your_first: 最初から始めましょう
+  finished_milestones_premium_gives_you_unlimited_milestones_with_f: 完成したマイルストーン.Premiumは、書き込み、写真、および起動プレゼンテーションを完全にサポートし、無制限のマイルストーンを提供します。
+  became_free: Became · 無料
+  a_thoughtful_place_to_begin: 思慮深い出発点。
+  finished_milestones_in_total: 完成したマイルストーンは
+  full_manual_writing_and_your_own_photos_for_the_first: 最初は完全な手書きと自分の写真
+  milestones: マイルストーン
+  all_launch_presentations_for_the_first: すべての最初の発表プレゼンテーション
+  ai_text_generations_or_refinements_one_time_gift: AI テキストの生成または改良 — 1 回限りのギフト
+  ai_illustrations_one_time_gift: AIイラスト — 1回限りのギフト
+  always_revisit_edit_use_basic_sharing_and_export_existing_milesto: 常に既存のマイルストーンを再確認、編集、基本的な共有を使用、エクスポートします
+  became_premium: Became Premium
+  more_possibilities_for_what_s_next: 次の可能性が広がります。
+  unlimited_finished_milestones: 無制限の完了マイルストーン
+  full_support_for_manual_writing_and_your_own_photos: 手書きや自分の写真も完全サポート
+  all_launch_presentations: すべての発表プレゼンテーション
+  ai_text_generations_or_refinements_each_month: 毎月の AI テキストの生成または改良
+  ai_illustrations_each_month: 毎月のAIイラスト
+  monthly_or_yearly_subscription_in_the_app: アプリ内の月次または年次のサブスクリプション
+  free_milestone_and_ai_allowances_are_one_time_totals_text_and_ill: 無料のマイルストーンと AI
+    の許容量は 1 回限りの合計です。文字とイラストの使用料は別途となります。失敗した AI リクエストはカウントされません。未使用の毎月の AI 枠は繰り越されません。サブスクリプションの価格と条件はアプリに表示されます。
+  a_few_things_to_know: 知っておくべきいくつかのこと
+  made_clear: 明らかにした。
+  you_made_it_happen: あなたはそれを実現させた。
+  make_a_record_of_it: それを記録してください。
+  start_your_collection_of_milestones_with_became: Became からマイルストーンのコレクションを始めましょう。
+  download_became_on_the_app_store: App Store で Became をダウンロード
+  download_became_for_iphone: iPhone 用の Became をダウンロード
+  how_it_works: 仕組み
+  designs: デザイン
+  explore_became: Became を探索する
+  became_information: Became情報
+  a_milestone_recorded: マイルストーンが記録されました。
+interaction:
+  became_is_being_submitted_for_app_store_review_please_check_back_: Became は App
+    Store レビューのために提出されています。すぐにもう一度ご確認ください。
+structured_features:
+- 重要なマイルストーンの記録
+- オプションの AI テキスト調整とイラスト
+- ギャラリー、エディトリアル、ポストカードのプレゼンテーション
+- ローカルのコレクション、検索、お気に入り
+- 記念日の再舗装
+- 画像とテキストの共有
+- バックアップのエクスポートとインポート

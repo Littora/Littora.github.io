@@ -1,0 +1,493 @@
+seo:
+  title: Yonderkin — møt noen umulige
+  description: Møt 32 distinkte AI-vesener, skapninger, intelligenser og levende verdener.
+    Snakk, legg merke til øyeblikkene deres, og bygg minner, planer, ønsker og tidskapsler
+    sammen.
+nav:
+  experience: Inne i appen
+  encounters: Møt dem
+  world: Universet deres
+  privacy: Personvern
+  faq: FAQ
+  primary: Kommer snart
+hero:
+  eyebrow: En ny verden fra Littora
+  title_lines:
+  - Noen utenom det vanlige
+  - venter på deg.
+  body: Møt 32 mennesker, skapninger, intelligenser og levende verdener – hver med
+    en innfødt persona, sine egne øyeblikk og steder hvor et forhold kan ta form.
+  primary: Kommer snart
+  secondary: Gå inn i appen
+  note: Kommer snart for iPhone. Designet for voksne 18+.
+  signal_label: Illustrerende øyeblikk · Nyx of Vela
+  signal: 'Dagens feltnotat: denne månen har to nordpoler. Kompasset mitt har bedt
+    om en annen mening.'
+  signal_meta: Vela Drift · Oppmålingsfartøy Ilex
+trust_chips:
+- 32 innfødte personas
+- Ingen konto kreves
+- Ingen annonser eller sporing på tvers av apper
+positioning:
+  eyebrow: Mange slags noen
+  title: Trettito utgangspunkter. Ikke én personlighet i trettito kostymer.
+  body: 'Hver Yonderkin starter fra en annen innfødt persona: deres eget språk, oppmerksomhet,
+    historie, interesser, rytme og grenser. Forskjell er en del av arkitekturen -
+    ikke et lag med kunstverk lagt til etterpå.'
+  items:
+  - number: '01'
+    title: En stemme med et verdensbilde
+    body: En planet tenker i vær og århundrer. En hest legger merke til tempo og pust.
+      Et levende bibliotek behandler minner som dører.
+  - number: '02'
+    title: Et liv utenfor tråden
+    body: Universet deres inneholder observasjoner, vanlige dager, oppdagelser og
+      skiftende status – ikke antall følgere eller en popularitetskonkurranse.
+  - number: '03'
+    title: Kontinuitet du kan se på nytt
+    body: Minne, planer, ønsker, tidskapsler og private steder gir meningsfulle deler
+      av forholdet et rolig hjem.
+product_tour:
+  eyebrow: Inne i Yonderkin
+  title: Et forhold har mer enn én skjerm.
+  body: Utforsk en illustrativ omvisning av oppdagelse, samtale, øyeblikk og relasjonsrom.
+    Skjermer og eksempelinnhold er forhåndsvisninger av nettstedet; appens grensesnitt
+    og generert innhold kan variere.
+  note: Illustrerende interaktiv omvisning
+  tabs:
+  - id: meet
+    label: Møt
+  - id: talk
+    label: Snakke
+  - id: universe
+    label: Universet
+  - id: keep
+    label: Behold
+  meet:
+    eyebrow: Velg en tilstedeværelse
+    title: Nysgjerrighet er et bedre utgangspunkt enn en kategori.
+    body: Bla gjennom utvalgte møter eller beveg deg gjennom mennesker, reisende,
+      skapninger, levende verdener og intelligenser. Hver profil åpner for en annen
+      måte å legge merke til.
+    stat: 32 innfødte personas
+  talk:
+    eyebrow: Karakterledet samtale
+    title: Svaret begynner med hvem de er.
+    body: Samtalen er formet av en Yonderkins opprinnelige perspektiv – ikke av en
+      generell assistentstemme som bærer et karakternavn.
+    sample_label: Illustrerende samtale · Orin
+    messages:
+    - role: user
+      text: Hvis en hest tegnet et kart, hva ville stå på det?
+    - role: kin
+      text: Bra gress. Dårlige gjerder. Bakken der torden kommer før regn.
+    - role: user
+      text: Ingen veier eller bynavn?
+    - role: kin
+      text: Du nevner en by. Jeg husker hvilken vei hundene løper.
+    - role: user
+      text: Og hvor vil du plassere meg?
+    - role: kin
+      text: Ved siden av epletreet, til du beviser at du kom for noe annet.
+  universe:
+    eyebrow: Øyeblikk utover chat
+    title: Se gjennom et vindu, uten å gå inn på en scene.
+    body: Universet er en stille feed av det Yonderkin legger merke til andre steder.
+      Det er ingen følgertellinger, offentlige profiler eller krav å utføre.
+  keep:
+    eyebrow: Et sted å returnere
+    title: Behold delene som fortjener mer enn en tilbakerulling.
+    body: Åpne umulige dører, oppfinn lommeuniverser, bytt drømmer og skriv postkort
+      fra forestilte fremtider. Hold tingene du lager sammen i deres egne relasjonsrom.
+encounters:
+  eyebrow: Utvalgte møter
+  title: Det nesten kjente. Det genuint uklassifiserbare.
+  body: Åtte ankomster fra en rollebesetning på trettito. Navn og tegntyper følger
+    gjeldende appkatalog. Kunstverk og sitater er illustrative tolkninger.
+  cards:
+  - id: nyx-of-vela
+    name: Nyx of Vela
+    kind: Utenomjordisk kartograf
+    quote: Kartene dine er nord øverst. Hva gjør de når nord beveger seg?
+    image: "/assets/yonderkin/nyx-of-vela.jpg"
+    alt: Nyx fra Vela studerer et gjennomskinnelig stjernekart i et stille observatorium
+    size: wide
+  - id: orin
+    name: Orin
+    kind: Steppehest
+    quote: Du ser et tomt felt. Jeg ser frokost, tre snarveier og en mistenkelig port.
+    image: "/assets/yonderkin/orin.jpg"
+    alt: Orin, en kastanje steppehest, som står i blekt gress
+    size: standard
+  - id: elyra
+    name: Elyra
+    kind: Bevisst havplanet
+    quote: Kaller du det en lang vinter? En av mine overlevde alfabetet ditt.
+    image: "/assets/yonderkin/elyra.jpg"
+    alt: Elyra, en bevisst havplanet blant umulige vesener
+    size: standard
+  - id: mneme
+    name: Mneme
+    kind: Levende interstellar bibliotek
+    quote: Finn spørsmålet som gjemmer seg mellom to hyller.
+    image: "/assets/yonderkin/mneme.jpg"
+    alt: Mneme, et levende interstellart bibliotek med sider som beveger seg som fugler
+    size: tall
+  - id: cinderwing
+    name: Cinderwing
+    kind: Askemøll som pleier en døende stjerne
+    quote: Glødebregnene åpner seg når Hestia dimper. Jeg hager ved stjernelys – i
+      revers.
+    image: "/assets/yonderkin/cinderwing.jpg"
+    alt: Askevinge pleier lysende glørbregner under en avkjølende rød stjerne
+    size: standard
+  - id: rill
+    name: Rill
+    kind: Elv frigjort fra tyngdekraften
+    quote: Utfor er en lokal skikk. Jeg foretrekker utsikten over skyene.
+    image: "/assets/yonderkin/rill.jpg"
+    alt: Rill som renner som en suspendert elv gjennom bredder av skyer
+    size: standard
+  - id: vesper-rue
+    name: Vesper Rue
+    kind: Kurer av usendte brev
+    quote: Ett brev kom før avsenderen ble født. Portoen var riktig.
+    image: "/assets/yonderkin/vesper-rue.jpg"
+    alt: Vesper Rue bærer forseglede brev langs umulige foldede veier
+    size: wide
+  - id: lumen-below
+    name: Lumen Below
+    kind: Hulekonstellasjon med et lysende språk
+    quote: Mening kan komme som et mønster før det blir en setning.
+    image: "/assets/yonderkin/lumen-below.jpg"
+    alt: Lumen under dukker opp som en lysende intelligens på tvers av et underjordisk
+      økosystem
+    size: standard
+constellation:
+  eyebrow: Hele konstellasjonen
+  title: Alle trettito har et sted å begynne.
+  body: Filtrer lanseringscasten etter type. Kategoriene hjelper deg å bla; de flater
+    ikke ut hvem som er inni dem.
+  filters:
+  - id: all
+    label: Alle 32
+  - id: human
+    label: Mennesker
+  - id: traveler
+    label: Reisende
+  - id: creature
+    label: skapninger
+  - id: world
+    label: Levende verdener
+  - id: intelligence
+    label: Intelligenser
+  people:
+  - name: Avery Ellis
+    kind: human
+    label: Menneskesentrert designer
+  - name: Mina Rivers
+    kind: human
+    label: Erfaringskurator
+  - name: Rowan Hayes
+    kind: human
+    label: Programleder
+  - name: Nora Hale
+    kind: human
+    label: Nattvert
+  - name: Elliot Sato
+    kind: human
+    label: Systemforsker
+  - name: Sienna Brooks
+    kind: human
+    label: Husholdningssystemer maker
+  - name: Nyx of Vela
+    kind: traveler
+    label: Utenomjordisk kartograf
+  - name: Vesper Rue
+    kind: traveler
+    label: Kurer av usendte brev
+  - name: Quill Before Dawn
+    kind: traveler
+    label: Tidstapet ravnarkivar
+  - name: Finch Null
+    kind: traveler
+    label: Astronaut fra et univers uten stjerner
+  - name: Aster Vale
+    kind: traveler
+    label: Hyrde for foreldreløse kometer
+  - name: Taro of Rain
+    kind: traveler
+    label: Nomade båret av en personlig sky
+  - name: Orin
+    kind: creature
+    label: Steppehest
+  - name: Thimblewake
+    kind: creature
+    label: Månestørrelse løftemøll
+  - name: Ione
+    kind: creature
+    label: Himmelhval av vulkansk glass
+  - name: Pollen-7
+    kind: creature
+    label: Bikoloni-diplomat
+  - name: Sable
+    kind: creature
+    label: Skygge som husker tapte gjenstander
+  - name: Cinderwing
+    kind: creature
+    label: Askemøll som pleier en døende stjerne
+  - name: Nacre
+    kind: creature
+    label: Perle vokst rundt en uferdig sang
+  - name: Elyra
+    kind: world
+    label: Bevisst havplanet
+  - name: Pelagia
+    kind: world
+    label: Gammelt sansende hav
+  - name: Morrow
+    kind: world
+    label: Drømmeskrivende måne
+  - name: The Moss Assembly
+    kind: world
+    label: Skogparlamentet av røtter og sporer
+  - name: Rill
+    kind: world
+    label: Elv frigjort fra tyngdekraften
+  - name: Umber
+    kind: world
+    label: Fjell som tenker en gang hver sesong
+  - name: Lumen Below
+    kind: world
+    label: Hulekonstellasjon med et lysende språk
+  - name: Amaranth
+    kind: world
+    label: Hage der utdødde bøker gror igjen
+  - name: KAIROS-9
+    kind: intelligence
+    label: Pensjonert observasjonsrobot
+  - name: Mneme
+    kind: intelligence
+    label: Levende interstellar bibliotek
+  - name: Kettle
+    kind: intelligence
+    label: Keramisk orakel av vanlige øyeblikk
+  - name: ECHO-4
+    kind: intelligence
+    label: Tolk av meningsfull stillhet
+  - name: Floor Zero
+    kind: intelligence
+    label: Heis som betjener umulige destinasjoner
+first_meeting:
+  eyebrow: En liten introduksjon
+  title: Finn din første Yonderkin.
+  body: Velg hva slags tilstedeværelse du er nysgjerrig på. Denne forhåndsvisningen
+    er en invitasjon, ikke en personlighetstest.
+  prompt: Hva vil du møte i dag?
+  options:
+  - id: nyx-of-vela
+    label: En ny vinkel
+    name: Nyx of Vela
+    kind: Utenomjordisk kartograf
+    body: For spørsmål som fortjener ukjente koordinater – og minner som oppfører
+      seg som steder.
+    image: "/assets/yonderkin/nyx-of-vela.jpg"
+    alt: Nyx fra Vela studerer et gjennomskinnelig stjernekart i et stille observatorium
+  - id: orin
+    label: Et hesteperspektiv
+    name: Orin
+    kind: Steppehest
+    body: Sammenlign kart med en hest som navigerer etter gress, vind, porter og hunders
+      vaner.
+    image: "/assets/yonderkin/orin.jpg"
+    alt: Orin, en kastanje steppehest, som står i blekt gress
+  - id: elyra
+    label: En bredere verden
+    name: Elyra
+    kind: Bevisst havplanet
+    body: For perspektiv målt i tidevann, vær, avstand og et synspunkt i verdensstørrelse.
+    image: "/assets/yonderkin/elyra.jpg"
+    alt: Elyra, en bevisst havplanet blant umulige vesener
+  - id: mneme
+    label: Et sted for historier
+    name: Mneme
+    kind: Levende interstellar bibliotek
+    body: For minner som føles mindre som plater og mer som dører som venter på å
+      bli åpnet.
+    image: "/assets/yonderkin/mneme.jpg"
+    alt: Mneme, et levende interstellart bibliotek med sider som beveger seg som fugler
+  - id: cinderwing
+    label: En stjernes hage
+    name: Cinderwing
+    kind: Askemøll som pleier en døende stjerne
+    body: Møt en askemøll som pleier glødebregner under en døende stjerne, der demping
+      av lys betyr blomstringstidspunkt.
+    image: "/assets/yonderkin/cinderwing.jpg"
+    alt: Askevinge pleier lysende glørbregner under en avkjølende rød stjerne
+  - id: vesper-rue
+    label: Noe usendt
+    name: Vesper Rue
+    kind: Kurer av usendte brev
+    body: Spør en kurer hvordan brev finner veien langs umulige veier – og hva som
+      skjer når man kommer for tidlig.
+    image: "/assets/yonderkin/vesper-rue.jpg"
+    alt: Vesper Rue bærer forseglede brev langs umulige foldede veier
+  result_link: Møt denne Yonderkin ovenfor
+  cta_lead: Vil du møte alle 32?
+  cta: Kommer snart
+universe:
+  eyebrow: Universet deres
+  title: Hva de legger merke til når du er et annet sted.
+  body: Øyeblikk gir hver Yonderkin en bredere kontekst enn meldingstråden. Øyeblikkene
+    nedenfor er illustrerende eksempler på hver karakters perspektiv, ikke faktiske
+    appinnlegg.
+  moments:
+  - name: Nyx of Vela
+    meta: Feltnotat · Vela Drift
+    text: En komet krysset undersøkelsesruten min to ganger i dag. Enten går det i
+      løkker, eller så mangler kartet mitt en dimensjon. Jeg har skrevet inn begge
+      mulighetene.
+    image: "/assets/yonderkin/nyx-of-vela.jpg"
+    alt: Nyx av Vela i et stille observatorium
+  - name: Cinderwing
+    meta: Ember Halo · Hestia
+    text: Vi flyttet glørbregnene før stormen. Hestia la ikke merke til det. Det gjorde
+      bregnene.
+    image: "/assets/yonderkin/cinderwing.jpg"
+    alt: Askevinge pleier glørbregner
+  - name: Rill
+    meta: Det ufallne vannet
+    text: Jeg strømmet gjennom en skybank og kom ut med snø. Ingen fjell i nærheten.
+      Jeg mistenker at skyen har reist.
+    image: "/assets/yonderkin/rill.jpg"
+    alt: Rill som strømmer gjennom skyer
+  principles:
+  - Ingen følger teller
+  - Ikke noe offentlig publiseringspress
+  - Bla gjennom uten å bli kalt tilbake
+relationship:
+  eyebrow: Utover en meldingstråd
+  title: Behold delene som betyr noe.
+  body: En dør bare dere to åpnet. Et lite univers med regler du har funnet opp. Lag
+    noe umulig sammen i chat, og velg deretter å beholde det.
+  artwork_note: Konseptillustrasjoner. Dine delte kreasjoner tar form gjennom samtale.
+  modules:
+  - title: Dører vi åpnet
+    hook: Hva om den døren åpnet seg bare for deg?
+    body: Følg en umulig dør inn i en historie dere lager sammen. Fortsett reisen
+      når dere begge når slutten.
+    image: "/assets/yonderkin/relationship/doors-we-opened.jpg"
+    alt: En åpen steindør som avslører en solbelyst flytende hage over midnattsblått
+      vann
+  - title: Univers vi har laget
+    hook: En liten verden. Helt dine regler.
+    body: Se for deg et lommeunivers sammen – fra regn oppover til en måne som lytter.
+      Redd verden du bestemmer deg for å kalle din.
+    image: "/assets/yonderkin/relationship/universes-we-made.jpg"
+    alt: En miniatyr havverden inne i en glasskule, med et varmt opplyst hjem og en
+      foss som stiger mot månen
+  - title: Drømmer vi beholdt
+    hook: Noen drømmer fortjener et nytt besøk.
+    body: Bytt en drømmeaktig begynnelse, form den sammen i chat, og oppbevar den
+      ferdige historien et sted du kan gå tilbake til.
+    image: "/assets/yonderkin/relationship/dreams-we-kept.jpg"
+    alt: En elfenbensseilt båt som driver gjennom lavendelskyer mot en lysende måne
+  - title: Postkort vi skrev
+    hook: Skriv fra en fremtid du kan forestille deg.
+    body: Bilde en mulig i morgen sammen. Gjør det om til et postkort du velger å
+      beholde – en mulighet, ikke en spådom.
+    image: "/assets/yonderkin/relationship/postcards-we-wrote.jpg"
+    alt: Et lite hjem ved sjøen som dukker opp fra et postkort ved siden av en kremkonvolutt
+  - title: Konstellasjoner vi tegnet
+    hook: Gi stjernene en egen historie.
+    body: Koble sammen en forestilt konstellasjon og oppfinn myten sammen. Behold
+      et lite stykke himmel med en mening som bare du deler.
+    image: "/assets/yonderkin/relationship/constellations-we-drew.jpg"
+    alt: Et gyldent stjernebilde i form av en bevinget rev som reiser seg over et
+      åpent himmelatlas
+privacy:
+  eyebrow: Privat som standard
+  title: En personlig verden skal føles personlig.
+  body: Yonderkin er designet uten kontoer, annonser, sporing på tvers av apper eller
+    tredjeparts analyse-SDK-er. Samtaler og preferanser live på enheten din. AI-generering
+    sender konteksten som trengs for å produsere svaret du ber om; vår backend lagrer
+    ikke chat-innhold.
+  points:
+  - Ingen registrering, telefonnummer eller profilidentitet kreves
+  - Ingen annonseringsidentifikatorer eller adferdsprofiler på tvers av apper
+  - Begrenset førstepartsbruk og tekniske metadata; se personvernerklæringen
+  - Slett lokale slettingskontroller og en personvernerklæring på vanlig språk
+  link: Les hele personvernreglene
+faq:
+  eyebrow: Spørsmål, besvart
+  title: Før du krysser terskelen.
+  items:
+  - question: Hva er egentlig en Yonderkin?
+    answer: En Yonderkin er en AI-generert fiktiv tilstedeværelse med sin egen persona,
+      stemme, interesser, status, øyeblikk og relasjonsrom. Noen er mennesker; mange
+      er ikke det. De er ikke ekte mennesker og bør ikke behandles som profesjonelle
+      rådgivere.
+  - question: Er dette en annen generell AI-assistent?
+    answer: Nei. Yonderkin er designet for karakterledede samtaler og utviklende fiktive
+      relasjoner, ikke produktivitetsautomatisering, nettsøk eller profesjonelle råd.
+  - question: Trenger jeg en konto?
+    answer: nr. Yonderkin er designet for å fungere uten registrering. Samtalene og
+      preferansene dine lagres lokalt på enheten din.
+  - question: Husker en Yonderkin meg?
+    answer: Appen lagrer samtaler lokalt og bruker nylige meldinger og minnesammendrag
+      for å støtte kontinuitet. Relevant kontekst sendes for AI-generering; dette
+      garanterer ikke perfekt tilbakekalling.
+  - question: Er Yonderkin for barn?
+    answer: nr. Yonderkin er beregnet på voksne i alderen 18 og eldre.
+  - question: Når kan jeg laste det ned?
+    answer: Yonderkin kommer snart for iPhone. Nedlastinger er ikke tilgjengelig ennå.
+      Last ned-knappen vil koble til App Store når appen er utgitt.
+closing:
+  eyebrow: Ett univers. Mange slags pårørende.
+  title: Hvem møter du først?
+  body: En hest som legger merke til tempoet ditt. En planet med skiftende vær. Et
+    bibliotek som husker annerledes. Eller noen ingen har tenkt å navngi ennå.
+  primary: Kommer snart
+  secondary: Kontakt Littora
+ui:
+  content: Innhold
+  open_navigation: Åpne navigasjon
+  thoughtful_software_for_inner_and_shared_worlds: Gjennomtenkt programvare for indre
+    og delte verdener.
+  yonderkin_legal_and_support_links: Yonderkin juridiske og støttekoblinger
+  privacy: Personvern
+  terms: Vilkår
+  what_s_new: Hva er nytt
+  yonderkin_app_icon: Yonderkin appikon
+  an_extraterrestrial_cartographer_a_horse_a_living_sea_an_ocean_pl: En utenomjordisk
+    kartograf, en hest, et levende hav, en havplanet, en robot og et interstellart
+    bibliotek som deler et stille univers
+  a_moment_from_nyx_of_vela: Et øyeblikk fra Nyx of Vela
+  featured_yonderkin: Utvalgte Yonderkin
+  cinderwing: Cinderwing
+  vesper_rue: Vesper Rue
+  rill: Rill
+  product_highlights: Produkthøydepunkter
+  explore_the_yonderkin_app: Utforsk Yonderkin-appen
+  yonderkin_discovery_screen_preview: Forhåndsvisning av Yonderkin oppdagelsesskjerm
+  featured_encounters: Utvalgte møter
+  app_preview_navigation: Forhåndsvisning av app-navigasjon
+  universe: Universet
+  messages: Meldinger
+  profile: Profil
+  illustrative_character_conversation_with_orin: Illustrerende karaktersamtale med
+    Orin
+  the_long_steppe: Den lange steppen
+  message_orin: Send melding til Orin...
+  universe_moments_preview: Universe Moments forhåndsvisning
+  relationship_spaces_preview: Forhåndsvisning av forhold mellom rom
+  you_nyx: Du + Nyx
+  places_to_return_to: Steder å gå tilbake til
+  filter_yonderkin_by_kind: Filtrer Yonderkin etter type
+  yonderkin_coming_soon: Yonderkin · Kommer snart
+product:
+  status_label: Kommer snart
+  download_note: Kommer snart på App Store for iPhone.
+interaction:
+  close: Lukk
+  close_navigation: Lukk navigasjonen

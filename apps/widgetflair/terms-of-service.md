@@ -1,6 +1,7 @@
 ---
-layout: widgetflair
+layout: widgetflair-document
 lang: en-US
+widgetflair_subpage: terms-of-service
 title: "WidgetFlair Terms of Service"
 description: "The official terms-of-service page for WidgetFlair."
 permalink: /apps/widgetflair/terms-of-service/
@@ -10,102 +11,80 @@ sitemap: false
 
 # WidgetFlair Terms of Service
 
-These Terms of Service ("**Terms**") govern your use of the WidgetFlair iOS application and its widgets (the "**Service**"). "**We**," "**us**" and "**our**" refer to the operator of WidgetFlair.
+Effective date: 2026-12-02
 
-By downloading or using the Service, you agree to these Terms. If you do not agree, do not use the Service. Our [Privacy Policy](https://littora.art/apps/widgetflair/privacy-policy/) explains how information is handled.
+These Terms govern WidgetFlair and the associated services described below (the **Service**), provided by **YOUGEN NAN** (**we**, **us**, **our**). You must agree to these Terms to use the Service. If you do not agree, do not use it.
 
-## 1) Eligibility
+Contact: [littoraart@gmail.com](mailto:littoraart@gmail.com)
 
-You must be legally able to agree to these Terms, or have a parent or legal guardian agree where required. You may use the Service only where lawful and available.
+## 1. Eligibility and service scope
 
-## 2) The Service
+You must be legally able to agree to these Terms, or have a parent or legal guardian agree where required. You may use the Service only where lawful and in accordance with the applicable marketplace rules.
 
-WidgetFlair lets you create, customize and save widgets for your Home Screen and compatible Lock Screen placements, including clocks, dates, notes, personal tracking and decorative designs. You can also share images of your designs.
+The software licence supplied with the App through the device marketplace governs your licence to the software. These Terms supplement that licence and do not replace it or override its usage rules. Our [Privacy Policy](https://littora.art/apps/widgetflair/privacy-policy/) explains information handling. Accepting these Terms does not replace any separate consent required by privacy law.
 
-- No WidgetFlair account is required.
-- Browsing designs, editing, local saving and using saved widgets work offline. Loading subscription prices, purchases, restoration and some subscription verification require a connection to Apple; iCloud-only photos must first be downloaded.
-- Your widget library is stored on your device. WidgetFlair does not provide its own cloud sync or online recovery.
-- Widget sizes, appearance and interaction depend on the design, your device and iOS support.
+WidgetFlair lets you create, customise, save and display widgets, including clocks, dates, notes, personal progress and decorative designs. You can export images of your designs. Available sizes and interactions depend on the design, device and operating system.
 
-## 3) Free access and WidgetFlair Premium
+Browsing, editing, saving and using widgets work offline. Marketplace transactions and current product information require a connection. A photo held only in your system photo cloud must first download. Your library is local. Restoring a purchase restores eligible paid access, rather than recovering or transferring your saved widgets.
 
-WidgetFlair includes free widget designs, identified in the app. All designs can be previewed and personalized before purchase.
+### Free access and Premium
 
-WidgetFlair Premium lets you create and customize all Premium widget designs. Monthly and yearly plans provide the same access. New Premium designs made available in app updates can be created and used during an active subscription; no particular release schedule is promised. Each plan's features, limits, price and billing period are described in the app before purchase and form part of the subscription offer. Changes affecting a paid subscription remain subject to applicable law.
+The App identifies its free and Premium designs. You can preview and personalise every design before deciding to subscribe. Monthly and yearly Premium subscriptions provide the same access to create and save Premium designs. Paid access begins after purchase verification. An active subscription is needed to save a new Premium widget. Saved widgets remain usable, interactive and editable offline after the subscription expires.
 
-Saved widgets remain usable, editable and interactive after a subscription expires. Saving a new Premium widget requires an active subscription, verified through Apple's StoreKit. Restored access on another device does not transfer your locally saved widgets. Local storage remains subject to device capacity and the app's library limits.
+New Premium designs made available in App updates are included during an active subscription. No particular release schedule is promised. Features and limits shown before purchase form part of the offer.
 
-## 4) Subscriptions and payments
+### Purchases through the Japanese storefront
 
-Subscriptions are auto-renewing in-app purchases through Apple.
+The service provider is **YOUGEN NAN**. For pre-purchase enquiries and requests for the operator's business address and telephone number, email [littoraart@gmail.com](mailto:littoraart@gmail.com). We provide these details promptly on request, in time for your purchase decision.
 
-- Apple charges your Apple Account when you confirm a purchase. The purchase screen shows the localized price, billing period and any applicable offer.
-- Subscriptions renew automatically unless canceled through Apple. Apple may charge for renewal within 24 hours before the current period ends; cancel before renewal to avoid another charge.
-- You can [manage or cancel your subscription](https://apps.apple.com/account/subscriptions) in your Apple Account subscription settings. Cancellation normally takes effect at the end of the paid period, subject to Apple's procedures and applicable law.
-- Restore purchases checks for an eligible entitlement with Apple; it does not restore your widget library.
-- Apple handles billing and refund requests under its policies, without limiting applicable statutory rights. Any trial or offer is governed by the terms shown at purchase.
+### Widget limitations
 
-Deleting the app does not cancel a subscription.
+The operating system controls widget refresh timing and can delay updates. Timers and countdowns are visual aids and do not sound alarms. Wellbeing and habit features are general lifestyle tools and do not diagnose or treat a medical condition. Random choices and playful suggestions are for entertainment. Do not rely on a widget as your sole aid for an emergency, medical decision or critical deadline.
 
-## 5) Your content
+### Marketplace subscriptions and purchases
 
-"**Your Content**" means the photos, text, personal entries and other material you use in the app. You retain any rights you have in Your Content. We do not claim ownership of Your Content. The app processes Your Content locally to provide the features you use.
+The price, billing period, features, limits and any offer conditions displayed before purchase form part of the purchase terms. An auto-renewing subscription renews and is charged through your marketplace account unless cancelled before the applicable renewal deadline. A trial or introductory offer, if offered, converts to the displayed paid terms unless cancelled in time.
 
-You must have the rights and permissions needed to use Your Content. You are responsible for ensuring that displaying, saving, sharing or publishing it complies with applicable law and others' intellectual-property, privacy and other rights. Using WidgetFlair does not clear rights in the underlying material.
+Manage renewal, cancellation and purchase restoration through the marketplace account used to buy. Cancellation generally stops the next renewal; the purchase screen and marketplace rules explain access during the remaining period and any different treatment of trials. **Deleting the App or local data does not cancel a subscription.**
 
-## 6) Acceptable use
+Marketplace purchases use that marketplace's billing and refund procedures. Mandatory cancellation, refund and consumer guarantee rights remain available. Price changes follow the marketplace's notice and consent requirements and applicable law. Features or limits shown for one paid plan do not create an entitlement to future plans or to unlimited use.
 
-You may not use the Service to:
+## 2. Your content and permitted use
 
-- violate law or another person's rights, including through fraud, unlawful harassment or exploitation of minors;
-- use material you are not authorized to use;
-- introduce malware or interfere with the app or related systems; or
-- bypass subscriptions or other access controls.
+You retain any rights you have in the photos, text and other content you add. The App processes that content locally to provide the functions you choose. You must have the rights and permissions needed to use, display and share it, and respect others' privacy and intellectual property rights.
 
-Restrictions on copying or reverse engineering are subject to applicable law and the Apple license described below.
+You may use the bundled designs in widgets you create and images you export and share through the App. This does not transfer ownership of the App's artwork or permit redistribution of those materials as standalone assets or template packs. Section 3 is subject to this permission to customise widgets and share exported images.
 
-## 7) Intellectual property
+You must not use the Service for unlawful activity, violate another person's rights, introduce malware, interfere with related systems or bypass paid-access controls.
 
-The app, software, included designs and branding belong to the operator of WidgetFlair or its licensors. You may use the included designs in widgets you create and images you share through the Service. This does not transfer ownership of the app's materials or permit redistributing them as standalone assets.
+Device loss, corruption or removal of App data can cause loss of your library. Keep separate copies of important content. An exported image does not restore an editable widget or its history.
 
-## 8) Local storage and third-party services
+## 3. Intellectual property
 
-Deleting the app or its data, device loss, system failure or storage corruption may cause loss of saved widgets and personal records. Keep separate copies of important content. Shared design images do not restore an editable widget library or its activity history.
+We or our licensors retain the intellectual property rights that exist in the App's software, bundled artwork, widget designs and branding. Access does not transfer those rights. You may not copy, distribute, sell or modify those materials, extract the software's source code, or reverse engineer it except as permitted by the applicable software licence or mandatory law. Any applicable open source licence continues to govern its own components.
 
-Your system settings may include app data in an Apple backup or sync exported images through Photos. Apple and sharing destinations you choose have their own terms and privacy practices. We remain responsible for our own legal obligations.
+## 4. Availability, changes and suspension
 
-## 9) Service availability and changes
+We may update the Service for security, legal compliance, compatibility, maintenance or operational reasons, subject to applicable law and the paid entitlements disclosed at purchase. These provisions do not remove the continued use and editing of saved widgets described above.
 
-Features may be affected by device compatibility, storage or Apple service availability. We may update, modify or discontinue the Service, subject to applicable law. Material changes affecting a paid subscription will receive any notice or remedy required by law and Apple's applicable procedures. Changes to these Terms apply prospectively, with notice or agreement where required by law.
+We may restrict or suspend access to the extent reasonably necessary to address a material breach of these Terms, unlawful use, a security risk, or a legal requirement. We may discontinue the Service for legal or operational reasons, subject to applicable law and rights concerning unprovided paid services. Immediate protective action may be necessary for a security incident or unlawful activity.
 
-## 10) Termination
+You may stop using the Service at any time. Rules concerning intellectual property, lawful content processing, any accrued payment obligations, liability and disputes continue to apply to the extent their nature requires after use ends.
 
-You may stop using the Service at any time. Your license may end for a material breach of these Terms or under the Apple Standard EULA, subject to applicable law.
+## 5. Statutory rights and liability
 
-Ending use or termination does not automatically cancel an Apple subscription; cancel through Apple to stop future renewals.
+**Nothing in these Terms limits your mandatory consumer or privacy rights, or excludes or limits liability that cannot lawfully be excluded or limited. These protections prevail over any conflicting term.**
 
-## 11) Service expectations and consumer rights
+Subject to those protections, the Service is provided on an "as available" basis without additional voluntary guarantees of uninterrupted operation, a particular result, or compatibility with every device.
 
-Widget refresh timing is controlled by iOS and may be delayed. Focus and countdown widgets are visual aids and do not sound alarms. Wellbeing widgets provide general lifestyle tools and do not diagnose or treat medical conditions. Playful suggestions and random choices are for entertainment.
+To the extent permitted by applicable law, we are not liable for a loss that was not caused by our breach, was not reasonably foreseeable when the agreement was made, or is a business loss arising from personal use of the Service.
 
-To the extent permitted by law, we are not responsible for indirect or consequential losses that were not reasonably foreseeable when you agreed to these Terms.
+For consumers in the United Kingdom or Norway, where applicable law permits, damages for breach of contract may be reduced by the amount of loss you could reasonably have avoided.
 
-Nothing in these Terms limits any warranty, remedy, consumer right or liability that cannot legally be limited or excluded, including liability for fraud, willful misconduct or death or personal injury where such limitation is prohibited.
+For users in the United States, and only to the extent permitted by the law applicable to the claim, our total liability arising solely from ordinary negligence in providing a paid Service is limited to the fees you paid for that Service in the 12 months before the event giving rise to the claim. This limit does not apply to the protected liabilities above, to a free Service, or where it would be unlawful or unconscionable.
 
-## 12) Apple App Store terms
+## 6. Changes to these Terms and other provisions
 
-The license to the app is governed by [Apple's Standard End User License Agreement (EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). These Terms supplement that license and do not replace it. The Standard EULA governs any conflict concerning the app license, subject to mandatory law.
+We may update these Terms to reflect changes in the Service, law, security requirements or operating arrangements. We provide notice or obtain agreement where required by applicable law. If you disagree with a change, stop using the affected Service.
 
-The Service is provided by the operator of WidgetFlair, not Apple. Apple has no obligation to provide maintenance or support for the app.
-
-## 13) Governing law and miscellaneous terms
-
-Unless applicable law requires otherwise, these Terms are governed by the laws of the jurisdiction in which the operator of WidgetFlair is established, without regard to conflict-of-law rules. Nothing in these Terms deprives you of mandatory consumer rights or access to courts available where you live.
-
-If any provision is unenforceable, it will be limited or removed only to the extent necessary, and the remaining provisions will continue. A failure to enforce a provision is not a waiver.
-
-## 14) Contact
-
-If you have questions about these Terms, contact:
-
-**Email:** littoraart@gmail.com
+If a provision cannot be enforced, the remainder applies to the extent permitted by law. Failure to enforce a right is not a waiver. We may transfer our rights and obligations with a lawful sale or transfer of the App or business, provided this does not reduce your contractual protections or mandatory rights. These Terms, applicable purchase disclosures and the software licence govern their respective subjects.

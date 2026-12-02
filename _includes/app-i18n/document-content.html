@@ -1,0 +1,8 @@
+{% assign document_subpage = page.app_subpage | default: page.widgetflair_subpage %}
+{% if document_subpage == 'privacy-policy' or document_subpage == 'terms-of-service' %}
+  {% include app-i18n/language-menu.html app_id=include.app_id inline=true %}
+{% endif %}
+{{ content }}
+{% unless document_subpage == 'privacy-policy' or document_subpage == 'terms-of-service' %}
+  {% include app-i18n/language-menu.html app_id=include.app_id inline=true end=true %}
+{% endunless %}

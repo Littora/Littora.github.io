@@ -1,5 +1,6 @@
 ---
-layout: framila
+app_subpage: whats-new
+layout: framila-document
 lang: en-US
 title: "What’s New in Framila"
 description: "Explore the first Framila release: thoughtful photo framing, personal stories, handwriting, offline keepsakes and two-photo compositions."

@@ -51,38 +51,6 @@
   overflow-wrap: anywhere;
 }
 
-.chatura-legal .language-menu {
-  margin-bottom: 1.5rem;
-}
-
-.language-menu--inline {
-  position: relative;
-  inset: auto;
-}
-
-.language-menu--inline .language-menu__trigger {
-  border-color: #d0d5e3;
-  color: #344058;
-  background: #f3f5fa;
-}
-
-.language-menu--inline .language-menu__trigger:hover,
-.language-menu--inline[open] .language-menu__trigger {
-  border-color: #a9b4cf;
-  color: #29344b;
-  background: #e9edf6;
-}
-
-.language-menu--inline .language-menu__globe,
-.language-menu--inline .language-menu__chevron {
-  color: inherit;
-}
-
-.chatura-legal .language-menu__popover {
-  top: calc(100% + 0.5rem);
-  bottom: auto;
-}
-
 .chatura-legal [id],
 .chatura-support-info[id],
 .chatura-support-info__japan[id] {
@@ -101,10 +69,6 @@
   gap: 0.5rem 1rem;
   margin-top: 0.85rem;
   font-size: 0.98rem;
-}
-
-.support-page > .language-menu {
-  margin-top: clamp(1.75rem, 4vw, 2.75rem);
 }
 
 .chatura-support-info {

@@ -1,5 +1,6 @@
 ---
-layout: pickkin
+app_subpage: support
+layout: pickkin-document
 lang: en-US
 title: "Pickkin Support"
 description: "Get help with Pickkin, subscriptions, saved decisions, or an AI nudge. Contact Littora support."
@@ -38,7 +39,7 @@ Include your iPhone model, iOS version, Pickkin version, and a short description
 
 ## Useful links
 
-- [Pickkin home](/apps/pickkin/)
-- [What’s New](/apps/pickkin/whats-new/)
-- [Privacy Policy](/apps/pickkin/privacy-policy/)
-- [Terms of Service](/apps/pickkin/terms-of-service/)
+- [Pickkin home]({{ '/apps/pickkin/' | relative_url }})
+- [What’s New]({{ '/apps/pickkin/whats-new/' | relative_url }})
+- [Privacy Policy]({{ '/apps/pickkin/privacy-policy/' | relative_url }})
+- [Terms of Service]({{ '/apps/pickkin/terms-of-service/' | relative_url }})

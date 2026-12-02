@@ -1,4 +1,5 @@
 (() => {
+  const t = window.LittoraAppI18n.t;
   document.documentElement.classList.add("cuddavi-js");
 
   const header = document.querySelector("[data-cuddavi-header]");
@@ -9,7 +10,7 @@
     if (!menu || !navigation) return;
     menu.setAttribute("aria-expanded", "false");
     const label = menu.querySelector("span");
-    if (label) label.textContent = "Menu";
+    if (label) label.textContent = t("menu");
     navigation.removeAttribute("data-open");
   };
 
@@ -18,7 +19,7 @@
       const open = menu.getAttribute("aria-expanded") === "true";
       menu.setAttribute("aria-expanded", String(!open));
       const label = menu.querySelector("span");
-      if (label) label.textContent = open ? "Menu" : "Close";
+      if (label) label.textContent = open ? t("menu") : t("close");
       navigation.toggleAttribute("data-open", !open);
     });
     navigation.addEventListener("click", (event) => {
@@ -39,9 +40,9 @@
   window.addEventListener("scroll", updateHeader, { passive: true });
 
   const careResponses = {
-    feed: "A happy little nibble.",
-    play: "That was fun!",
-    rest: "A peaceful pause."
+    feed: t("a_happy_little_nibble"),
+    play: t("that_was_fun"),
+    rest: t("a_peaceful_pause")
   };
   const careResponse = document.querySelector("[data-care-response]");
   document.querySelectorAll("[data-care-action]").forEach((button) => {
@@ -67,7 +68,7 @@
         companionPortrait?.removeAttribute("data-sheen");
         const imagePath = button.dataset.image || companionImage.getAttribute("src");
         companionImage.src = imagePath;
-        companionImage.alt = button.dataset.name || "Cuddavi companion";
+        companionImage.alt = button.dataset.name || t("cuddavi_companion");
         companionImage.decode().then(() => {
           // A rapid second selection should not animate the previous companion.
           if (companionImage.getAttribute("src") !== imagePath

@@ -1,0 +1,8 @@
+---
+layout: pickkin
+---
+{% include app-i18n/locale.html %}
+<main id="main-content" class="pickkin-document pickkin-shell">
+  <a class="pickkin-back" href="{{ app_root | relative_url }}">{{ app_copy.ui.back_to_pickkin | escape }}</a>
+  <article>{% include app-i18n/document-content.html app_id="pickkin" %}</article>
+</main>

@@ -1,7 +1,10 @@
 ---
+layout: momentlet-document
+app_subpage: privacy-policy
 title: "Momentlet Privacy Policy"
 description: "Privacy information for Momentlet, including image processing and local Moment storage."
 permalink: /apps/momentlet/privacy-policy/
+lang: en-US
 ---
 
 # Momentlet Privacy Policy

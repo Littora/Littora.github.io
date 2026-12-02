@@ -1,0 +1,259 @@
+common:
+  skip: 본문으로 이동
+  home: WidgetFlair 홈
+  download: 다운로드
+  download_for: 다운로드 기기
+  app_store: App Store에서 WidgetFlair 다운로드
+  download_label: iPhone용 WidgetFlair 다운로드
+  free: 무료
+  premium: Premium
+  icon_alt: WidgetFlair 앱 아이콘
+nav:
+  menu: 메뉴
+  primary: 주요 탐색
+  widgets: 위젯
+  explore: 위젯 둘러보기
+  language: 언어
+footer:
+  label: WidgetFlair 정보
+  support: 지원
+  whats_new: 새로운 소식
+  privacy: 개인정보 처리방침
+  terms: 이용약관
+hero:
+  title: 작은 개성을.
+  second_line: 매일 새롭게.
+  body: iPhone을 위한 아름다운 오프라인 위젯. 햇살 가득한 시계부터 주머니 정원, 독서 선반, 소소한 일상 습관까지. 화면을 나답게 꾸며
+    보세요.
+  secondary: 나만의 개성 찾기
+  notes:
+  - 무료 디자인으로 시작
+  - 오프라인 사용
+  - 계정 불필요
+preview:
+  label: WidgetFlair 디자인의 인터랙티브 미리보기
+  clock_label: '스튜디오 시계 미리보기: 10월 5일 월요일 오전 10시 08분'
+  quote_label: '오늘의 생각 미리보기: 경이로움을 위한 여백을 남겨요'
+  note_label: '작은 메모 미리보기: 작은 기쁨을 위한 자리를 만들어요'
+  try_color: 색상 바꿔 보기
+  choose_palette: 스튜디오 시계 팔레트 선택
+  palette_label: "%color% 팔레트"
+  note: 예시 미리보기입니다. 디자인도, 내용도 나답게.
+  palette_message: '스튜디오 시계 미리보기: %color% 팔레트.'
+  water_message: '물 마시기 예시: 8잔 중 %count%잔.'
+  water_label: 물 마시기 인터랙티브 예시
+  date: 10월 5일 월요일
+  quote: 경이로움을 위한 여백을 남겨요.
+  reminder: 작은 알림
+  note_text: 작은 기쁨을 위한 자리를 만들어요.
+  water_add: 이 예시에 물 한 잔 기록
+  water_goal: 오늘의 목표를 달성했어요.
+  water_caption: 오늘 마신 잔 수
+palettes:
+  butter: 버터
+  cream: 크림
+  lavender: 라벤더
+  clay: 클레이
+  forest: 포레스트
+  midnight: 미드나이트
+  sky: 스카이
+  peach: 피치
+  rose: 로즈
+proof:
+  label: WidgetFlair 한눈에 보기
+  items:
+  - title: 계속 늘어나는
+    body: 컬렉션
+  - title: 나만의
+    body: 팔레트
+  - title: 홈 화면과
+    body: 잠금 화면 디자인
+  - title: 오프라인
+    body: 위젯 사용
+gallery:
+  title: 작은 공간. 무한한 가능성.
+  body: 좋아하는 순간, 다음 여행, 작은 친구. 새로운 디자인과 아이디어로 채워 갈 컬렉션에서 몇 가지를 골랐어요. 전체 컬렉션은 앱에서 만나
+    보세요.
+  status: 엄선한 미리보기입니다. 앱에서 더 만나 보세요.
+  filter_label: 위젯 컬렉션 필터
+  category_status: "%category% — 엄선한 미리보기입니다. 앱에서 더 만나 보세요."
+  image_alt: "%name% — WidgetFlair로 렌더링한 예시 디자인"
+  footnote: 앱의 예시 디자인을 영어로 표시하며 샘플 활동과 콘텐츠를 사용합니다. 소형, 중형, 대형으로 꾸밀 수 있고, 호환 디자인은 잠금
+    화면에도 사용할 수 있어요.
+  filters:
+  - id: all
+    label: 전체 미리보기
+  - id: clocks
+    label: 시계
+  - id: dates
+    label: 날짜
+  - id: productivity
+    label: 생산성
+  - id: wellbeing
+    label: 웰빙
+  - id: playful
+    label: 놀이
+  - id: inspiration
+    label: 영감
+  - id: progress
+    label: 진행 상황
+templates:
+  studioClock:
+    name: 스튜디오 시계
+    description: 변치 않는 시계판에 산뜻한 색감을.
+  digitalClock:
+    name: 부드러운 디지털
+    description: 시간을 아름답고 간결하게.
+  horizonClock:
+    name: 골든 아워
+    description: 햇살 비치는 종이 풍경 위에 나의 시간을.
+  windowClock:
+    name: 창가의 시간
+    description: 햇살 가득한 그림 속 창문에 현재 시간을.
+  worldClock:
+    name: 시간대를 넘어서
+    description: 어디에 있든, 소중한 사람을 가까이.
+  calendar:
+    name: 달력 타일
+    description: 이번 달을 한눈에.
+  countdown:
+    name: 기다리는 날
+    description: 다음 행복한 순간을 가까이 두세요.
+  travelTicket:
+    name: 다음 행선지
+    description: 나만의 티켓에 담는 다음 모험.
+  note:
+    name: 작은 메모
+    description: 곁에 두고 싶은 말.
+  checklist:
+    name: 작은 성취
+    description: 몇 가지 우선순위로 한결 또렷하게.
+  readingShelf:
+    name: 독서 선반
+    description: 독서 진행을 곁에 두는 책갈피.
+  hydration:
+    name: 물 마시기
+    description: 조금씩 마시며 만드는 매일의 리듬.
+  gratitudeJar:
+    name: 감사 항아리
+    description: 매일 작지만 좋은 순간 하나를 담아요.
+  pocketGarden:
+    name: 주머니 정원
+    description: 작은 습관과 함께 자라는 정원.
+  moodBloom:
+    name: 기분 꽃
+    description: 오늘에 색을 입히고, 일주일의 마음을 곁에.
+  pixelPet:
+    name: 주머니 친구
+    description: 오늘의 기분을 비추는 작은 픽셀 친구.
+  decisionPebble:
+    name: 작은 모험 고르기
+    description: 나의 선택지에 더하는 작은 재미.
+  fortuneCookie:
+    name: 작은 포춘 쿠키
+    description: 오늘을 위한 다정한 한마디를 열어 보세요.
+  quote:
+    name: 오늘의 생각
+    description: 매일을 위한 고요한 생각.
+  photo:
+    name: 사진 액자
+    description: 좋아하는 사진을 언제나 가까이.
+  paperVoyage:
+    name: 종이 여행
+    description: 작은 그림 속 여행과 함께하는 말들.
+  dayProgress:
+    name: 오늘 조금 더
+    description: 소중한 것에 자리를 내어 주세요.
+  yearProgress:
+    name: 점으로 보는 일 년
+    description: 일 년이 채워지는 모습을 지켜봐요.
+  waffleDay:
+    name: 와플 같은 하루
+    description: 스물네 개의 작은 칸으로 맛있게 보는 하루.
+offline:
+  title: 보기에도 예쁘게.
+  second_line: 어디서나 함께.
+  body: 아침 출근길에도, 구름 위에서도, 신호가 닿지 않는 곳에서도. 위젯은 언제나 하루를 함께할 준비가 되어 있어요.
+  items:
+  - 위젯 만들기, 꾸미기, 사용을 오프라인으로
+  - 저장한 디자인과 개인 콘텐츠는 기기에 보관
+  - 계정, 광고, 앱 사용 분석 없음
+  note: 구매와 복원에는 Apple 연결이 필요합니다. iCloud에만 있는 사진은 먼저 다운로드해야 할 수 있습니다.
+how:
+  title: 몇 번의 터치. 나만의 화면.
+  steps:
+  - number: '01'
+    title: 마음에 드는 디자인 찾기
+    body: 카테고리별로 둘러보거나 추천 세트로 시작하세요. 모든 디자인을 무료로 미리 볼 수 있어요.
+  - number: '02'
+    title: 나만의 개성 더하기
+    body: 팔레트와 크기를 고르고 글, 사진, 날짜 또는 목표를 더한 뒤 저장하세요.
+  - number: '03'
+    title: 화면에 자리 잡기
+    body: 기기의 위젯 갤러리에서 WidgetFlair를 추가한 뒤 위젯 편집에서 저장한 디자인을 선택하세요.
+  compatibility: 홈 화면과 호환되는 잠금 화면 디자인
+  guide: 설정 가이드 보기
+premium:
+  title: 무료로 시작해요.
+  second_line: Premium으로 더 다양하게.
+  body: 일상의 기본 디자인부터 나답게 꾸미는 계속 성장하는 컬렉션까지.
+  free:
+    title: 매일의 필수 디자인.
+    headline: 일상의 즐겨찾기.
+    emphasis: 무료로 만나 보세요.
+    items:
+    - 시계, 달력, 메모, 작은 습관 등
+    - 모든 색상 팔레트
+    - 전체 컬렉션 무료 미리보기
+    - 소형, 중형, 대형 크기
+    - 오프라인 사용과 나만의 저장 보관함
+  paid:
+    title: 개성을 조금 더.
+    headline: 전체 컬렉션.
+    emphasis: 나답게 꾸미는 더 많은 방법.
+    items:
+    - 무료 컬렉션의 모든 기능
+    - 그림 시계, 독서 선반, 정원과 재미있는 디자인
+    - 구독이 활성화된 동안 추가되는 새 Premium 디자인
+    - Premium 종료 후에도 저장한 디자인은 오프라인으로 작동하며 편집 가능
+  note: 월간 또는 연간 구독입니다. 현재 가격은 앱에서 확인하세요.
+faq_heading:
+  title: 알아 두면 좋은
+  second_line: 작은 정보.
+  help: 도움이 필요하세요?
+  link: 여기서 도와드릴게요.
+faq:
+- question: WidgetFlair는 오프라인으로 작동하나요?
+  answer: 네. 위젯 둘러보기, 편집, 저장, 사용은 오프라인으로 가능합니다. Premium 구매나 복원은 Apple의 App Store를
+    사용하므로 인터넷 연결이 필요해요. iCloud에만 있는 사진도 오프라인 사용 전에 다운로드해야 할 수 있습니다.
+- question: 무료로 무엇을 사용할 수 있나요?
+  answer: 스튜디오 시계, 부드러운 디지털, 달력 타일, 작은 메모, 작은 성취, 물 마시기, 감사 항아리, 주머니 친구, 오늘의 생각, 오늘
+    조금 더로 시작하세요. 모든 팔레트와 홈 화면 크기를 사용할 수 있고, 전체 컬렉션을 무료로 미리 볼 수 있어요.
+- question: Premium은 무엇을 제공하나요?
+  answer: 그림 시계, 독서 진행, 재미있는 선택, 기분 꽃, 습관 정원 등 전체 컬렉션의 모든 디자인을 만들고 꾸밀 수 있어요. 구독이 활성화된
+    동안 추가되는 새 Premium 디자인도 포함됩니다. 컬렉션을 계속 확장하지만 정해진 출시 일정은 약속하지 않습니다.
+- question: 홈 화면에 위젯을 어떻게 추가하나요?
+  answer: 먼저 WidgetFlair에서 디자인을 저장하세요. 홈 화면을 길게 누르고 편집 → 위젯 추가(또는 +)를 탭해 WidgetFlair를
+    선택하세요. 추가한 위젯을 길게 누르고 위젯 편집에서 저장한 디자인을 고르세요. 앱에서 저장만 해서는 자동으로 추가되지 않습니다.
+- question: 잠금 화면에서도 사용할 수 있나요?
+  answer: 호환 디자인은 잠금 화면의 인라인, 원형, 직사각형 형식을 지원해요. 사용 가능한 형식은 디자인과 기기에 따라 다르며, 앱의 설정
+    가이드에서 호환 디자인을 확인할 수 있습니다.
+- question: 위젯에서 직접 조작할 수 있나요?
+  answer: 호환 디자인에서 물 마시기, 할 일 완료, 습관 기록, 집중 타이머 시작, 기분 기록, 독서 페이지 넘기기, 작은 모험 고르기를
+    할 수 있어요. 감사 메모 작성 등 일부 입력은 앱에서 편집합니다. 위젯 새로 고침 시점은 iOS가 관리합니다.
+- question: Premium 구독을 중단하면 어떻게 되나요?
+  answer: 저장한 디자인은 보관함에 남아 오프라인으로 작동하고 계속 편집할 수 있어요. 새 Premium 디자인을 만들려면 활성 Premium
+    구독이 필요합니다.
+- question: 지원하는 기기와 언어는 무엇인가요?
+  answer: WidgetFlair는 iOS 17 이상인 iPhone을 지원합니다. 내 위젯 → 설정 → 앱 언어에서 영어, 독일어, 프랑스어,
+    이탈리아어, 일본어, 한국어, 노르웨이어 보크몰을 선택하거나 시스템 언어를 따를 수 있어요.
+closing:
+  title: 화면에도 담아요.
+  second_line: 나만의 개성을.
+  body: 조금 더 유용하게. 조금 더 아름답게. 작은 개성을.
+download_modal:
+  title: 곧 홈 화면에서 만나요.
+  body: WidgetFlair는 첫 App Store 출시를 준비하고 있습니다. 출시되면 이곳에서 다운로드할 수 있어요. 곧 다시 방문해 주세요.
+  close: 확인
+  dismiss: 다운로드 안내 닫기
+  contact: 궁금한 점은 이메일로 문의하세요

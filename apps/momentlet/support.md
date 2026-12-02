@@ -1,7 +1,10 @@
 ---
+layout: momentlet-document
+app_subpage: support
 title: "Momentlet Support"
 description: "Get help with Momentlet creation, subscriptions, local Moments, saving, sharing, or privacy."
 permalink: /apps/momentlet/support/
+lang: en-US
 ---
 
 # Momentlet Support
@@ -31,6 +34,6 @@ Please do not send personal descriptions, generated images, or other sensitive c
 
 ## Policies and updates
 
-- [Privacy Policy](/apps/momentlet/privacy-policy/)
-- [Terms of Service](/apps/momentlet/terms-of-service/)
-- [What’s New](/apps/momentlet/whats-new/)
+- [Privacy Policy]({{ '/apps/momentlet/privacy-policy/' | relative_url }})
+- [Terms of Service]({{ '/apps/momentlet/terms-of-service/' | relative_url }})
+- [What’s New]({{ '/apps/momentlet/whats-new/' | relative_url }})

@@ -1,4 +1,5 @@
 (() => {
+  const t = window.LittoraAppI18n.t;
   document.documentElement.classList.add("js");
 
   const header = document.querySelector("[data-site-header]");
@@ -8,9 +9,9 @@
   const closeMenu = () => {
     if (!menuButton || !navigation) return;
     menuButton.setAttribute("aria-expanded", "false");
-    menuButton.setAttribute("aria-label", "Open navigation");
+    menuButton.setAttribute("aria-label", t("open_navigation"));
     const label = menuButton.querySelector(".menu-toggle__label");
-    if (label) label.textContent = "Menu";
+    if (label) label.textContent = t("menu");
     navigation.removeAttribute("data-open");
   };
 
@@ -18,9 +19,9 @@
     menuButton.addEventListener("click", () => {
       const open = menuButton.getAttribute("aria-expanded") === "true";
       menuButton.setAttribute("aria-expanded", String(!open));
-      menuButton.setAttribute("aria-label", open ? "Open navigation" : "Close navigation");
+      menuButton.setAttribute("aria-label", open ? t("open_navigation") : t("close_navigation"));
       const label = menuButton.querySelector(".menu-toggle__label");
-      if (label) label.textContent = open ? "Menu" : "Close";
+      if (label) label.textContent = open ? t("menu") : t("close");
       if (open) navigation.removeAttribute("data-open");
       else navigation.setAttribute("data-open", "");
     });

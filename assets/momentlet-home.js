@@ -1,4 +1,5 @@
 (() => {
+  const t = window.LittoraAppI18n.t;
   document.documentElement.classList.add("js");
 
   const header = document.querySelector("[data-momentlet-header]");
@@ -9,7 +10,7 @@
     if (!menu || !navigation) return;
     menu.setAttribute("aria-expanded", "false");
     const label = menu.querySelector("span");
-    if (label) label.textContent = "Menu";
+    if (label) label.textContent = t("menu");
     navigation.removeAttribute("data-open");
   };
 
@@ -18,7 +19,7 @@
       const isOpen = menu.getAttribute("aria-expanded") === "true";
       menu.setAttribute("aria-expanded", String(!isOpen));
       const label = menu.querySelector("span");
-      if (label) label.textContent = isOpen ? "Menu" : "Close";
+      if (label) label.textContent = isOpen ? t("menu") : t("close");
       navigation.toggleAttribute("data-open", !isOpen);
     });
 

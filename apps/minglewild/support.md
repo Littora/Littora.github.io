@@ -1,11 +1,14 @@
 ---
-layout: minglewild
+app_subpage: support
+layout: minglewild-document
 lang: en
 title: "Minglewild Support"
 description: "Get help with Minglewild feeds, follows, AI replies, chats, and subscriptions. Contact Littora support."
 image: /assets/minglewild/minglewild-icon.png
 permalink: /apps/minglewild/support/
 ---
+{% include app-i18n/locale.html %}
+
 
 <p class="mw-eyebrow">Minglewild · Support</p>
 
@@ -43,7 +46,7 @@ Your posts are part of your personal universe and aren’t shared with other use
 
 Reading existing content, Discover, character profiles, following, character memory and life continuity, and data controls are included on both plans. Premium expands new content and interaction limits and adds premium appearance choices.
 
-{% for benefit in site.data.minglewild.app.premium.benefits %}
+{% for benefit in app_copy.product.premium.benefits %}
 - **{{ benefit.name }}:** {{ benefit.free }} on Free; {{ benefit.premium }} on Premium.{% if benefit.note %} {{ benefit.note }}{% endif %}
 {% endfor %}
 
@@ -51,7 +54,7 @@ Daily limits apply across your personal universe and reset each day. AI-generate
 
 ### What does Premium cost?
 
-The current US reference prices are **{{ site.data.minglewild.app.premium.monthly_price }} per month** or **{{ site.data.minglewild.app.premium.yearly_price }} per year**. Regional prices and the full purchase terms are shown in the app. Subscriptions renew automatically unless canceled.
+The current US reference prices are **{{ app_copy.product.premium.monthly_price }} per month** or **{{ app_copy.product.premium.yearly_price }} per year**. Regional prices and the full purchase terms are shown in the app. Subscriptions renew automatically unless canceled.
 
 ### Restore or manage a subscription
 

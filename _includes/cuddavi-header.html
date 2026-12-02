@@ -1,23 +1,23 @@
-{% assign copy = site.data.cuddavi.en %}
+{% assign copy = app_copy %}
 {% assign app = site.data.cuddavi.app %}
 <header class="cuddavi-header" data-cuddavi-header>
   <div class="cuddavi-shell cuddavi-header__inner">
     <div class="cuddavi-brand">
-      <a class="cuddavi-brand__maker" href="{{ '/' | relative_url }}" aria-label="Littora home">{% include littora-logo.html color="original-blue" %}</a>
+      <a class="cuddavi-brand__maker" href="{{ '/' | relative_url }}" aria-label="{{ app_common.ui.littora_home | escape }}">{% include littora-logo.html color="original-blue" %}</a>
       <span class="cuddavi-brand__divider" aria-hidden="true"></span>
-      <a class="cuddavi-brand__home" href="{{ app.site_path | relative_url }}" aria-label="Cuddavi home">
+      <a class="cuddavi-brand__home" href="{{ app_root | relative_url }}" aria-label="{{ app_copy.ui.cuddavi_home | escape }}">
         <img src="{{ '/assets/cuddavi/cuddavi-icon.png' | relative_url }}" width="36" height="36" alt="">
         <span class="cuddavi-brand__product">Cuddavi</span>
       </a>
     </div>
 
     <button class="cuddavi-menu" type="button" aria-expanded="false" aria-controls="cuddavi-navigation" data-cuddavi-menu>
-      <span>Menu</span>
+      <span>{{ app_common.ui.menu | escape }}</span>
     </button>
 
-    <nav class="cuddavi-nav" id="cuddavi-navigation" aria-label="Primary navigation" data-cuddavi-nav>
-      <a href="{{ app.site_path | append: '#companions' | relative_url }}">{{ copy.nav.companions }}</a>
-      <a href="{{ app.site_path | append: '#faq' | relative_url }}">{{ copy.nav.faq }}</a>
+    <nav class="cuddavi-nav" id="cuddavi-navigation" aria-label="{{ app_common.ui.primary_navigation | escape }}" data-cuddavi-nav>
+      <a href="{{ app_root | append: '#companions' | relative_url }}">{{ copy.nav.companions }}</a>
+      <a href="{{ app_root | append: '#faq' | relative_url }}">{{ copy.nav.faq }}</a>
       {% include cuddavi-download-button.html class="cuddavi-button cuddavi-button--small" label=copy.nav.download %}
     </nav>
   </div>

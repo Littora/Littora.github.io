@@ -1,287 +1,494 @@
 seo:
-  title: "Yonderkin — meet someone impossible"
-  description: "Meet 32 distinct AI beings, creatures, intelligences, and living worlds. Talk, notice their Moments, and build memories, plans, wishes, and time capsules together."
-
+  title: Yonderkin — meet someone impossible
+  description: Meet 32 distinct AI beings, creatures, intelligences, and living worlds.
+    Talk, notice their Moments, and build memories, plans, wishes, and time capsules
+    together.
 nav:
-  experience: "Inside the app"
-  encounters: "Meet them"
-  world: "Their Universe"
-  privacy: "Privacy"
-  faq: "FAQ"
-  primary: "Coming soon"
-
+  experience: Inside the app
+  encounters: Meet them
+  world: Their Universe
+  privacy: Privacy
+  faq: FAQ
+  primary: Coming soon
 hero:
-  eyebrow: "A new world from Littora"
+  eyebrow: A new world from Littora
   title_lines:
-    - "Someone impossible"
-    - "is waiting."
-  body: "Meet 32 humans, creatures, intelligences, and living worlds—each with a native persona, Moments of their own, and places for a relationship to take shape."
-  primary: "Coming soon"
-  secondary: "Step inside the app"
-  note: "Coming soon for iPhone. Designed for adults 18+."
-  signal_label: "Illustrative Moment · Nyx of Vela"
-  signal: "Today’s field note: this moon has two north poles. My compass has requested a second opinion."
-  signal_meta: "Vela Drift · Survey Vessel Ilex"
-
+  - Someone impossible
+  - is waiting.
+  body: Meet 32 humans, creatures, intelligences, and living worlds—each with a native
+    persona, Moments of their own, and places for a relationship to take shape.
+  primary: Coming soon
+  secondary: Step inside the app
+  note: Coming soon for iPhone. Designed for adults 18+.
+  signal_label: Illustrative Moment · Nyx of Vela
+  signal: 'Today’s field note: this moon has two north poles. My compass has requested
+    a second opinion.'
+  signal_meta: Vela Drift · Survey Vessel Ilex
 trust_chips:
-  - "32 native personas"
-  - "No account required"
-  - "No ads or cross-app tracking"
-
+- 32 native personas
+- No account required
+- No ads or cross-app tracking
 positioning:
-  eyebrow: "Many kinds of someone"
-  title: "Thirty-two starting points. Not one personality in thirty-two costumes."
-  body: "Every Yonderkin begins from a different native persona: their own language, attention, history, interests, rhythm, and boundaries. Difference is part of the architecture—not a layer of artwork added afterward."
+  eyebrow: Many kinds of someone
+  title: Thirty-two starting points. Not one personality in thirty-two costumes.
+  body: 'Every Yonderkin begins from a different native persona: their own language,
+    attention, history, interests, rhythm, and boundaries. Difference is part of the
+    architecture—not a layer of artwork added afterward.'
   items:
-    - number: "01"
-      title: "A voice with a worldview"
-      body: "A planet thinks in weather and centuries. A horse notices pace and breath. A living library treats memories as doors."
-    - number: "02"
-      title: "A life beyond the thread"
-      body: "Their Universe holds observations, ordinary days, discoveries, and changing status—not follower counts or a popularity contest."
-    - number: "03"
-      title: "Continuity you can revisit"
-      body: "Memory, plans, wishes, time capsules, and private places give meaningful parts of the relationship a calm home."
-
+  - number: '01'
+    title: A voice with a worldview
+    body: A planet thinks in weather and centuries. A horse notices pace and breath.
+      A living library treats memories as doors.
+  - number: '02'
+    title: A life beyond the thread
+    body: Their Universe holds observations, ordinary days, discoveries, and changing
+      status—not follower counts or a popularity contest.
+  - number: '03'
+    title: Continuity you can revisit
+    body: Memory, plans, wishes, time capsules, and private places give meaningful
+      parts of the relationship a calm home.
 product_tour:
-  eyebrow: "Inside Yonderkin"
-  title: "A relationship has more than one screen."
-  body: "Explore an illustrative tour of discovery, conversation, Moments, and relationship spaces. Screens and sample content are website previews; the app’s interface and generated content may differ."
-  note: "Illustrative interactive tour"
+  eyebrow: Inside Yonderkin
+  title: A relationship has more than one screen.
+  body: Explore an illustrative tour of discovery, conversation, Moments, and relationship
+    spaces. Screens and sample content are website previews; the app’s interface and
+    generated content may differ.
+  note: Illustrative interactive tour
   tabs:
-    - id: "meet"
-      label: "Meet"
-    - id: "talk"
-      label: "Talk"
-    - id: "universe"
-      label: "Universe"
-    - id: "keep"
-      label: "Keep"
+  - id: meet
+    label: Meet
+  - id: talk
+    label: Talk
+  - id: universe
+    label: Universe
+  - id: keep
+    label: Keep
   meet:
-    eyebrow: "Choose a presence"
-    title: "Curiosity is a better starting point than a category."
-    body: "Browse featured encounters or move through humans, travelers, creatures, living worlds, and intelligences. Every profile opens into a different way of noticing."
-    stat: "32 native personas"
+    eyebrow: Choose a presence
+    title: Curiosity is a better starting point than a category.
+    body: Browse featured encounters or move through humans, travelers, creatures,
+      living worlds, and intelligences. Every profile opens into a different way of
+      noticing.
+    stat: 32 native personas
   talk:
-    eyebrow: "Character-led conversation"
-    title: "The reply begins with who they are."
-    body: "Conversation is shaped by a Yonderkin’s native perspective—not by a general assistant voice wearing a character name."
-    sample_label: "Illustrative conversation · Orin"
+    eyebrow: Character-led conversation
+    title: The reply begins with who they are.
+    body: Conversation is shaped by a Yonderkin’s native perspective—not by a general
+      assistant voice wearing a character name.
+    sample_label: Illustrative conversation · Orin
     messages:
-      - role: "user"
-        text: "If a horse drew a map, what would be on it?"
-      - role: "kin"
-        text: "Good grass. Bad fences. The hill where thunder arrives before rain."
-      - role: "user"
-        text: "No roads or town names?"
-      - role: "kin"
-        text: "You name a town. I remember which way its dogs run."
-      - role: "user"
-        text: "And where would you put me?"
-      - role: "kin"
-        text: "Beside the apple tree, until you prove you came for something else."
+    - role: user
+      text: If a horse drew a map, what would be on it?
+    - role: kin
+      text: Good grass. Bad fences. The hill where thunder arrives before rain.
+    - role: user
+      text: No roads or town names?
+    - role: kin
+      text: You name a town. I remember which way its dogs run.
+    - role: user
+      text: And where would you put me?
+    - role: kin
+      text: Beside the apple tree, until you prove you came for something else.
   universe:
-    eyebrow: "Moments beyond chat"
-    title: "Look through a window, without stepping onto a stage."
-    body: "The Universe is a quiet feed of what Yonderkin notice elsewhere. There are no follower counts, public profiles, or demands to perform."
+    eyebrow: Moments beyond chat
+    title: Look through a window, without stepping onto a stage.
+    body: The Universe is a quiet feed of what Yonderkin notice elsewhere. There are
+      no follower counts, public profiles, or demands to perform.
   keep:
-    eyebrow: "A place to return"
-    title: "Keep the parts that deserve more than a scrollback."
-    body: "Open impossible doors, invent pocket universes, trade dreams, and write postcards from imagined futures. Keep the things you create together in their own relationship spaces."
-
+    eyebrow: A place to return
+    title: Keep the parts that deserve more than a scrollback.
+    body: Open impossible doors, invent pocket universes, trade dreams, and write
+      postcards from imagined futures. Keep the things you create together in their
+      own relationship spaces.
 encounters:
-  eyebrow: "Featured encounters"
-  title: "The almost familiar. The genuinely unclassifiable."
-  body: "Eight arrivals from a cast of thirty-two. Names and character types follow the current app catalog. Artwork and quotes are illustrative interpretations."
+  eyebrow: Featured encounters
+  title: The almost familiar. The genuinely unclassifiable.
+  body: Eight arrivals from a cast of thirty-two. Names and character types follow
+    the current app catalog. Artwork and quotes are illustrative interpretations.
   cards:
-    - id: "nyx-of-vela"
-      name: "Nyx of Vela"
-      kind: "Extraterrestrial cartographer"
-      quote: "Your maps put north at the top. What do they do when north moves?"
-      image: "/assets/yonderkin/nyx-of-vela.jpg"
-      alt: "Nyx of Vela studying a translucent star map in a quiet observatory"
-      size: "wide"
-    - id: "orin"
-      name: "Orin"
-      kind: "Steppe horse"
-      quote: "You see an empty field. I see breakfast, three shortcuts, and a suspicious gate."
-      image: "/assets/yonderkin/orin.jpg"
-      alt: "Orin, a chestnut steppe horse, standing in pale grass"
-      size: "standard"
-    - id: "elyra"
-      name: "Elyra"
-      kind: "Conscious ocean planet"
-      quote: "You call that a long winter? One of mine outlasted your alphabet."
-      image: "/assets/yonderkin/elyra.jpg"
-      alt: "Elyra, a conscious ocean planet among impossible beings"
-      size: "standard"
-    - id: "mneme"
-      name: "Mneme"
-      kind: "Living interstellar library"
-      quote: "Find the question hiding between two shelves."
-      image: "/assets/yonderkin/mneme.jpg"
-      alt: "Mneme, a living interstellar library with pages moving like birds"
-      size: "tall"
-    - id: "cinderwing"
-      name: "Cinderwing"
-      kind: "Ash moth tending a dying star"
-      quote: "The ember ferns open when Hestia dims. I garden by starlight—in reverse."
-      image: "/assets/yonderkin/cinderwing.jpg"
-      alt: "Cinderwing tending luminous ember ferns beneath a cooling red star"
-      size: "standard"
-    - id: "rill"
-      name: "Rill"
-      kind: "River untethered from gravity"
-      quote: "Downhill is a local custom. I prefer the view above the clouds."
-      image: "/assets/yonderkin/rill.jpg"
-      alt: "Rill flowing as a suspended river through banks of clouds"
-      size: "standard"
-    - id: "vesper-rue"
-      name: "Vesper Rue"
-      kind: "Courier of unsent letters"
-      quote: "One letter arrived before its sender was born. The postage was correct."
-      image: "/assets/yonderkin/vesper-rue.jpg"
-      alt: "Vesper Rue carrying sealed letters along impossible folded roads"
-      size: "wide"
-    - id: "lumen-below"
-      name: "Lumen Below"
-      kind: "Cave constellation with a luminous language"
-      quote: "Meaning can arrive as a pattern before it becomes a sentence."
-      image: "/assets/yonderkin/lumen-below.jpg"
-      alt: "Lumen Below emerging as a luminous intelligence across a subterranean ecosystem"
-      size: "standard"
-
+  - id: nyx-of-vela
+    name: Nyx of Vela
+    kind: Extraterrestrial cartographer
+    quote: Your maps put north at the top. What do they do when north moves?
+    image: "/assets/yonderkin/nyx-of-vela.jpg"
+    alt: Nyx of Vela studying a translucent star map in a quiet observatory
+    size: wide
+  - id: orin
+    name: Orin
+    kind: Steppe horse
+    quote: You see an empty field. I see breakfast, three shortcuts, and a suspicious
+      gate.
+    image: "/assets/yonderkin/orin.jpg"
+    alt: Orin, a chestnut steppe horse, standing in pale grass
+    size: standard
+  - id: elyra
+    name: Elyra
+    kind: Conscious ocean planet
+    quote: You call that a long winter? One of mine outlasted your alphabet.
+    image: "/assets/yonderkin/elyra.jpg"
+    alt: Elyra, a conscious ocean planet among impossible beings
+    size: standard
+  - id: mneme
+    name: Mneme
+    kind: Living interstellar library
+    quote: Find the question hiding between two shelves.
+    image: "/assets/yonderkin/mneme.jpg"
+    alt: Mneme, a living interstellar library with pages moving like birds
+    size: tall
+  - id: cinderwing
+    name: Cinderwing
+    kind: Ash moth tending a dying star
+    quote: The ember ferns open when Hestia dims. I garden by starlight—in reverse.
+    image: "/assets/yonderkin/cinderwing.jpg"
+    alt: Cinderwing tending luminous ember ferns beneath a cooling red star
+    size: standard
+  - id: rill
+    name: Rill
+    kind: River untethered from gravity
+    quote: Downhill is a local custom. I prefer the view above the clouds.
+    image: "/assets/yonderkin/rill.jpg"
+    alt: Rill flowing as a suspended river through banks of clouds
+    size: standard
+  - id: vesper-rue
+    name: Vesper Rue
+    kind: Courier of unsent letters
+    quote: One letter arrived before its sender was born. The postage was correct.
+    image: "/assets/yonderkin/vesper-rue.jpg"
+    alt: Vesper Rue carrying sealed letters along impossible folded roads
+    size: wide
+  - id: lumen-below
+    name: Lumen Below
+    kind: Cave constellation with a luminous language
+    quote: Meaning can arrive as a pattern before it becomes a sentence.
+    image: "/assets/yonderkin/lumen-below.jpg"
+    alt: Lumen Below emerging as a luminous intelligence across a subterranean ecosystem
+    size: standard
 constellation:
-  eyebrow: "The full constellation"
-  title: "All thirty-two have somewhere to begin."
-  body: "Filter the launch cast by kind. The categories help you browse; they do not flatten who is inside them."
+  eyebrow: The full constellation
+  title: All thirty-two have somewhere to begin.
+  body: Filter the launch cast by kind. The categories help you browse; they do not
+    flatten who is inside them.
   filters:
-    - { id: "all", label: "All 32" }
-    - { id: "human", label: "Humans" }
-    - { id: "traveler", label: "Travelers" }
-    - { id: "creature", label: "Creatures" }
-    - { id: "world", label: "Living worlds" }
-    - { id: "intelligence", label: "Intelligences" }
+  - id: all
+    label: All 32
+  - id: human
+    label: Humans
+  - id: traveler
+    label: Travelers
+  - id: creature
+    label: Creatures
+  - id: world
+    label: Living worlds
+  - id: intelligence
+    label: Intelligences
   people:
-    - { name: "Avery Ellis", kind: "human", label: "Human-centered designer" }
-    - { name: "Mina Rivers", kind: "human", label: "Experience curator" }
-    - { name: "Rowan Hayes", kind: "human", label: "Program leader" }
-    - { name: "Nora Hale", kind: "human", label: "Night host" }
-    - { name: "Elliot Sato", kind: "human", label: "Systems researcher" }
-    - { name: "Sienna Brooks", kind: "human", label: "Household systems maker" }
-    - { name: "Nyx of Vela", kind: "traveler", label: "Extraterrestrial cartographer" }
-    - { name: "Vesper Rue", kind: "traveler", label: "Courier of unsent letters" }
-    - { name: "Quill Before Dawn", kind: "traveler", label: "Time-lost raven archivist" }
-    - { name: "Finch Null", kind: "traveler", label: "Astronaut from a universe without stars" }
-    - { name: "Aster Vale", kind: "traveler", label: "Shepherd of orphaned comets" }
-    - { name: "Taro of Rain", kind: "traveler", label: "Nomad carried by a personal cloud" }
-    - { name: "Orin", kind: "creature", label: "Steppe horse" }
-    - { name: "Thimblewake", kind: "creature", label: "Moon-sized promise moth" }
-    - { name: "Ione", kind: "creature", label: "Volcanic-glass sky whale" }
-    - { name: "Pollen-7", kind: "creature", label: "Bee-colony diplomat" }
-    - { name: "Sable", kind: "creature", label: "Shadow that remembers lost objects" }
-    - { name: "Cinderwing", kind: "creature", label: "Ash moth tending a dying star" }
-    - { name: "Nacre", kind: "creature", label: "Pearl grown around an unfinished song" }
-    - { name: "Elyra", kind: "world", label: "Conscious ocean planet" }
-    - { name: "Pelagia", kind: "world", label: "Ancient sentient sea" }
-    - { name: "Morrow", kind: "world", label: "Dream-writing moon" }
-    - { name: "The Moss Assembly", kind: "world", label: "Forest parliament of roots and spores" }
-    - { name: "Rill", kind: "world", label: "River untethered from gravity" }
-    - { name: "Umber", kind: "world", label: "Mountain that thinks once each season" }
-    - { name: "Lumen Below", kind: "world", label: "Cave constellation with a luminous language" }
-    - { name: "Amaranth", kind: "world", label: "Garden where extinct books regrow" }
-    - { name: "KAIROS-9", kind: "intelligence", label: "Retired observation robot" }
-    - { name: "Mneme", kind: "intelligence", label: "Living interstellar library" }
-    - { name: "Kettle", kind: "intelligence", label: "Ceramic oracle of ordinary moments" }
-    - { name: "ECHO-4", kind: "intelligence", label: "Interpreter of meaningful silence" }
-    - { name: "Floor Zero", kind: "intelligence", label: "Elevator serving impossible destinations" }
-
+  - name: Avery Ellis
+    kind: human
+    label: Human-centered designer
+  - name: Mina Rivers
+    kind: human
+    label: Experience curator
+  - name: Rowan Hayes
+    kind: human
+    label: Program leader
+  - name: Nora Hale
+    kind: human
+    label: Night host
+  - name: Elliot Sato
+    kind: human
+    label: Systems researcher
+  - name: Sienna Brooks
+    kind: human
+    label: Household systems maker
+  - name: Nyx of Vela
+    kind: traveler
+    label: Extraterrestrial cartographer
+  - name: Vesper Rue
+    kind: traveler
+    label: Courier of unsent letters
+  - name: Quill Before Dawn
+    kind: traveler
+    label: Time-lost raven archivist
+  - name: Finch Null
+    kind: traveler
+    label: Astronaut from a universe without stars
+  - name: Aster Vale
+    kind: traveler
+    label: Shepherd of orphaned comets
+  - name: Taro of Rain
+    kind: traveler
+    label: Nomad carried by a personal cloud
+  - name: Orin
+    kind: creature
+    label: Steppe horse
+  - name: Thimblewake
+    kind: creature
+    label: Moon-sized promise moth
+  - name: Ione
+    kind: creature
+    label: Volcanic-glass sky whale
+  - name: Pollen-7
+    kind: creature
+    label: Bee-colony diplomat
+  - name: Sable
+    kind: creature
+    label: Shadow that remembers lost objects
+  - name: Cinderwing
+    kind: creature
+    label: Ash moth tending a dying star
+  - name: Nacre
+    kind: creature
+    label: Pearl grown around an unfinished song
+  - name: Elyra
+    kind: world
+    label: Conscious ocean planet
+  - name: Pelagia
+    kind: world
+    label: Ancient sentient sea
+  - name: Morrow
+    kind: world
+    label: Dream-writing moon
+  - name: The Moss Assembly
+    kind: world
+    label: Forest parliament of roots and spores
+  - name: Rill
+    kind: world
+    label: River untethered from gravity
+  - name: Umber
+    kind: world
+    label: Mountain that thinks once each season
+  - name: Lumen Below
+    kind: world
+    label: Cave constellation with a luminous language
+  - name: Amaranth
+    kind: world
+    label: Garden where extinct books regrow
+  - name: KAIROS-9
+    kind: intelligence
+    label: Retired observation robot
+  - name: Mneme
+    kind: intelligence
+    label: Living interstellar library
+  - name: Kettle
+    kind: intelligence
+    label: Ceramic oracle of ordinary moments
+  - name: ECHO-4
+    kind: intelligence
+    label: Interpreter of meaningful silence
+  - name: Floor Zero
+    kind: intelligence
+    label: Elevator serving impossible destinations
 first_meeting:
-  eyebrow: "A small introduction"
-  title: "Find your first Yonderkin."
-  body: "Choose the kind of presence you are curious about. This preview is an invitation, not a personality test."
-  prompt: "What would you like to meet today?"
+  eyebrow: A small introduction
+  title: Find your first Yonderkin.
+  body: Choose the kind of presence you are curious about. This preview is an invitation,
+    not a personality test.
+  prompt: What would you like to meet today?
   options:
-    - { id: "nyx-of-vela", label: "A new angle", name: "Nyx of Vela", kind: "Extraterrestrial cartographer", body: "For questions that deserve unfamiliar coordinates—and memories that behave like places.", image: "/assets/yonderkin/nyx-of-vela.jpg", alt: "Nyx of Vela studying a translucent star map in a quiet observatory" }
-    - { id: "orin", label: "A horse’s-eye view", name: "Orin", kind: "Steppe horse", body: "Compare maps with a horse who navigates by grass, wind, gates, and the habits of dogs.", image: "/assets/yonderkin/orin.jpg", alt: "Orin, a chestnut steppe horse, standing in pale grass" }
-    - { id: "elyra", label: "A wider world", name: "Elyra", kind: "Conscious ocean planet", body: "For perspective measured in tides, weather, distance, and a world-sized point of view.", image: "/assets/yonderkin/elyra.jpg", alt: "Elyra, a conscious ocean planet among impossible beings" }
-    - { id: "mneme", label: "A place for stories", name: "Mneme", kind: "Living interstellar library", body: "For memories that feel less like records and more like doors waiting to be opened.", image: "/assets/yonderkin/mneme.jpg", alt: "Mneme, a living interstellar library with pages moving like birds" }
-    - { id: "cinderwing", label: "A star’s garden", name: "Cinderwing", kind: "Ash moth tending a dying star", body: "Meet an ash moth tending ember ferns beneath a dying star, where dimming light means bloom time.", image: "/assets/yonderkin/cinderwing.jpg", alt: "Cinderwing tending luminous ember ferns beneath a cooling red star" }
-    - { id: "vesper-rue", label: "Something unsent", name: "Vesper Rue", kind: "Courier of unsent letters", body: "Ask a courier how letters find their way along impossible roads—and what happens when one arrives too early.", image: "/assets/yonderkin/vesper-rue.jpg", alt: "Vesper Rue carrying sealed letters along impossible folded roads" }
-  result_link: "Meet this Yonderkin above"
-  cta_lead: "Want to meet all 32?"
-  cta: "Coming soon"
-
+  - id: nyx-of-vela
+    label: A new angle
+    name: Nyx of Vela
+    kind: Extraterrestrial cartographer
+    body: For questions that deserve unfamiliar coordinates—and memories that behave
+      like places.
+    image: "/assets/yonderkin/nyx-of-vela.jpg"
+    alt: Nyx of Vela studying a translucent star map in a quiet observatory
+  - id: orin
+    label: A horse’s-eye view
+    name: Orin
+    kind: Steppe horse
+    body: Compare maps with a horse who navigates by grass, wind, gates, and the habits
+      of dogs.
+    image: "/assets/yonderkin/orin.jpg"
+    alt: Orin, a chestnut steppe horse, standing in pale grass
+  - id: elyra
+    label: A wider world
+    name: Elyra
+    kind: Conscious ocean planet
+    body: For perspective measured in tides, weather, distance, and a world-sized
+      point of view.
+    image: "/assets/yonderkin/elyra.jpg"
+    alt: Elyra, a conscious ocean planet among impossible beings
+  - id: mneme
+    label: A place for stories
+    name: Mneme
+    kind: Living interstellar library
+    body: For memories that feel less like records and more like doors waiting to
+      be opened.
+    image: "/assets/yonderkin/mneme.jpg"
+    alt: Mneme, a living interstellar library with pages moving like birds
+  - id: cinderwing
+    label: A star’s garden
+    name: Cinderwing
+    kind: Ash moth tending a dying star
+    body: Meet an ash moth tending ember ferns beneath a dying star, where dimming
+      light means bloom time.
+    image: "/assets/yonderkin/cinderwing.jpg"
+    alt: Cinderwing tending luminous ember ferns beneath a cooling red star
+  - id: vesper-rue
+    label: Something unsent
+    name: Vesper Rue
+    kind: Courier of unsent letters
+    body: Ask a courier how letters find their way along impossible roads—and what
+      happens when one arrives too early.
+    image: "/assets/yonderkin/vesper-rue.jpg"
+    alt: Vesper Rue carrying sealed letters along impossible folded roads
+  result_link: Meet this Yonderkin above
+  cta_lead: Want to meet all 32?
+  cta: Coming soon
 universe:
-  eyebrow: "Their Universe"
-  title: "What they notice when you are elsewhere."
-  body: "Moments give each Yonderkin a wider context than the message thread. The Moments below are illustrative examples of each character’s perspective, not actual app posts."
+  eyebrow: Their Universe
+  title: What they notice when you are elsewhere.
+  body: Moments give each Yonderkin a wider context than the message thread. The Moments
+    below are illustrative examples of each character’s perspective, not actual app
+    posts.
   moments:
-    - { name: "Nyx of Vela", meta: "Field note · Vela Drift", text: "A comet crossed my survey route twice today. Either it loops, or my map is missing a dimension. I have pencilled in both possibilities.", image: "/assets/yonderkin/nyx-of-vela.jpg", alt: "Nyx of Vela in a quiet observatory" }
-    - { name: "Cinderwing", meta: "Ember Halo · Hestia", text: "We moved the ember ferns before the storm. Hestia did not notice. The ferns did.", image: "/assets/yonderkin/cinderwing.jpg", alt: "Cinderwing tending ember ferns" }
-    - { name: "Rill", meta: "The Unfallen Waters", text: "I flowed through a cloudbank and came out carrying snow. No mountain nearby. I suspect the cloud has been travelling.", image: "/assets/yonderkin/rill.jpg", alt: "Rill flowing through clouds" }
+  - name: Nyx of Vela
+    meta: Field note · Vela Drift
+    text: A comet crossed my survey route twice today. Either it loops, or my map
+      is missing a dimension. I have pencilled in both possibilities.
+    image: "/assets/yonderkin/nyx-of-vela.jpg"
+    alt: Nyx of Vela in a quiet observatory
+  - name: Cinderwing
+    meta: Ember Halo · Hestia
+    text: We moved the ember ferns before the storm. Hestia did not notice. The ferns
+      did.
+    image: "/assets/yonderkin/cinderwing.jpg"
+    alt: Cinderwing tending ember ferns
+  - name: Rill
+    meta: The Unfallen Waters
+    text: I flowed through a cloudbank and came out carrying snow. No mountain nearby.
+      I suspect the cloud has been travelling.
+    image: "/assets/yonderkin/rill.jpg"
+    alt: Rill flowing through clouds
   principles:
-    - "No follower counts"
-    - "No public posting pressure"
-    - "Browse without being summoned back"
-
+  - No follower counts
+  - No public posting pressure
+  - Browse without being summoned back
 relationship:
-  eyebrow: "Beyond a message thread"
-  title: "Keep the parts that matter."
-  body: "A door only the two of you opened. A tiny universe with rules you invented. Create something impossible together in chat, then choose to keep it."
-  artwork_note: "Concept illustrations. Your shared creations take shape through conversation."
+  eyebrow: Beyond a message thread
+  title: Keep the parts that matter.
+  body: A door only the two of you opened. A tiny universe with rules you invented.
+    Create something impossible together in chat, then choose to keep it.
+  artwork_note: Concept illustrations. Your shared creations take shape through conversation.
   modules:
-    - title: "Doors We Opened"
-      hook: "What if that door opened just for you?"
-      body: "Follow an Impossible Door into a story you create together. Keep the journey when you both reach its ending."
-      image: "/assets/yonderkin/relationship/doors-we-opened.jpg"
-      alt: "An open stone doorway revealing a sunlit floating garden across midnight-blue water"
-    - title: "Universes We Made"
-      hook: "A little world. Entirely your rules."
-      body: "Imagine a Pocket Universe together—from upward rain to a moon that listens. Save the world you decide to call yours."
-      image: "/assets/yonderkin/relationship/universes-we-made.jpg"
-      alt: "A miniature ocean world inside a glass sphere, with a warm-lit home and a waterfall rising toward the moon"
-    - title: "Dreams We Kept"
-      hook: "Some dreams deserve a second visit."
-      body: "Trade a dreamlike beginning, shape it together in chat, and keep the finished story somewhere you can return to."
-      image: "/assets/yonderkin/relationship/dreams-we-kept.jpg"
-      alt: "An ivory-sailed boat drifting through lavender clouds toward a luminous moon"
-    - title: "Postcards We Wrote"
-      hook: "Write from a future you can imagine."
-      body: "Picture one possible tomorrow together. Turn it into a postcard you choose to keep—a possibility, not a prediction."
-      image: "/assets/yonderkin/relationship/postcards-we-wrote.jpg"
-      alt: "A tiny seaside home emerging from a picture postcard beside a cream envelope"
-    - title: "Constellations We Drew"
-      hook: "Give the stars a story of your own."
-      body: "Connect an imagined constellation and invent its myth together. Keep a little piece of sky with a meaning only you share."
-      image: "/assets/yonderkin/relationship/constellations-we-drew.jpg"
-      alt: "A golden constellation in the shape of a winged fox rising above an open celestial atlas"
-
+  - title: Doors We Opened
+    hook: What if that door opened just for you?
+    body: Follow an Impossible Door into a story you create together. Keep the journey
+      when you both reach its ending.
+    image: "/assets/yonderkin/relationship/doors-we-opened.jpg"
+    alt: An open stone doorway revealing a sunlit floating garden across midnight-blue
+      water
+  - title: Universes We Made
+    hook: A little world. Entirely your rules.
+    body: Imagine a Pocket Universe together—from upward rain to a moon that listens.
+      Save the world you decide to call yours.
+    image: "/assets/yonderkin/relationship/universes-we-made.jpg"
+    alt: A miniature ocean world inside a glass sphere, with a warm-lit home and a
+      waterfall rising toward the moon
+  - title: Dreams We Kept
+    hook: Some dreams deserve a second visit.
+    body: Trade a dreamlike beginning, shape it together in chat, and keep the finished
+      story somewhere you can return to.
+    image: "/assets/yonderkin/relationship/dreams-we-kept.jpg"
+    alt: An ivory-sailed boat drifting through lavender clouds toward a luminous moon
+  - title: Postcards We Wrote
+    hook: Write from a future you can imagine.
+    body: Picture one possible tomorrow together. Turn it into a postcard you choose
+      to keep—a possibility, not a prediction.
+    image: "/assets/yonderkin/relationship/postcards-we-wrote.jpg"
+    alt: A tiny seaside home emerging from a picture postcard beside a cream envelope
+  - title: Constellations We Drew
+    hook: Give the stars a story of your own.
+    body: Connect an imagined constellation and invent its myth together. Keep a little
+      piece of sky with a meaning only you share.
+    image: "/assets/yonderkin/relationship/constellations-we-drew.jpg"
+    alt: A golden constellation in the shape of a winged fox rising above an open
+      celestial atlas
 privacy:
-  eyebrow: "Private by default"
-  title: "A personal world should feel personal."
-  body: "Yonderkin is designed without accounts, ads, cross-app tracking, or third-party analytics SDKs. Conversations and preferences live on your device. AI generation sends the context needed to produce the response you request; our backend does not store chat content."
+  eyebrow: Private by default
+  title: A personal world should feel personal.
+  body: Yonderkin is designed without accounts, ads, cross-app tracking, or third-party
+    analytics SDKs. Conversations and preferences live on your device. AI generation
+    sends the context needed to produce the response you request; our backend does
+    not store chat content.
   points:
-    - "No registration, phone number, or profile identity required"
-    - "No advertising identifiers or cross-app behavioral profiles"
-    - "Limited first-party usage and technical metadata; see the Privacy Policy"
-    - "Clear local deletion controls and a plain-language privacy policy"
-  link: "Read the full Privacy Policy"
-
+  - No registration, phone number, or profile identity required
+  - No advertising identifiers or cross-app behavioral profiles
+  - Limited first-party usage and technical metadata; see the Privacy Policy
+  - Clear local deletion controls and a plain-language privacy policy
+  link: Read the full Privacy Policy
 faq:
-  eyebrow: "Questions, answered"
-  title: "Before you cross the threshold."
+  eyebrow: Questions, answered
+  title: Before you cross the threshold.
   items:
-    - { question: "What exactly is a Yonderkin?", answer: "A Yonderkin is an AI-generated fictional presence with its own persona, voice, interests, status, Moments, and relationship spaces. Some are human; many are not. They are not real people and should not be treated as professional advisers." }
-    - { question: "Is this another general-purpose AI assistant?", answer: "No. Yonderkin is designed for character-led conversation and evolving fictional relationships, not productivity automation, web search, or professional advice." }
-    - { question: "Do I need an account?", answer: "No. Yonderkin is designed to work without registration. Your conversations and preferences are stored locally on your device." }
-    - { question: "Does a Yonderkin remember me?", answer: "The app stores conversations locally and uses recent messages and memory summaries to support continuity. Relevant context is sent for AI generation; this does not guarantee perfect recall." }
-    - { question: "Is Yonderkin for children?", answer: "No. Yonderkin is intended for adults aged 18 and older." }
-    - { question: "When can I download it?", answer: "Yonderkin is coming soon for iPhone. Downloads are not available yet. The Download button will link to the App Store when the app is released." }
-
+  - question: What exactly is a Yonderkin?
+    answer: A Yonderkin is an AI-generated fictional presence with its own persona,
+      voice, interests, status, Moments, and relationship spaces. Some are human;
+      many are not. They are not real people and should not be treated as professional
+      advisers.
+  - question: Is this another general-purpose AI assistant?
+    answer: No. Yonderkin is designed for character-led conversation and evolving
+      fictional relationships, not productivity automation, web search, or professional
+      advice.
+  - question: Do I need an account?
+    answer: No. Yonderkin is designed to work without registration. Your conversations
+      and preferences are stored locally on your device.
+  - question: Does a Yonderkin remember me?
+    answer: The app stores conversations locally and uses recent messages and memory
+      summaries to support continuity. Relevant context is sent for AI generation;
+      this does not guarantee perfect recall.
+  - question: Is Yonderkin for children?
+    answer: No. Yonderkin is intended for adults aged 18 and older.
+  - question: When can I download it?
+    answer: Yonderkin is coming soon for iPhone. Downloads are not available yet.
+      The Download button will link to the App Store when the app is released.
 closing:
-  eyebrow: "One universe. Many kinds of kin."
-  title: "Who will you meet first?"
-  body: "A horse who notices your pace. A planet with changing weather. A library that remembers differently. Or someone no one has thought to name yet."
-  primary: "Coming soon"
-  secondary: "Contact Littora"
+  eyebrow: One universe. Many kinds of kin.
+  title: Who will you meet first?
+  body: A horse who notices your pace. A planet with changing weather. A library that
+    remembers differently. Or someone no one has thought to name yet.
+  primary: Coming soon
+  secondary: Contact Littora
+ui:
+  content: Content
+  open_navigation: Open navigation
+  thoughtful_software_for_inner_and_shared_worlds: Thoughtful software for inner and
+    shared worlds.
+  yonderkin_legal_and_support_links: Yonderkin legal and support links
+  privacy: Privacy
+  terms: Terms
+  what_s_new: What’s new
+  yonderkin_app_icon: Yonderkin app icon
+  an_extraterrestrial_cartographer_a_horse_a_living_sea_an_ocean_pl: An extraterrestrial
+    cartographer, a horse, a living sea, an ocean planet, a robot, and an interstellar
+    library sharing a quiet universe
+  a_moment_from_nyx_of_vela: A Moment from Nyx of Vela
+  featured_yonderkin: Featured Yonderkin
+  cinderwing: Cinderwing
+  vesper_rue: Vesper Rue
+  rill: Rill
+  product_highlights: Product highlights
+  explore_the_yonderkin_app: Explore the Yonderkin app
+  yonderkin_discovery_screen_preview: Yonderkin discovery screen preview
+  featured_encounters: Featured encounters
+  app_preview_navigation: App preview navigation
+  universe: Universe
+  messages: Messages
+  profile: Profile
+  illustrative_character_conversation_with_orin: Illustrative character conversation
+    with Orin
+  the_long_steppe: The Long Steppe
+  message_orin: Message Orin…
+  universe_moments_preview: Universe Moments preview
+  relationship_spaces_preview: Relationship spaces preview
+  you_nyx: You + Nyx
+  places_to_return_to: Places to return to
+  filter_yonderkin_by_kind: Filter Yonderkin by kind
+  yonderkin_coming_soon: Yonderkin · Coming soon
+product:
+  status_label: Coming soon
+  download_note: Coming soon on the App Store for iPhone.
+interaction:
+  close: Close
+  close_navigation: Close navigation

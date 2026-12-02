@@ -1,11 +1,12 @@
-{% assign copy = site.data.yonderkin.en %}
+{% include app-i18n/locale.html %}
+{% assign copy = app_copy %}
 {% assign app = site.data.yonderkin.app %}
 
 <main id="main-content" class="yonderkin-home">
   <section class="hero section" aria-labelledby="hero-title">
     <div class="shell hero__grid">
       <div class="hero__copy reveal">
-        <div class="yonderkin-identity"><img src="{{ '/assets/yonderkin/yonderkin-icon-current.png' | relative_url }}" alt="Yonderkin app icon" width="72" height="72"><p class="eyebrow">{{ copy.hero.eyebrow }}<span>{{ app.status_label }}</span></p></div>
+        <div class="yonderkin-identity"><img src="{{ '/assets/yonderkin/yonderkin-icon-current.png' | relative_url }}" alt="{{ app_copy.ui.yonderkin_app_icon | escape }}" width="72" height="72"><p class="eyebrow">{{ copy.hero.eyebrow }}<span>{{ app_copy.product.status_label }}</span></p></div>
         <h1 id="hero-title">
           <span class="hero__name">Yonderkin</span>
           {% for line in copy.hero.title_lines %}<span class="hero__line">{{ line }}</span>{% endfor %}
@@ -22,23 +23,23 @@
 
       <div class="hero__visual reveal reveal--late">
         <figure class="hero__art">
-          <img src="{{ '/assets/yonderkin/universe-hero.jpg' | relative_url }}" alt="An extraterrestrial cartographer, a horse, a living sea, an ocean planet, a robot, and an interstellar library sharing a quiet universe" width="1800" height="981" fetchpriority="high" decoding="async">
+          <img src="{{ '/assets/yonderkin/universe-hero.jpg' | relative_url }}" alt="{{ app_copy.ui.an_extraterrestrial_cartographer_a_horse_a_living_sea_an_ocean_pl | escape }}" width="1800" height="981" fetchpriority="high" decoding="async">
         </figure>
-        <article class="hero-signal" aria-label="A Moment from Nyx of Vela">
+        <article class="hero-signal" aria-label="{{ app_copy.ui.a_moment_from_nyx_of_vela | escape }}">
           <p>{{ copy.hero.signal_label }}</p>
           <blockquote>“{{ copy.hero.signal }}”</blockquote>
           <span>{{ copy.hero.signal_meta }}</span>
         </article>
-        <div class="hero-cast" aria-label="Featured Yonderkin">
-          <img src="{{ '/assets/yonderkin/cinderwing.jpg' | relative_url }}" alt="Cinderwing" width="1122" height="1402">
-          <img src="{{ '/assets/yonderkin/vesper-rue.jpg' | relative_url }}" alt="Vesper Rue" width="1122" height="1402">
-          <img src="{{ '/assets/yonderkin/rill.jpg' | relative_url }}" alt="Rill" width="1122" height="1402">
+        <div class="hero-cast" aria-label="{{ app_copy.ui.featured_yonderkin | escape }}">
+          <img src="{{ '/assets/yonderkin/cinderwing.jpg' | relative_url }}" alt="{{ app_copy.ui.cinderwing | escape }}" width="1122" height="1402">
+          <img src="{{ '/assets/yonderkin/vesper-rue.jpg' | relative_url }}" alt="{{ app_copy.ui.vesper_rue | escape }}" width="1122" height="1402">
+          <img src="{{ '/assets/yonderkin/rill.jpg' | relative_url }}" alt="{{ app_copy.ui.rill | escape }}" width="1122" height="1402">
           <span>+29</span>
         </div>
       </div>
     </div>
 
-    <div class="shell trust-strip reveal" aria-label="Product highlights">
+    <div class="shell trust-strip reveal" aria-label="{{ app_copy.ui.product_highlights | escape }}">
       {% for item in copy.trust_chips %}<span>{{ item }}</span>{% endfor %}
     </div>
   </section>
@@ -77,7 +78,7 @@
       <div class="product-tour reveal" data-product-tour>
         <div class="product-tour__bar">
           <p>{{ copy.product_tour.note }}</p>
-          <div class="product-tour__tabs" role="tablist" aria-label="Explore the Yonderkin app">
+          <div class="product-tour__tabs" role="tablist" aria-label="{{ app_copy.ui.explore_the_yonderkin_app | escape }}">
             {% for tab in copy.product_tour.tabs %}
               <button type="button" role="tab" id="tour-tab-{{ tab.id }}" aria-controls="tour-panel-{{ tab.id }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" tabindex="{% if forloop.first %}0{% else %}-1{% endif %}" data-tour-tab="{{ tab.id }}">{{ tab.label }}</button>
             {% endfor %}
@@ -91,8 +92,8 @@
             <p>{{ copy.product_tour.meet.body }}</p>
             <strong>{{ copy.product_tour.meet.stat }}</strong>
           </div>
-          <div class="app-preview app-preview--meet" aria-label="Yonderkin discovery screen preview">
-            <div class="app-preview__header"><span>Yonderkin</span><small>Featured encounters</small></div>
+          <div class="app-preview app-preview--meet" aria-label="{{ app_copy.ui.yonderkin_discovery_screen_preview | escape }}">
+            <div class="app-preview__header"><span>Yonderkin</span><small>{{ app_copy.ui.featured_encounters | escape }}</small></div>
             <div class="preview-kin-grid">
               {% assign preview_kin = copy.encounters.cards | slice: 0, 4 %}
               {% for kin in preview_kin %}
@@ -102,7 +103,7 @@
                 </article>
               {% endfor %}
             </div>
-            <nav class="app-preview__nav" aria-label="App preview navigation"><span aria-current="page">Yonderkin</span><span>Universe</span><span>Messages</span><span>Profile</span></nav>
+            <nav class="app-preview__nav" aria-label="{{ app_copy.ui.app_preview_navigation | escape }}"><span aria-current="page">Yonderkin</span><span>{{ app_copy.ui.universe | escape }}</span><span>{{ app_copy.ui.messages | escape }}</span><span>{{ app_copy.ui.profile | escape }}</span></nav>
           </div>
         </section>
 
@@ -112,13 +113,13 @@
             <h3>{{ copy.product_tour.talk.title }}</h3>
             <p>{{ copy.product_tour.talk.body }}</p>
           </div>
-          <div class="app-preview app-preview--chat" aria-label="Illustrative character conversation with Orin">
-            <div class="chat-preview__person"><img src="{{ '/assets/yonderkin/orin.jpg' | relative_url }}" alt="" width="160" height="200"><div><strong>Orin</strong><span>The Long Steppe</span></div></div>
+          <div class="app-preview app-preview--chat" aria-label="{{ app_copy.ui.illustrative_character_conversation_with_orin | escape }}">
+            <div class="chat-preview__person"><img src="{{ '/assets/yonderkin/orin.jpg' | relative_url }}" alt="" width="160" height="200"><div><strong>{{ app_common.ui.orin | escape }}</strong><span>{{ app_copy.ui.the_long_steppe | escape }}</span></div></div>
             <p class="chat-preview__label">{{ copy.product_tour.talk.sample_label }}</p>
             {% for message in copy.product_tour.talk.messages %}
               <div class="chat-bubble chat-bubble--{{ message.role }}">{{ message.text | escape }}</div>
             {% endfor %}
-            <div class="chat-preview__composer" aria-hidden="true"><span>Message Orin…</span><b>↑</b></div>
+            <div class="chat-preview__composer" aria-hidden="true"><span>{{ app_copy.ui.message_orin | escape }}</span><b>↑</b></div>
           </div>
         </section>
 
@@ -128,7 +129,7 @@
             <h3>{{ copy.product_tour.universe.title }}</h3>
             <p>{{ copy.product_tour.universe.body }}</p>
           </div>
-          <div class="app-preview app-preview--moments" aria-label="Universe Moments preview">
+          <div class="app-preview app-preview--moments" aria-label="{{ app_copy.ui.universe_moments_preview | escape }}">
             {% for moment in copy.universe.moments limit: 2 %}
               <article class="preview-moment">
                 <img src="{{ moment.image | relative_url }}" alt="" width="140" height="140" loading="lazy" decoding="async">
@@ -144,8 +145,8 @@
             <h3>{{ copy.product_tour.keep.title }}</h3>
             <p>{{ copy.product_tour.keep.body }}</p>
           </div>
-          <div class="app-preview app-preview--keep" aria-label="Relationship spaces preview">
-            <div class="keep-preview__header"><img src="{{ '/assets/yonderkin/nyx-of-vela.jpg' | relative_url }}" alt="" width="120" height="120"><div><strong>You + Nyx</strong><span>Places to return to</span></div></div>
+          <div class="app-preview app-preview--keep" aria-label="{{ app_copy.ui.relationship_spaces_preview | escape }}">
+            <div class="keep-preview__header"><img src="{{ '/assets/yonderkin/nyx-of-vela.jpg' | relative_url }}" alt="" width="120" height="120"><div><strong>{{ app_copy.ui.you_nyx | escape }}</strong><span>{{ app_copy.ui.places_to_return_to | escape }}</span></div></div>
             {% for module in copy.relationship.modules limit: 4 %}
               <article><span>0{{ forloop.index }}</span><div><strong>{{ module.title }}</strong><small>{{ module.hook }}</small></div><b aria-hidden="true">›</b></article>
             {% endfor %}
@@ -180,7 +181,7 @@
           <div><p class="eyebrow">{{ copy.constellation.eyebrow }}</p><h3 id="constellation-title">{{ copy.constellation.title }}</h3></div>
           <p>{{ copy.constellation.body }}</p>
         </div>
-        <div class="constellation__filters" role="group" aria-label="Filter Yonderkin by kind">
+        <div class="constellation__filters" role="group" aria-label="{{ app_copy.ui.filter_yonderkin_by_kind | escape }}">
           {% for filter in copy.constellation.filters %}<button type="button" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}" data-character-filter="{{ filter.id }}">{{ filter.label }}</button>{% endfor %}
         </div>
         <ul class="constellation__list" aria-live="polite">
@@ -205,7 +206,7 @@
           <img src="{{ first_match.image | relative_url }}" alt="{{ first_match.alt }}" width="1122" height="1402" loading="lazy" decoding="async" data-match-image>
           <div><p data-match-kind>{{ first_match.kind }}</p><h4 data-match-name>{{ first_match.name }}</h4><p data-match-body>{{ first_match.body }}</p><a class="text-link" href="#kin-{{ first_match.id }}" data-match-link>{{ copy.first_meeting.result_link }}</a></div>
         </article>
-        <div class="first-meeting__cta"><p><strong>{{ copy.first_meeting.cta_lead }}</strong> {{ app.download_note }}</p>{% include yonderkin-download-link.html class="button button--small" %}</div>
+        <div class="first-meeting__cta"><p><strong>{{ copy.first_meeting.cta_lead }}</strong> {{ app_copy.product.download_note }}</p>{% include yonderkin-download-link.html class="button button--small" %}</div>
       </div>
     </div>
   </section>
@@ -254,7 +255,7 @@
 
   <section class="privacy section" id="privacy" aria-labelledby="privacy-title">
     <div class="shell privacy__panel reveal">
-      <div class="privacy__copy"><p class="eyebrow">{{ copy.privacy.eyebrow }}</p><h2 id="privacy-title">{{ copy.privacy.title }}</h2><p>{{ copy.privacy.body }}</p><a class="text-link" href="{{ '/apps/yonderkin/privacy-policy/' | relative_url }}">{{ copy.privacy.link }}</a></div>
+      <div class="privacy__copy"><p class="eyebrow">{{ copy.privacy.eyebrow }}</p><h2 id="privacy-title">{{ copy.privacy.title }}</h2><p>{{ copy.privacy.body }}</p><a class="text-link" href="{{ app_root | append: 'privacy-policy/' | relative_url }}">{{ copy.privacy.link }}</a></div>
       <ul class="privacy__list">{% for point in copy.privacy.points %}<li>{{ point }}</li>{% endfor %}</ul>
     </div>
   </section>
@@ -274,9 +275,9 @@
         {% include yonderkin-download-link.html class="button button--light" %}
         <a class="text-link text-link--light" href="mailto:{{ app.support_email }}">{{ copy.closing.secondary }}</a>
       </div>
-      {% unless app.availability == 'released' %}<p class="closing__note">{{ app.download_note }}</p>{% endunless %}
+      {% unless app.availability == 'released' %}<p class="closing__note">{{ app_copy.product.download_note }}</p>{% endunless %}
     </div>
   </section>
 
-  {% unless app.availability == 'released' %}<aside class="mobile-launch" data-mobile-launch><span>Yonderkin · Coming soon</span>{% include yonderkin-download-link.html class="mobile-launch__link" %}</aside>{% endunless %}
+  {% unless app.availability == 'released' %}<aside class="mobile-launch" data-mobile-launch><span>{{ app_copy.ui.yonderkin_coming_soon | escape }}</span>{% include yonderkin-download-link.html class="mobile-launch__link" %}</aside>{% endunless %}
 </main>

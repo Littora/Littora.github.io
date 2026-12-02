@@ -1,5 +1,6 @@
 ---
-layout: minglewild
+app_subpage: privacy-policy
+layout: minglewild-document
 lang: en
 title: "Minglewild Privacy Policy"
 description: "The home of Minglewild’s privacy policy. Contact Littora with privacy questions."

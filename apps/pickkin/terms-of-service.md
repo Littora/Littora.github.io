@@ -1,5 +1,6 @@
 ---
-layout: pickkin
+app_subpage: terms-of-service
+layout: pickkin-document
 lang: en-US
 title: "Pickkin Terms of Service"
 description: "Terms of Service information for Pickkin."
@@ -10,7 +11,7 @@ permalink: /apps/pickkin/terms-of-service/
 
 These Terms of Service ("**Terms**") govern your use of the Pickkin iOS application and its related AI decision-help services (collectively, the "**Service**"). "**We**," "**us**," and "**our**" refer to the operator of the Service.
 
-By downloading or using the Service, you agree to these Terms. If you do not agree, do not use the Service. Our [Privacy Policy](https://littora.art/apps/pickkin/privacy-policy/) explains how information is handled and is incorporated into these Terms.
+By downloading or using the Service, you agree to these Terms. If you do not agree, do not use the Service. Our [Privacy Policy]({{ '/apps/pickkin/privacy-policy/' | relative_url }}) explains how information is handled and is incorporated into these Terms.
 
 ## 1) Eligibility
 

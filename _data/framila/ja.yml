@@ -1,0 +1,212 @@
+hero:
+  eyebrow: 意味のある写真を撮るための小さなスタジオ
+  title: 大切な瞬間に、
+  second_line: ふさわしい額縁を。
+  body: お気に入りの写真を美しいフレームに入れて記念品に仕上げましょう。裏面に物語を追加します。近くに置いておくか、印刷するか、その場にいた人に渡してください。
+  secondary: フレームを探索する
+story:
+  title: 写真には一瞬が刻まれています。
+  second_line: あなたは物語を持っています。
+  body: 場所。デート。忘れたくない言葉。写真の裏側を作り、表面は美しくシンプルにしてください。
+  quote: あなたはそれを普通の午後と呼んだ。私は永遠にそれを思い出すと思う。
+  place: 日曜日、あなたと一緒に
+  date: 5月 2024
+faq:
+- question: Framila はオフラインでも動作しますか?
+  answer: はい。アカウントなしで、デバイスで写真を作成、編集、保存、エクスポートします。 iCloud まずはダウンロードしてください Premium 接続します
+    Apple.
+- question: 無料で何が作れるの？
+  answer: まずはギャラリー、記念品、ポートレートから始めましょう。マット、色、トリミング、キャプション、日付をカスタマイズします。裏面にストーリーと実際の手書き文字を追加します。作業内容を保存し、透かしなしの
+    PNG を 1,600 ピクセル幅または 2 ページ A4 PDF でエクスポートします。
+- question: Premium は何を追加しますか?
+  answer: 家宝、ノワール、リネンのフレーム、2 枚の写真の昔と今の構図、PNG は 3,200 ピクセル幅でエクスポートされます。アプリでは月次および年次のサブスクリプションが利用でき、現在の価格を確認できます。保存された
+    Premium 作品は、サブスクリプションが終了しても引き続き編集およびエクスポートできます。新しい Premium デザインにはアクティブなアクセスが必要です。
+- question: 自分の手書き文字を使用できますか?
+  answer: はい。指で背中に書きや絵を描きなさい。あなたのストロークはキープと輸出の一部になります。
+- question: 両面を印刷または共有できますか?
+  answer: 前面、背面、またはその両方を個別の PNG としてエクスポートします。印刷するには、各ページの片面を含む 2 ページの A4 PDF をエクスポートし、システム共有シートを使用します。印刷の鮮明さは、元の写真とトリミングによって異なります。
+    Framila は、物理的なフレームや印刷配信サービスを提供しません。
+- question: 写真やキープはどこに保存されていますか?
+  answer: あなたのライブラリは、あなたのデバイスにとどまります。Framilaには、アカウント、広告、アプリ分析、または開発者のクラウドストレージがありません。元の写真は変更されません。デバイスのバックアップは、あなたのiOS設定に従っています。Framilaを削除すると、そのローカルライブラリを削除できるため、重要な作業をファイルにエクスポートして保管します。
+- question: どのデバイスと言語がサポートされていますか?
+  answer: Framila は、iOS 17 以降で iPhone をサポートします。アプリはシステム言語に従い、英語、ドイツ語、フランス語、イタリア語、日本語、韓国語、ノルウェー語ブークモール語をサポートします。
+ui:
+  framila_home: Framila ホーム
+  download_framila_on_the_app_store: App Store で Framila をダウンロード
+  a_little_care_for_what_matters: 大切なものに少しだけ気を配る。
+  framila_information: Framila情報
+  three_free_frames_to_begin_no_account_needed: 開始するには 3 つの無料フレームがあります。アカウントは必要ありません。
+  a_memory_in_your_words: 思い出、あなたの言葉で
+  an_ordinary: 普通の
+  afternoon: こんにちは
+  a_memory: 思い出
+  forever: 永遠に
+  a_photograph: 写真。
+  a_little_more_meaning: もう少し意味を。
+  illustrative_keepsake_sample_photograph_story: イラスト記念品・作例写真＆ストーリー
+  explore_what_makes_a_framila_keepsake: Framila の記念品の特徴を探る
+  a_frame_that_feels_right: ちょうどいい感じのフレーム。
+  thoughtful_proportions_quiet_materials: 考え抜かれたプロポーション。静かな素材。
+  your_story_on_the_back: あなたの物語、裏面。
+  personal_words_real_handwriting: 個人的な言葉。本物の手書き。
+  made_to_leave_the_screen: 画面から離れるように作られました。
+  share_or_print_no_watermark: 共有または印刷します。透かしはありません。
+  preview_a_free_frame_style: 無料のフレーム スタイルをプレビューする
+  choose_a_sample_photograph: サンプル写真を選択してください
+  milo_at_home_march_2024: マイロ、自宅 · 3月 2024
+  illustrative_photos_frames_make_either_your_own: イラスト写真とフレーム · どちらかを自分のものにしましょう
+  01_give_it_a_frame: 01 / フレームを与えてください
+  less_decoration: 装飾が少ない。
+  more_photograph: さらに写真。
+  considered_proportions_quiet_materials_room_to_breathe_start_with: 比率を考慮しました。静かな素材。呼吸するための部屋。完全な構成から始めて、あらゆる細部を自分のものにしましょう。
+  portrait_square_or_landscape: 縦向き、正方形、または横向き
+  mat_width_muted_palettes_photo_inspired_colors: マット幅、落ち着いたパレット、写真からインスピレーションを得たカラー
+  keep_the_whole_photo_or_choose_your_crop: 写真全体を保存するか、トリミングを選択します
+  a_name_a_date_a_little_note_only_if_you_want: 名前、日付、ちょっとしたメモ - ご希望の場合のみ
+  02_keep_the_words_too: 02 / 言葉も残して
+  a_handwriting_only_you_know: あなただけが知っている手書き。
+  write_with_your_finger_a_signature_a_small_drawing_a_few_imperfec: 指で書きなさい。署名、小さな絵、いくつかの不完全な言葉です。ときどき、これらが最良の部分です。
+  make_something_personal: 何かを個人的なものにする
+  illustrative_handwritten_signature: イラスト入りの手書きサイン
+  the_story_behind_the_photo: 写真の裏話
+  flip_the_keepsake: 記念品をひっくり返す
+  the_back_illustrative_story_handwriting: 裏・絵物語＆手書き
+  03_then_now: 03 / 当時と今
+  two_photographs: 写真2枚。
+  all_the_years_between: その間のすべての年。
+  the_first_day_of_school_and_graduation_the_day_you_moved_in_and_t: 入学と卒業の初日。引っ越した日も、引っ越した日も。何年も離れた同じ場所。
+  bring_two_photos_together_with_one_frame_their_dates_and_a_few_wo: 2 枚の写真を 1 つのフレーム、日付、一言添えてご持参ください。二人の間の距離自体が物語を語ります。
+  the_same_alpine_lake_in_early_summer_with_green_trees_and_a_rowin: 緑の木々と手漕ぎボートのある初夏の同じ高山湖
+  june_2018: 6月 2018
+  the_alpine_lake_in_autumn_with_golden_leaves_and_a_rowing_boat: 黄金色の紅葉と手漕ぎボートの秋の高山湖
+  october_2024: 10月 2024
+  the_same_lake_a_different_chapter: 同じ湖です。別の章。
+  illustrative_two_photo_composition_sample_photos_dates: イラスト2枚構成・作例写真＆日付
+  from_your_camera_roll_to_something_more: カメラロールからさらに何かへ
+  keep_it_show_it: そのままにしておいてください。見せてください。
+  give_it_with_love: 愛情を持って与えてください。
+  a_finished_keepsake_is_made_to_leave_the_editor_decide_how_you_wa: 編集者を去るために完成した記念品が作られます。どのように保持するかを決めてください。
+  no_watermark: 透かしなし
+  a_collection_that_stays_close: ずっと身近にあるコレクション。
+  save_on_your_device_search_your_stories_find_a_favorite_and_retur: デバイスに保存します。ストーリーを検索してお気に入りを見つけ、重要な瞬間に戻りましょう。
+  a_photo_a_story_or_both: 写真、ストーリー、またはその両方。
+  share_the_front_the_back_or_both_as_separate_images_no_watermark_: 前面、背面、または両方を別の画像として共有します。写真とその意味の間に透かしは入りません。
+  something_you_can_hold: 掴めるもの。
+  export_a_two_page_a4_pdf_for_printing_slip_it_into_a_card_put_it_: 印刷用に 2 ページの A4
+    PDF をエクスポートします。カードに入れたり、壁に貼ったり、愛する人に贈ったりしてください。
+  illustration_of_family_pet_and_travel_keepsakes_stored_in_a_local: 地元の iPhone コレクションに保管されている家族、ペット、旅行の記念品のイラスト
+  my_memories: 私の思い出
+  saved_on_this_iphone: この iPhone に保存されました
+  then_now: 当時と今
+  two_chapters_together: 2 つの章を一緒に
+  your_studio: あなたのスタジオ
+  even_in_airplane_mode: 機内モードでも。
+  illustrative_local_collection: 説明的な地元のコレクション
+  a_complete_studio_on_your_iphone: iPhone で完全なスタジオを実現
+  your_studio_0588a7: あなたのスタジオ。
+  wherever_you_are: どこにいても。
+  on_a_long_journey_in_a_quiet_corner_somewhere_with_no_signal_turn: 長い旅の途中。静かな一角にあります。信号のない場所。最初のトリミングから最終的なエクスポートまで、写真を意味のあるものに変えます。
+  make_the_whole_keepsake_offline: 記念品全体をオフラインにします。
+  choose_a_frame_write_on_the_back_save_and_export_every_creative_s: フレームを選択し、裏面に書き込み、保存してエクスポートします。クリエイティブなあらゆる作業は
+    Wi-Fi なしでも機能します。
+  your_collection_stays_on_your_iphone: あなたのコレクションはあなたのiPhoneにとどまります。
+  no_account_to_open_no_ads_or_app_analytics_just_your_photos_your_: 開設する口座はありません。広告やアプリ分析はありません。写真、言葉、そしてそれらを保管する場所だけ。
+  download_icloud_only_photos_first_purchases_and_restores_connect_: まず、iCloud のみの写真をダウンロードします。購入と復元は
+    Apple に接続します。貴重な記念品を保管のために輸出します。
+  a_few_thoughtful_touches: いくつかの思慮深いタッチ
+  one_photo_is_all_it_takes: 必要なのは写真 1 枚だけです。
+  choose_what_matters: 重要なものを選択してください。
+  a_person_a_place_a_wonderfully_ordinary_afternoon_pick_a_photo_fr: 人、場所、素晴らしく平凡な午後。ライブラリから写真を選択します。
+  give_it_a_little_care: 少し気をつけてください。
+  find_its_frame_adjust_the_space_and_colors_add_a_date_a_story_or_: そのフレームを見つけてください。空間や色を調整します。日付、ストーリー、手書きの文字を追加します。
+  make_it_a_keepsake: 記念品にしてください。
+  save_it_to_your_collection_export_share_or_print_it_whenever_you_: あなたのコレクションに保存してください。準備ができたら、いつでもエクスポート、共有、印刷できます。
+  begin_with_a_photograph: 写真から始める
+  meaning_comes_free: 意味は自由に生まれます。
+  more_possibilities_with_premium: Premium でさらなる可能性。
+  a_beautiful_place_to_start: スタートするには美しい場所です。
+  everything_you_need_for_a_single_photo_keepsake: 1 枚の写真の記念品に必要なものがすべて揃っています。
+  gallery_keepsake_portrait_frames: ギャラリー、記念品、ポートレートフレーム
+  colors_mat_width_crop_caption_date: 色、マットの幅、トリミング、キャプション、日付
+  a_story_real_handwriting_on_the_back: 裏面にはストーリーと本物の手書き文字
+  local_collection_search_favorites: ローカルのコレクション、検索、お気に入り
+  1_600_pixel_png_two_page_a4_pdf_exports: 1,600-ピクセル PNG および 2 ページ A4 PDF エクスポート
+  a_wider_world_of_keepsakes: 記念品の世界がさらに広がります。
+  for_more_ways_to_tell_your_story: あなたのストーリーを伝えるその他の方法については。
+  everything_in_framila: Framila のすべて
+  heirloom_noir_linen_frames: 家宝、ノワール、リネンのフレーム
+  two_photo_then_now_compositions: 2 枚の写真の昔と今の構図
+  3_200_pixel_png_exports: 3,200-ピクセル PNG エクスポート
+  saved_premium_works_stay_editable_after_expiry: 保存された Premium 作品は有効期限が切れても編集可能です
+  monthly_or_yearly_current_prices_appear_in_the_app: 毎月または毎年。現在の価格がアプリに表示されます。
+  the_useful_details: 役立つ詳細
+  a_few_things: いくつかのこと
+  you_might_wonder: 不思議に思うかもしれない
+  framila_app_icon: Framila アプリアイコン
+  there_s_probably_a_photo_you_re_thinking_of: きっと思い当たる写真があるはずです。
+  give_it: あげてください
+  a_place_to_stay: 滞在場所だ
+  make_something_worth_keeping: 残しておく価値のあるものを作りましょう。
+  for_iphone_ios_17_or_later: iPhone・iOS 17以降用
+  the_frames: フレーム
+  preview_photo: "%name% 写真のプレビュー"
+product:
+  styles:
+  - id: gallery
+    name: ギャラリー
+    premium: false
+    description: 繊細で控えめなフレーム。アイボリーの広々とした空間。写真が最初です。
+  - id: keepsake
+    name: 記念品
+    premium: false
+    description: 温かみのある紙、柔らかい木製のエッジ、そして意味のある小さなメモを書き込めるスペース。
+  - id: portrait
+    name: 肖像画
+    premium: false
+    description: 名前、日付、記憶に残るマイルストーンのための、落ち着いたフォーマルな設定。
+  - id: heirloom
+    name: 家宝
+    premium: true
+    description: ウォルナットの静かな温もり。
+  - id: noir
+    name: ノワール
+    premium: true
+    description: 木炭と上質な真鍮のエッジ。
+  - id: linen
+    name: リネン
+    premium: true
+    description: 柔らかくナチュラルなリネンの色合い。
+  memories:
+    family:
+      label: 家族
+      image: "/assets/framila/memory-family.webp"
+      alt: 日の当たる庭で静かな午後を過ごす母と娘
+      caption: 日曜日、あなたと一緒に
+      date: 5月 2024
+      width: 900
+      height: 1125
+    companion:
+      label: コンパニオン
+      image: "/assets/framila/memory-companion.webp"
+      alt: 太陽の光が当たるキッチンの出入り口で休むゴールデンレトリバー
+      caption: マイロ、家にいるよ
+      date: 3月 2024
+      width: 900
+      height: 1125
+    lake:
+      label: 場所
+      image: "/assets/framila/memory-autumn.webp"
+      alt: 黄金色の木々や山々を望む静かな高山の湖に浮かぶ木造船
+      caption: 湖畔の一日
+      date: 10月 2024
+      width: 900
+      height: 1125
+interaction:
+  the_front_illustrative_keepsake: 正面・イラスト記念品
+structured_features:
+- オフラインでの写真のフレーミング
+- 6つのフレームコレクション
+- 裏面には個人的なストーリーと手書き
+- Premium を使用した 2 枚の写真の昔と今の構図
+- 地元の図書館、検索、お気に入り
+- 透かしなしの PNG および 2 ページの A4 PDF エクスポート

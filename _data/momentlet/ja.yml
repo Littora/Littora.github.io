@@ -1,0 +1,141 @@
+seo:
+  title: Momentlet — あなたの瞬間をアートに変えましょう
+  description: 瞬間を説明し、どのように感じるべきかを選択し、保存、再訪、保存、共有できる AI 生成画像に変換します。
+nav:
+  how: 仕組み
+  styles: スタイル
+  premium: Premium
+  download: ダウンロード
+hero:
+  title: あのときの気持ちを、残そう。
+  body: あなた自身の言葉でその瞬間を説明してください。視覚的な感覚を選択してください。 Momentlet は、それを保存する価値のある 1 つの画像に変換します。
+  primary: iPhone用のダウンロード
+  secondary: どのように機能するか見てみましょう
+  note: 無料で始められます · アカウントは必要ありません · 広告はありません
+  preview_label: イラストレーション・モーメント・ナチュラル
+  preview_description: 雨が降った後、雲が開いて海に光が差し込んだときのコーヒー。
+opening:
+  title: 絵になる前に感覚として記憶に残っているものもあります。
+  body: Momentlet はそこから始まります。天気、光、隣にいた人、写真に撮りきれない部分など、重要な細部を映し出します。 Momentlet は、プロンプト言語を学ぶ必要がなく、視覚的な形式を提供します。
+  artwork_title: 雨の後のコーヒー
+  artwork_note: ナチュラル · すぐに保管、保存、共有できます
+how:
+  title: いくつかの言葉から瞬間まで。
+  body: 1 つの焦点を絞ったパスにより、エクスペリエンスは軽く、明確で、個人的なものになります。
+  steps:
+  - number: '01'
+    title: 何が起こったのか説明してください
+    body: 自然に書くこと。場所、小さな細部、人、光、または単純にシーンがあなたと一緒に滞在する方法。
+  - number: '02'
+    title: どのように感じるべきかを選択してください
+    body: 正直で自然なものから、柔らかく描かれたもの、夢のようなもの、ノスタルジックなものまで、6 つの視覚的な感情から 1 つを選択します。
+  - number: '03'
+    title: 画像を残しておく
+    body: あなたの完成したモーメントは、その元の説明、視覚感、日付で地元の図書館に参加します。
+styles:
+  title: 設定ではなく、感覚を選択してください。
+  body: それぞれの感情があなたの瞬間に明確な視覚的言語を与え、選択を理解しやすく保ちます。
+  items:
+  - id: natural
+    name: ナチュラル
+    note: 人生に忠実
+    access: 付属
+  - id: cinematic
+    name: 映画的な
+    note: 光と奥行き
+    access: 付属
+  - id: editorial
+    name: 社説
+    note: クリーンで洗練された
+    access: 付属
+  - id: watercolor
+    name: 水彩
+    note: 柔らかくて塗装されている
+    access: Premium
+  - id: dreamlike
+    name: 夢のような
+    note: 明るくて超現実的
+    access: Premium
+  - id: nostalgic
+    name: 懐かしい
+    note: 温かい映画の記憶
+    access: Premium
+library:
+  title: 出力のストリームではありません。あなたの瞬間のライブラリ。
+  body: 成功した創作物はすべて、その絵とそれを形作った言葉や感情を一緒に保ちます。後で戻って、お気に入りにマークを付けたり、写真に保存したり、好きな方法で共有したりできます。
+  points:
+  - ローカルの Moment ライブラリに保存されます
+  - 元の説明、視覚的感覚、日付をまとめて保存
+  - 個々のモーメントをお気に入り、保存、共有、または削除する
+premium:
+  title: 大切なものをもっと大切にしましょう。
+  body: 無料で始めて、最初の瞬間を作りましょう。さらにスペースを作りたい場合は、Premium をご利用ください。
+  free_badge: 支払いなし
+  free_title: 3 の無料モーメントから始めましょう
+  free_price: "$0"
+  free_price_term: 始めよう
+  free_note: Momentlet が記憶から何を作ることができるかを確認するために必要なすべてが揃っています。
+  free_features:
+  - 3 の成功した作品
+  - 自然、映画、エディトリアル
+  - 終わった瞬間をすべて保存して共有する
+  free_cta: 無料で始める
+  free_reassurance: アカウントなし、カードなし、広告なし
+  saving: 年間 52% を節約
+  paid_title: Premium で創作を続けましょう
+  monthly_equivalent_price: "$3.33"
+  monthly_equivalent_term: "/ 月"
+  yearly_billing_note: "$39.99 で毎年請求されます"
+  features:
+  - サブスクリプション月ごとの 100 作品
+  - すべての6の視覚的な感情
+  - 新しい Premium スタイルが到着次第
+  monthly_note: 毎月の方がいいですか？月額 $6.99。
+  cta: ダウンロードMomentlet
+  price_note: 最終的な現地価格は、購入前に App Store に表示されます。
+faq:
+  title: 最初の瞬間を作る前に。
+  items:
+  - question: AI プロンプトの書き方を知る必要がありますか?
+    answer: いいえ、その瞬間を自分の言葉で説明してください。 Momentlet は、説明と選択した視覚的な感覚を組み合わせます。
+  - question: 画像は私の記憶と正確に一致しますか?
+    answer: いつもではありません。 AI によって生成された画像は視覚的に解釈されたものであり、人物、物体、テキスト、または細部が変更または省略される場合があります。
+  - question: 購読せずに Momentlet を試すことはできますか?
+    answer: はい。ナチュラル、シネマティック、エディトリアルの3作品まで完成できます。
+  - question: Premiumには何が含まれますか?
+    answer: Premium には、サブスクリプション月ごとに最大 100 の成功した作品、現在のすべての視覚感、および到着時の新しい Premium スタイルが含まれます。
+  - question: 失敗した世代が私の手当を使用しますか?
+    answer: いいえ。作成は、有効な画像がローカルの Moment ライブラリに正常に保存された後にのみカウントされます。
+  - question: 私のモーメントはどこに保存されますか?
+    answer: 完成したモーメントライブラリは、このデバイスにローカルに保存されます.Momentletは現在、クラウド同期、バックアップ、またはクロスデバイスリカバリを提供していません。
+closing:
+  title: 何を保管しますか?
+  body: 静かな朝。雨上がりの道。旅の最後の灯り。何が起こったのかから始めましょう。Momentlet はそれを可視化するのに役立ちます。
+  primary: iPhone用のダウンロード
+download_modal:
+  title: App Store の準備がほぼ完了しました。
+  body: Momentlet は App Store のレビューを準備中です。リリースが利用可能になるとすぐに、ダウンロードがここで開かれます。
+  close: 分かりました
+  support: サポートに連絡する
+ui:
+  illustrative_momentlet_creation_preview: Momentlet 作成プレビューの説明
+  what_would_you_like_to_keep: 何を保管しておきたいですか?
+  selected_visual_feeling: 選ばれた視覚感
+  natural: ナチュラル
+  cinematic: 映画的な
+  editorial: 社説
+  a_quiet_coastal_table_with_two_cups_after_rain_at_sunset: 日没時の雨上がりの静かな海岸沿いのテーブルとカップ
+    2 杯
+  today: 今日
+  a_finished_momentlet_keepsake_showing_two_cups_beside_the_sea_aft: 完成した Momentlet
+    の記念品には、雨上がりの海辺で 2 つのカップが表示されています
+  illustrative_moment_library_preview: イラストレーションモーメントライブラリのプレビュー
+  moments: 瞬間
+  natural_today: ナチュラル・トゥデイ
+  watercolor: 水彩
+  momentlet_app_icon: Momentlet アプリアイコン
+  where_feeling_is_held_explored_and_brought_into_form: 感情が保持され、探索され、形にされます。
+  momentlet_legal_and_support_links: Momentlet 法的リンクとサポート リンク
+  momentlet_home: Momentlet ホーム
+interaction:
+  close: 閉じる

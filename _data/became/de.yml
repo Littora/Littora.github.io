@@ -1,0 +1,231 @@
+hero:
+  title: Für die Meilensteine
+  accent: die dich prägen.
+  description: Zeichnen Sie bedeutende Erfolge, Wendepunkte und Lebensereignisse auf.
+    Verfeinern Sie Ihre Worte mit optionaler KI, wählen Sie eine schöne Präsentation
+    und bauen Sie eine Sammlung auf, zu der es sich lohnt, wiederzukommen.
+  note: Kein Konto erforderlich. Ihre Sammlung bleibt auf Ihrem Gerät.
+examples:
+  graduation:
+    title: Mein Abschluss
+    date: Juni 18, 2026
+    datetime: '2026-06-18'
+    category: Persönliches Wachstum
+    image: "/assets/became/became-horizon.svg"
+    description: Drei Jahre Lernen, lange Nächte und stetige Arbeit. Heute habe ich
+      meinen Abschluss gemacht und bin stolz auf die Hingabe, die nötig war, um hierher
+      zu kommen.
+  career:
+    title: Ein neues Kapitel in meiner Karriere
+    date: April 7, 2026
+    datetime: '2026-04-07'
+    category: Karriere
+    image: "/assets/became/became-ascent.svg"
+    description: Ich schlüpfte in eine Rolle, auf die ich jahrelang hingearbeitet
+      hatte. Eine neue Verantwortung und eine bedeutungsvolle Anerkennung dafür, wie
+      weit ich gekommen bin.
+  marathon:
+    title: Mein erster Marathon
+    date: Oktober 20, 2025
+    datetime: '2025-10-20'
+    category: Persönliches Wachstum
+    image: "/assets/became/became-horizon.svg"
+    description: Nach sechs Monaten konsequenten Trainings absolvierte ich meinen
+      ersten Marathon. Das Überqueren der Ziellinie war ein großer persönlicher Erfolg
+      und die Verwirklichung eines Ziels, auf das ich monatelang hingearbeitet hatte.
+presentations:
+- id: gallery
+  name: Galerie
+  description: Ein bildorientiertes Cover mit einem auffälligen Titel. Geben Sie der
+    Leistung einen eigenen Raum.
+- id: editorial
+  name: Leitartikel
+  description: Ein durchdachtes Datum, eine Überschrift und eine Beschreibung. Lassen
+    Sie Ihre Worte die Führung übernehmen.
+- id: postcard
+  name: Postkarte
+  description: Ein wunderschön gerahmtes Bild mit persönlicher Bildunterschrift. Ein
+    Meilenstein, den Sie teilen können.
+faqs:
+- question: Was gehört in Became?
+  answer: 'Bedeutende Erfolge, Wendepunkte und Lebensereignisse: ein Abschluss, ein
+    Karrieremeilenstein, eine Beziehung, eine bedeutungsvolle Erfahrung oder eine
+    Entscheidung, die Ihre Richtung geändert hat. Wählen Sie, was eine bleibende Aufzeichnung
+    verdient.'
+- question: Muss ich KI nutzen?
+  answer: Nein. Sie können eine Präsentation selbst schreiben, bearbeiten, speichern
+    und auswählen. Fügen Sie Ihr eigenes Foto hinzu, behalten Sie das gestaltete Cover
+    bei oder wählen Sie eine optionale KI-Verfeinerung und Illustration.
+- question: Kann ich Became offline verwenden?
+  answer: Die manuelle Aufzeichnung, Ihre gespeicherte Sammlung und Präsentationsoptionen
+    funktionieren offline. Für die KI-Generierung und den App Store-Kauf oder die
+    Wiederherstellung ist eine Internetverbindung erforderlich.
+- question: Wo werden meine Unterlagen aufbewahrt?
+  answer: Ihre Aufzeichnungen und Fotos bleiben in der App auf Ihrem Gerät und sind
+    in der Gerätesicherung enthalten. Sie können in den Einstellungen auch ein Became-Backup
+    exportieren und importieren. Became erfordert kein Konto und bietet keine Cloud-Sammlungssynchronisierung.
+- question: Welche Geräte und Sprachen werden unterstützt?
+  answer: Became ist für iPhone mit iOS 17 oder höher konzipiert. Die App unterstützt
+    Englisch, Deutsch, Französisch, Italienisch, Japanisch, Koreanisch und Norwegisch
+    (Bokmål).
+download_modal:
+  title: Became ist fast fertig.
+  body: Became wird zur App Store-Überprüfung eingereicht. Nach der Genehmigung können
+    Sie es hier herunterladen. Bitte schauen Sie bald wieder vorbei.
+  close: Verstanden
+ui:
+  became_home: "← Became-Startseite"
+  became_is_being_submitted_for_app_store_review_downloads_will_ope: Became wird zur
+    App Store-Überprüfung eingereicht. Downloads werden hier nach Genehmigung geöffnet.
+    Für Hilfe, E-Mail
+  your_personal_milestone_collection: Ihre persönliche Meilensteinsammlung
+  meet_became: Lernen Sie Became kennen
+  illustrative_examples_of_recorded_milestones: Anschauliche Beispiele aufgezeichneter
+    Meilensteine
+  worth: Wert
+  remembering: erinnern.
+  illustrative_milestone_previews: Anschauliche Meilensteinvorschauen.
+  some_things_deserve: Manche Dinge verdienen es
+  a_lasting_record: ein bleibender Rekord.
+  personal_growth: Persönliches Wachstum
+  career: Karriere
+  relationships: Beziehungen
+  experiences: Erfahrungen
+  life_events: Lebensereignisse
+  from_a_few_words_to_a_lasting_record: Von ein paar Worten bis zu einer bleibenden
+    Aufzeichnung
+  simple_to_record: Einfach aufzunehmen.
+  meaningful_to_return_to: Sinnvoll, dorthin zurückzukehren.
+  bring_the_significance_became_helps_you_give_it_shape: Bringen Sie die Bedeutung
+    mit. Became hilft Ihnen, ihm Form zu geben.
+  example_event_notes: Beispielhafte Veranstaltungsnotizen
+  event_notes: VERANSTALTUNGSHINWEISE
+  finished_my_first_marathon: Habe meinen ersten Marathon beendet.
+  six_months_of_training: Sechs Monate Ausbildung.
+  proud_i_kept_going: Stolz, dass ich weitergemacht habe.
+  oct_20_2025: Okt. 20, 2025
+  start_in_your_own_words: Beginnen Sie mit Ihren eigenen Worten.
+  describe_the_event_choose_a_date_and_add_a_category_a_few_details: Beschreiben Sie
+    die Veranstaltung, wählen Sie ein Datum und fügen Sie eine Kategorie hinzu. Ein
+    paar Details genügen für den Anfang.
+  optional_ai_refinement: Optionale KI-Verfeinerung
+  after_six_months_of_consistent_training_i_completed_my_first_mara: "„Nach sechs
+    Monaten konsequenten Trainings habe ich meinen ersten Marathon absolviert…“"
+  illustrative_refinement_always_editable: Illustrative Verfeinerung · Immer editierbar
+  give_the_details_their_due: Geben Sie den Details die nötige Beachtung.
+  refine_your_description_and_create_an_illustration_with_ai_or_kee: Verfeinern Sie
+    Ihre Beschreibung und erstellen Sie eine Illustration mit KI oder behalten Sie
+    Ihre eigenen Wörter und Fotos bei. Sie entscheiden.
+  my_first_marathon: Mein erster Marathon
+  milestone_saved: Meilenstein gespeichert
+  make_it_yours_keep_it: Machen Sie es zu Ihrem. Behalte es.
+  choose_a_presentation_review_the_title_and_description_and_save_b: Wählen Sie eine
+    Präsentation aus, überprüfen Sie den Titel und die Beschreibung und speichern
+    Sie sie. Wunderschöne Schallplatten, bei denen Sie die Kontrolle haben.
+  a_milestone_deserves_a_considered_design: Ein Meilenstein verdient ein durchdachtes
+    Design
+  the_same_achievement: Die gleiche Leistung.
+  your_way_to_keep_it: Ihre Art, es zu behalten.
+  image_led_editorial_or_beautifully_framed_three_presentations_to_: Bildgeführt,
+    redaktionell oder wunderschön gerahmt. Drei Präsentationen passend zur Bedeutung
+    Ihres Meilensteins.
+  choose_a_milestone_presentation: Wählen Sie eine Meilensteinpräsentation
+  all_three_styles_are_included_change_the_presentation_whenever_yo: Alle drei Stile
+    sind enthalten. Ändern Sie die Präsentation, wann immer Sie möchten.
+  interactive_illustration_of_the_app_s_card_styles: Interaktive Darstellung der Kartenstile
+    der App.
+  illustrative_collection_preview: Illustrative Sammlungsvorschau
+  my_milestones: Meine Meilensteine
+  your_progress_preserved: IHR FORTSCHRITT, ERHALTEN
+  jun: JUNI
+  my_graduation: Mein Abschluss
+  apr: APR
+  a_new_chapter_in_my_career: Ein neues Kapitel in meiner Karriere
+  on_this_day: An diesem Tag
+  a_milestone_worth_revisiting: Ein Meilenstein, der einen erneuten Besuch wert ist.
+  illustrative_collection_and_anniversary_preview: Illustrative Sammlung und Jubiläumsvorschau.
+  keep_the_perspective_you_ve_earned: Behalten Sie die Perspektive, die Sie sich verdient
+    haben
+  look_back: Schauen Sie zurück.
+  see_how_far_you_ve_come: Sehen Sie, wie weit Sie gekommen sind.
+  a_collection_of_significant_events_easy_to_browse_and_beautiful_t: Eine Sammlung
+    bedeutender Ereignisse, leicht zu durchsuchen und schön zum Nachdenken.
+  find_what_matters: Finden Sie heraus, worauf es ankommt.
+  search_your_records_browse_by_category_or_return_to_your_favorite: Durchsuchen Sie
+    Ihre Datensätze, durchsuchen Sie sie nach Kategorien oder kehren Sie zu Ihren
+    Favoriten zurück.
+  let_anniversaries_bring_you_back: Lassen Sie sich von Jubiläen zurückbringen.
+  revisit_a_milestone_on_the_date_it_happened: Sehen Sie sich einen Meilenstein noch
+    einmal an dem Tag an, an dem er passiert ist.
+  share_what_you_choose: Teilen Sie mit, was Sie ausgewählt haben.
+  share_the_description_or_a_beautifully_rendered_milestone_card: Teilen Sie die Beschreibung
+    oder eine wunderschön gestaltete Meilensteinkarte.
+  personal_by_design: Persönlich gestaltet
+  your_records_your_device: Ihre Unterlagen. Ihr Gerät.
+  no_account_or_social_feed_your_milestones_and_photos_stay_in_your: Kein Konto oder
+    sozialer Feed. Ihre Meilensteine ​​und Fotos bleiben in Ihrer lokalen Sammlung
+    und können bei Bedarf als Backup exportiert und importiert werden.
+  ai_is_your_choice_generation_sends_your_description_and_selected_: KI ist Ihre Wahl.
+    Generation sendet Ihre Beschreibung und den ausgewählten Stil nach Zustimmung
+    an den KI-Dienst. Ihre importierten Fotos werden nie hochgeladen.
+  begin_freely_create_more_with_premium: Beginnen Sie frei. Schaffen Sie mehr mit
+    Premium.
+  room_for_every_milestone: Platz für jeden Meilenstein.
+  start_with_your_first: Beginnen Sie mit Ihrem ersten
+  finished_milestones_premium_gives_you_unlimited_milestones_with_f: abgeschlossene
+    Meilensteine. Premium bietet Ihnen unbegrenzte Meilensteine, mit voller Unterstützung
+    für Schreiben, Fotos und Einführungspräsentationen.
+  became_free: Became · Kostenlos
+  a_thoughtful_place_to_begin: Ein nachdenklicher Ausgangspunkt.
+  finished_milestones_in_total: insgesamt abgeschlossene Meilensteine
+  full_manual_writing_and_your_own_photos_for_the_first: Vollständiges manuelles Schreiben
+    und Ihre eigenen Fotos für den Anfang
+  milestones: Meilensteine
+  all_launch_presentations_for_the_first: Alle Einführungspräsentationen zum ersten
+    Mal
+  ai_text_generations_or_refinements_one_time_gift: KI-Textgenerierung oder -verfeinerung
+    – einmaliges Geschenk
+  ai_illustrations_one_time_gift: KI-Illustrationen – einmaliges Geschenk
+  always_revisit_edit_use_basic_sharing_and_export_existing_milesto: Besuchen Sie
+    bestehende Meilensteine immer wieder, bearbeiten Sie sie, nutzen Sie die grundlegende
+    Freigabe und exportieren Sie sie
+  became_premium: Became Premium
+  more_possibilities_for_what_s_next: Mehr Möglichkeiten für das, was als nächstes
+    kommt.
+  unlimited_finished_milestones: Unbegrenzte Anzahl erreichter Meilensteine
+  full_support_for_manual_writing_and_your_own_photos: Volle Unterstützung für manuelles
+    Schreiben und Ihre eigenen Fotos
+  all_launch_presentations: Alle Einführungspräsentationen
+  ai_text_generations_or_refinements_each_month: Monatliche KI-Textgenerierung oder
+    -Verfeinerung
+  ai_illustrations_each_month: Jeden Monat KI-Illustrationen
+  monthly_or_yearly_subscription_in_the_app: Monats- oder Jahresabonnement in der
+    App
+  free_milestone_and_ai_allowances_are_one_time_totals_text_and_ill: Kostenlose Meilenstein-
+    und KI-Zulagen sind einmalige Summen. Text- und Illustrationszulagen sind getrennt.
+    Fehlgeschlagene KI-Anfragen zählen nicht. Ungenutzte monatliche AI-Kontingente
+    werden nicht übertragen. Abonnementpreise und -bedingungen werden in der App angezeigt.
+  a_few_things_to_know: Ein paar Dinge, die Sie wissen sollten
+  made_clear: Klar gemacht.
+  you_made_it_happen: Du hast es möglich gemacht.
+  make_a_record_of_it: Machen Sie eine Aufzeichnung davon.
+  start_your_collection_of_milestones_with_became: Beginnen Sie Ihre Sammlung von
+    Meilensteinen mit Became.
+  download_became_on_the_app_store: Laden Sie Became auf App Store herunter
+  download_became_for_iphone: Laden Sie Became für iPhone herunter
+  how_it_works: Wie es funktioniert
+  designs: Designs
+  explore_became: Entdecken Sie Became
+  became_information: Became-Informationen
+  a_milestone_recorded: Ein Meilenstein, aufgezeichnet.
+interaction:
+  became_is_being_submitted_for_app_store_review_please_check_back_: Became wird zur
+    App Store-Überprüfung eingereicht. Bitte schauen Sie bald wieder vorbei.
+structured_features:
+- Bedeutende Meilensteinaufzeichnung
+- Optionale KI-Textveredelung und Illustrationen
+- Galerie-, Redaktions- und Postkartenpräsentationen
+- Lokale Sammlung, Suche und Favoriten
+- Jubiläums-Erneuerung
+- Teilen von Bildern und Texten
+- Backup-Export und -Import

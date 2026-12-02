@@ -1,12 +1,15 @@
 {% assign app = site.data.widgetflair.app %}
 <footer class="wf-footer">
   <div class="wf-shell wf-footer__top">
-    <a class="wf-brand__app" href="{{ app.site_path | relative_url }}"><img src="{{ app.web_icon | relative_url }}" width="36" height="36" alt="" loading="lazy"><span>WidgetFlair</span></a>
-    <nav aria-label="WidgetFlair information">
-      <a href="{{ '/apps/widgetflair/support/' | relative_url }}">Support</a>
-      <a href="{{ '/apps/widgetflair/whats-new/' | relative_url }}">What’s New</a>
-      <a href="{{ '/apps/widgetflair/privacy-policy/' | relative_url }}">Privacy Policy</a>
-      <a href="{{ '/apps/widgetflair/terms-of-service/' | relative_url }}">Terms of Service</a>
+    <a class="wf-brand__app" href="{{ wf_root | relative_url }}"><img src="{{ app.web_icon | relative_url }}" width="36" height="36" alt="" loading="lazy"><span>WidgetFlair</span></a>
+    <nav aria-label="{{ wf_copy.footer.label | escape }}">
+      <a href="{{ wf_root | append: 'support/' | relative_url }}">{{ wf_copy.footer.support }}</a>
+      <a href="{{ wf_root | append: 'whats-new/' | relative_url }}">{{ wf_copy.footer.whats_new }}</a>
+      <a href="{{ wf_root | append: 'privacy-policy/' | relative_url }}">{{ wf_copy.footer.privacy }}</a>
+      <a href="{{ wf_root | append: 'terms-of-service/' | relative_url }}">{{ wf_copy.footer.terms }}</a>
     </nav>
   </div>
+  {% if page.widgetflair_home %}
+    <div class="wf-shell app-language-slot">{% include app-i18n/language-menu.html app_id="widgetflair" footer=true %}</div>
+  {% endif %}
 </footer>

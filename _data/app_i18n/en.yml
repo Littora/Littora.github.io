@@ -1,0 +1,20 @@
+ui:
+  skip_to_content: Skip to content
+  favorite: Favorite
+  visit_support: Visit support
+  close_download_message: Close download message
+  email_support: Email support
+  download: Download
+  download_for: Download for
+  menu: Menu
+  primary: Primary
+  support: Support
+  what_s_new: What’s New
+  privacy_policy: Privacy Policy
+  terms_of_service: Terms of Service
+  littora_home: Littora home
+  primary_navigation: Primary navigation
+  orin: Orin
+  free: Free
+  contact_support: Contact support
+language: Language

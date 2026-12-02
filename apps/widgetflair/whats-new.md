@@ -1,6 +1,7 @@
 ---
-layout: widgetflair
+layout: widgetflair-document
 lang: en-US
+widgetflair_subpage: whats-new
 title: "What’s New in WidgetFlair"
 description: "Discover WidgetFlair’s growing collection of offline widgets for iPhone."
 permalink: /apps/widgetflair/whats-new/

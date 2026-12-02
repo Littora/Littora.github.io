@@ -1,0 +1,4 @@
+{%- assign wf_locale = page.lang | default: 'en' | split: '-' | first -%}
+{%- assign wf_copy = site.data.widgetflair[wf_locale] | default: site.data.widgetflair.en -%}
+{%- capture wf_root -%}{{ site.data.widgetflair.app.site_path }}{% unless wf_locale == 'en' %}{{ wf_locale }}/{% endunless %}{%- endcapture -%}
+{%- capture wf_suffix -%}{% if page.widgetflair_subpage %}{{ page.widgetflair_subpage }}/{% endif %}{%- endcapture -%}

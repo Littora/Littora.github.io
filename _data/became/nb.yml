@@ -1,0 +1,214 @@
+hero:
+  title: For milepælene
+  accent: som former deg.
+  description: Registrer betydelige prestasjoner, vendepunkter og livshendelser. Avgrens
+    ordene dine med valgfri AI, velg en vakker presentasjon og bygg en samling det
+    er verdt å gå tilbake til.
+  note: Ingen konto kreves. Samlingen din forblir på enheten din.
+examples:
+  graduation:
+    title: Konfirmasjonen min
+    date: juni 18, 2026
+    datetime: '2026-06-18'
+    category: Personlig vekst
+    image: "/assets/became/became-horizon.svg"
+    description: Tre år med læring, sene kvelder og jevnt arbeid. I dag ble jeg uteksaminert,
+      stolt over engasjementet som måtte til for å komme hit.
+  career:
+    title: Et nytt kapittel i min karriere
+    date: april 7, 2026
+    datetime: '2026-04-07'
+    category: Karriere
+    image: "/assets/became/became-ascent.svg"
+    description: Jeg gikk inn i en rolle jeg hadde jobbet mot i årevis. Et nytt ansvar,
+      og en meningsfull anerkjennelse av hvor langt jeg har kommet.
+  marathon:
+    title: Mitt første maraton
+    date: oktober 20, 2025
+    datetime: '2025-10-20'
+    category: Personlig vekst
+    image: "/assets/became/became-horizon.svg"
+    description: Etter seks måneder med jevn trening fullførte jeg mitt første maraton.
+      Å krysse målstreken markerte en stor personlig prestasjon og fullføringen av
+      et mål jeg hadde jobbet mot i flere måneder.
+presentations:
+- id: gallery
+  name: Galleri
+  description: Et bildedrevet omslag med en slående tittel. Gi prestasjonen sin egen
+    plass.
+- id: editorial
+  name: Redaksjonell
+  description: En vurdert dato, overskrift og beskrivelse. La ordene dine ta ledelsen.
+- id: postcard
+  name: Postkort
+  description: Et vakkert innrammet bilde med en personlig bildetekst. En milepæl
+    du kan dele.
+faqs:
+- question: Hva hører hjemme i Became?
+  answer: 'Betydelige prestasjoner, vendepunkter og livshendelser: en eksamen, en
+    karrieremilepæl, et forhold, en meningsfull opplevelse eller en beslutning som
+    endret retningen din. Velg det som fortjener en varig rekord.'
+- question: Må jeg bruke AI?
+  answer: Nei. Du kan skrive, redigere, lagre og velge en presentasjon selv. Legg
+    til ditt eget bilde, behold det utformede omslaget, eller velg valgfri AI-forfining
+    og illustrasjon.
+- question: Kan jeg bruke Became offline?
+  answer: Manuelt opptak, den lagrede samlingen din og presentasjonsvalg fungerer
+    offline. AI generasjon og App Store kjøp eller restaurering trenger en internettforbindelse.
+- question: Hvor oppbevares journalene mine?
+  answer: Registreringene og bildene dine forblir i appen på enheten din og er inkludert
+    i sikkerhetskopieringen av enheten. Du kan også eksportere og importere en Became-sikkerhetskopi
+    i Innstillinger. Became krever ikke en konto eller gir skysamlingssynkronisering.
+- question: Hvilke enheter og språk støttes?
+  answer: Became er designet for iPhone med iOS 17 eller nyere. Appen støtter engelsk,
+    tysk, fransk, italiensk, japansk, koreansk og norsk bokmål.
+download_modal:
+  title: Became er nesten klar.
+  body: Became sendes inn for App Store gjennomgang. Du kan laste den ned her etter
+    godkjenning. Kom tilbake snart.
+  close: Skjønner det
+ui:
+  became_home: "← Became-forsiden"
+  became_is_being_submitted_for_app_store_review_downloads_will_ope: Became sendes
+    inn for App Store gjennomgang. Nedlastinger åpnes her etter godkjenning. Send
+    e-post for hjelp
+  your_personal_milestone_collection: Din personlige milepælsamling
+  meet_became: Møt Became
+  illustrative_examples_of_recorded_milestones: Illustrerende eksempler på registrerte
+    milepæler
+  worth: Verdt
+  remembering: husker.
+  illustrative_milestone_previews: Illustrerende forhåndsvisninger av milepæler.
+  some_things_deserve: Noen ting fortjener
+  a_lasting_record: en varig rekord.
+  personal_growth: Personlig vekst
+  career: Karriere
+  relationships: Relasjoner
+  experiences: Opplevelser
+  life_events: Livsbegivenheter
+  from_a_few_words_to_a_lasting_record: Fra noen få ord til en varig rekord
+  simple_to_record: Enkel å ta opp.
+  meaningful_to_return_to: Meningsfullt å komme tilbake til.
+  bring_the_significance_became_helps_you_give_it_shape: Ta med betydningen. Became
+    hjelper deg å gi den form.
+  example_event_notes: Eksempler på hendelsesnotater
+  event_notes: HENDELSESNOTATER
+  finished_my_first_marathon: Fullførte mitt første maraton.
+  six_months_of_training: Seks måneder med trening.
+  proud_i_kept_going: Stolt fortsatte jeg.
+  oct_20_2025: oktober 20, 2025
+  start_in_your_own_words: Start med dine egne ord.
+  describe_the_event_choose_a_date_and_add_a_category_a_few_details: Beskriv hendelsen,
+    velg en dato og legg til en kategori. Noen få detaljer er nok til å begynne.
+  optional_ai_refinement: Valgfri AI-forfining
+  after_six_months_of_consistent_training_i_completed_my_first_mara: '"Etter seks
+    måneder med jevn trening fullførte jeg mitt første maraton ..."'
+  illustrative_refinement_always_editable: Illustrativ raffinement · Alltid redigerbar
+  give_the_details_their_due: Gi detaljene det de fortjener.
+  refine_your_description_and_create_an_illustration_with_ai_or_kee: Avgrens beskrivelsen
+    din og lag en illustrasjon med AI, eller behold dine egne ord og bilde. Du bestemmer.
+  my_first_marathon: Mitt første maraton
+  milestone_saved: Milepæl reddet
+  make_it_yours_keep_it: Gjør det til ditt. Behold den.
+  choose_a_presentation_review_the_title_and_description_and_save_b: Velg en presentasjon,
+    se gjennom tittelen og beskrivelsen, og lagre. Vakre plater, med deg i kontroll.
+  a_milestone_deserves_a_considered_design: En milepæl fortjener et gjennomtenkt design
+  the_same_achievement: Samme prestasjon.
+  your_way_to_keep_it: Din måte å beholde det på.
+  image_led_editorial_or_beautifully_framed_three_presentations_to_: Bildestyrt, redaksjonelt
+    eller vakkert innrammet. Tre presentasjoner for å matche betydningen av milepælen
+    din.
+  choose_a_milestone_presentation: Velg en milepælpresentasjon
+  all_three_styles_are_included_change_the_presentation_whenever_yo: Alle tre stilene
+    er inkludert. Endre presentasjonen når du vil.
+  interactive_illustration_of_the_app_s_card_styles: Interaktiv illustrasjon av appens
+    kortstiler.
+  illustrative_collection_preview: Illustrativ forhåndsvisning av samlingen
+  my_milestones: Mine milepæler
+  your_progress_preserved: DIN FREMGANG, BEHOLDT
+  jun: JUN
+  my_graduation: Konfirmasjonen min
+  apr: APR
+  a_new_chapter_in_my_career: Et nytt kapittel i min karriere
+  on_this_day: På denne dagen
+  a_milestone_worth_revisiting: En milepæl som er verdt å se på nytt.
+  illustrative_collection_and_anniversary_preview: Illustrativ samling og forhåndsvisning
+    av jubileum.
+  keep_the_perspective_you_ve_earned: Behold perspektivet du har fortjent
+  look_back: Se tilbake.
+  see_how_far_you_ve_come: Se hvor langt du har kommet.
+  a_collection_of_significant_events_easy_to_browse_and_beautiful_t: En samling av
+    betydningsfulle hendelser, enkle å bla gjennom og vakre å besøke på nytt.
+  find_what_matters: Finn det som betyr noe.
+  search_your_records_browse_by_category_or_return_to_your_favorite: Søk i postene
+    dine, bla etter kategori eller gå tilbake til favorittene dine.
+  let_anniversaries_bring_you_back: La merkedager bringe deg tilbake.
+  revisit_a_milestone_on_the_date_it_happened: Gå tilbake til en milepæl på datoen
+    det skjedde.
+  share_what_you_choose: Del hva du velger.
+  share_the_description_or_a_beautifully_rendered_milestone_card: Del beskrivelsen
+    eller et vakkert gjengitt milepælskort.
+  personal_by_design: Personlig av design
+  your_records_your_device: Dine poster. Enheten din.
+  no_account_or_social_feed_your_milestones_and_photos_stay_in_your: Ingen konto eller
+    sosial feed. Milepælene og bildene dine forblir i din lokale samling, med backup-eksport
+    og import når du trenger dem.
+  ai_is_your_choice_generation_sends_your_description_and_selected_: AI er ditt valg.
+    Generation sender din beskrivelse og valgte stil til AI-tjenesten etter samtykke.
+    Dine importerte bilder blir aldri lastet opp.
+  begin_freely_create_more_with_premium: Begynn fritt. Lag mer med Premium.
+  room_for_every_milestone: Rom for hver milepæl.
+  start_with_your_first: Start med din første
+  finished_milestones_premium_gives_you_unlimited_milestones_with_f: fullførte milepæler.
+    Premium gir deg ubegrensede milepæler, med full støtte for skriving, bilder og
+    lansering av presentasjoner.
+  became_free: Became · Gratis
+  a_thoughtful_place_to_begin: Et gjennomtenkt sted å begynne.
+  finished_milestones_in_total: fullførte milepæler, totalt
+  full_manual_writing_and_your_own_photos_for_the_first: Full manuell skriving og
+    dine egne bilder for det første
+  milestones: milepæler
+  all_launch_presentations_for_the_first: Alle lanseringspresentasjoner for den første
+  ai_text_generations_or_refinements_one_time_gift: AI-tekstgenereringer eller forbedringer
+    – engangsgave
+  ai_illustrations_one_time_gift: AI-illustrasjoner — engangsgave
+  always_revisit_edit_use_basic_sharing_and_export_existing_milesto: Gå alltid tilbake
+    til, rediger, bruk grunnleggende deling og eksporter eksisterende milepæler
+  became_premium: Became Premium
+  more_possibilities_for_what_s_next: Flere muligheter for det neste.
+  unlimited_finished_milestones: Ubegrenset fullførte milepæler
+  full_support_for_manual_writing_and_your_own_photos: Full støtte for manuell skriving
+    og dine egne bilder
+  all_launch_presentations: Alle lanseringspresentasjoner
+  ai_text_generations_or_refinements_each_month: AI-tekstgenereringer eller forbedringer
+    hver måned
+  ai_illustrations_each_month: AI-illustrasjoner hver måned
+  monthly_or_yearly_subscription_in_the_app: Månedlig eller årlig abonnement i appen
+  free_milestone_and_ai_allowances_are_one_time_totals_text_and_ill: Gratis milepæl
+    og AI-godtgjørelser er engangsbeløp. Tekst- og illustrasjonstillegg er separate.
+    Mislykkede AI-forespørsler teller ikke. Ubrukte månedlige AI-kvoter ruller ikke
+    over. Abonnementspriser og vilkår vises i appen.
+  a_few_things_to_know: Et par ting å vite
+  made_clear: Gjort klart.
+  you_made_it_happen: Du fikk det til.
+  make_a_record_of_it: Lag en oversikt over det.
+  start_your_collection_of_milestones_with_became: Start samlingen av milepæler med
+    Became.
+  download_became_on_the_app_store: Last ned Became på App Store
+  download_became_for_iphone: Last ned Became for iPhone
+  how_it_works: Hvordan det fungerer
+  designs: Design
+  explore_became: Utforsk Became
+  became_information: Became informasjon
+  a_milestone_recorded: En milepæl, registrert.
+interaction:
+  became_is_being_submitted_for_app_store_review_please_check_back_: Became sendes
+    inn for App Store gjennomgang. Kom tilbake snart.
+structured_features:
+- Betydelig milepælsopptak
+- Valgfri AI-tekstforbedring og illustrasjoner
+- Galleri, redaksjonelle og postkortpresentasjoner
+- Lokal samling, søk og favoritter
+- Jubileum gjenoppstår
+- Bilde- og tekstdeling
+- Backup eksport og import

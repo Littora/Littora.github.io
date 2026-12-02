@@ -1,4 +1,5 @@
 (() => {
+  const t = window.LittoraAppI18n.t;
   "use strict";
   const site = document.querySelector(".bc-site");
   if (!site) return;
@@ -39,7 +40,7 @@
         if (!dialog.open) dialog.showModal();
         site.classList.add("bc-modal-open");
       } else {
-        window.alert(document.querySelector("#bc-dialog-body")?.textContent || "Became is being submitted for App Store review. Please check back soon.");
+        window.alert(document.querySelector("#bc-dialog-body")?.textContent || t("became_is_being_submitted_for_app_store_review_please_check_back_"));
       }
     });
   });

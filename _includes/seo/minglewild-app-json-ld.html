@@ -4,7 +4,7 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": {{ app.name | jsonify }},
-  "url": {{ app.site_path | absolute_url | jsonify }},
+  "url": {{ app_root | absolute_url | jsonify }},
   "image": {{ app.share_image | absolute_url | jsonify }},
   "description": {{ page.description | jsonify }},
   "operatingSystem": "iOS {{ app.minimum_ios }} or later",

@@ -1,9 +1,12 @@
 ---
+layout: yonderkin-document
+app_subpage: support
 favicon: /assets/yonderkin/yonderkin-icon-current.png
 apple_touch_icon: /assets/yonderkin/yonderkin-icon-current.png
 title: "Yonderkin Support and Contact"
 description: "Contact Littora for Yonderkin support, questions, bug reports, ideas, or feedback."
 permalink: /apps/yonderkin/support/
+lang: en-US
 ---
 
 # Yonderkin Support
@@ -33,6 +36,6 @@ Please do not send conversation text or other sensitive information unless it is
 
 ## Privacy and terms
 
-- [Privacy Policy](/apps/yonderkin/privacy-policy/)
-- [Terms of Service](/apps/yonderkin/terms-of-service/)
+- [Privacy Policy]({{ '/apps/yonderkin/privacy-policy/' | relative_url }})
+- [Terms of Service]({{ '/apps/yonderkin/terms-of-service/' | relative_url }})
 

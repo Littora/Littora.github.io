@@ -1,5 +1,6 @@
 ---
-layout: became
+app_subpage: support
+layout: became-document
 lang: en-US
 title: "Became Support"
 description: "Help with recording milestones, optional AI, presentations, local backups, and Became Premium. Contact Littora support."

@@ -1,0 +1,220 @@
+seo:
+  title: Cuddavi – ein kleines Leben, das mit Ihnen wächst
+  description: Adoptieren Sie ein KI-Haustier mit Persönlichkeit, wechselnden Bedürfnissen,
+    Gesprächen und gemeinsamen Erinnerungen. Kümmere dich um einen Begleiter oder
+    begrüße ein ganzes Universum.
+nav:
+  life: Zusammenleben
+  companions: Gefährten
+  care: Wie Pflege funktioniert
+  faq: FAQ
+  download: Herunterladen
+hero:
+  eyebrow: KI-Haustiere mit einem Eigenleben
+  title: Ein kleines Leben, das mit dir wächst.
+  body: Adoptiere ein KI-Haustier mit ganz eigenem Charakter. Kümmere dich um das,
+    was sie brauchen, rede über alles und beobachte, wie sich zwischen euch eine Geschichte
+    entwickelt.
+  primary: Download auf App Store
+  secondary: Sehen Sie, wie sie leben
+  note: Von Natur aus freundlich · Private Gespräche
+proof:
+- title: Einzigartige Persönlichkeiten
+  body: Keine zwei Begleiter beginnen gleich.
+- title: Braucht diese Veränderung
+  body: Sie essen, ruhen sich aus, spielen und reagieren.
+- title: Erinnerungen, die du teilst
+  body: Gespräche und Momente bleiben zusammen.
+bond:
+  eyebrow: Eine tiefere Art von Alltag
+  title: Mehr als satt. Bekannt.
+  body: Jeder Cuddavi-Begleiter hat seine eigene Persönlichkeit, wechselnde Bedürfnisse
+    und eine sich entwickelnde Bindung. Je mehr Sie sich umeinander kümmern, reden
+    und sich gemeinsam erinnern, desto mehr wird die Beziehung zu Ihrer eigenen.
+  modules:
+  - title: Kümmere dich um den Moment
+    body: Spüren Sie Fülle, Energie und Freude. Füttern, spielen oder Platz zum Ausruhen
+      schaffen – kleine Antworten helfen Ihnen herauszufinden, was sich für diesen
+      Begleiter richtig anfühlt.
+  - title: Reden Sie über alles
+    body: Gespräche basieren auf der Persönlichkeit eines Gesprächspartners, seinem
+      aktuellen Zustand und den jüngsten Momenten, die Sie geteilt haben.
+  - title: Behalten Sie, was Sie teilen
+    body: Speichern Sie ein aussagekräftiges Detail als gemeinsame Erinnerung, damit
+      Sie die von Ihnen ausgewählten Teile in zukünftige Gespräche einfließen lassen
+      können.
+companions:
+  eyebrow: Neue Perspektiven warten auf Sie
+  title: Treffen Sie jemanden, mit dem Sie nicht gerechnet haben.
+  body: Von einem stillen Mond bis hin zu einem Ozean aus Sternen – jeder Begleiter
+    hat eine andere Art, die Welt wahrzunehmen.
+  items:
+  - name: Moonling
+    origin: Von einem ruhigen Mond
+    personality: Sanft, aufmerksam, verspielt, wenn es bequem ist.
+    image: "/assets/cuddavi/moonling.png"
+  - name: Cloudfox
+    origin: Aus den Wolkengärten
+    personality: Neugierig, witzig und liebevoll.
+    image: "/assets/cuddavi/cloudfox.jpg"
+  - name: Mossling
+    origin: Aus einem uralten Wald
+    personality: Geduldig, bodenständig und leise humorvoll.
+    image: "/assets/cuddavi/mossling.jpg"
+  - name: Starwhale
+    origin: Aus dem Sternenmeer
+    personality: Verträumt, weise und fasziniert von Geschichten.
+    image: "/assets/cuddavi/starwhale.jpg"
+  - name: Embercub
+    origin: Von einer warmen kleinen Sonne
+    personality: Mutig, energisch und loyal.
+    image: "/assets/cuddavi/embercub.jpg"
+  - name: Orbit Owl
+    origin: Aus einer fernen Umlaufbahn
+    personality: Nachdenklich, schrullig und gern Fragen.
+    image: "/assets/cuddavi/orbitowl.jpg"
+care:
+  eyebrow: Pflege ohne Druck
+  title: Ein Rhythmus, zu dem Sie zurückkehren können.
+  body: Cuddavi belohnt Aufmerksamkeit, ohne Zuneigung in eine Forderung zu verwandeln.
+    Bedürfnisse ändern sich mit der Zeit, Lieblingsbeschäftigungen unterscheiden sich
+    je nach Tierart und ein Begleiter kann immer dort abgeholt werden, wo er ist.
+  steps:
+  - number: '01'
+    title: Hinweis
+    body: Sehen Sie, wie sich Fülle, Energie, Freude und Stimmung verändert haben.
+  - number: '02'
+    title: Reagieren Sie
+    body: Gemeinsam füttern, spielen oder ausruhen – mit einer Lieblingsaktion, wenn
+      die Bedürfnisse ausgeglichen sind.
+  - number: '03'
+    title: Machen Sie sich vertraut
+    body: Fürsorge und Gespräch bauen zu jedem Begleiter eine individuelle Bindung
+      auf.
+continuity:
+  eyebrow: Gespräch mit Kontinuität
+  title: Sie bringen einen Standpunkt ein. Sie bringen die Geschichte mit.
+  body: Eine Antwort hängt davon ab, wer Ihr Gesprächspartner ist, wie er sich fühlt,
+    von der letzten Konversation und von der gemeinsamen Erinnerung, die Sie behalten
+    möchten.
+  points:
+  - Eine eigene Stimme und ein eigenes Temperament für jede Art
+  - Letzte Gespräche, die mit diesem Begleiter auf Ihrem Gerät geführt wurden
+  - Ein gemeinsamer Speicher, den Sie jederzeit aktualisieren können
+premium:
+  eyebrow: Cuddavi Premium
+  title: Aus einer Bindung kann ein ganzes Zuhause werden.
+  body: Beginnen Sie mit einem Begleiter. Premium öffnet die Tür zu mehr – ohne sie
+    zu einer Sammlung zusammenzudrücken. Jedes Haustier hat ein eigenes Leben, eine
+    eigene Stimmung, eine eigene Bindung, ein eigenes Gespräch und eine eigene Erinnerung
+    mit Ihnen.
+privacy:
+  eyebrow: Durchsichtiges Design
+  title: Wissen, was bleibt und was reist.
+  body: Ihre Begleiter, der Gesprächsverlauf und die gemeinsamen Erinnerungen werden
+    auf Ihrem Gerät gespeichert. Wenn Sie sprechen, werden die Nachricht und der erforderliche
+    Begleitkontext sicher an den KI-Dienst und seine Anbieter gesendet, um eine Antwort
+    zu erstellen.
+faq:
+- question: Ist Cuddavi ein Spiel?
+  answer: Cuddavi verfügt über Fürsorge- und Bindungssysteme, aber es ist eher auf
+    Kameradschaft als auf Gewinn ausgelegt. Es gibt keine öffentlichen Bestenlisten
+    oder sozialen Wettbewerb.
+- question: Was kann ich mit einer Begleitperson unternehmen?
+  answer: Sie können füttern, spielen, sich ausruhen, reden, ihnen einen Namen geben
+    und eine gemeinsame Erinnerung behalten. Ihre Bedürfnisse, Stimmung und Bindung
+    ändern sich im Laufe der Zeit.
+- question: Kann ich mehr als ein Haustier adoptieren?
+  answer: Ja. Sie können mit einem Begleiter beginnen, während Sie mit Cuddavi Premium
+    mehr Haustiere aufnehmen und zu jedem eine eigene Beziehung pflegen können.
+- question: Erinnert sich ein Begleiter an alles?
+  answer: Nein. Aktuelle Gespräche und eine von Ihnen ausgewählte gemeinsame Erinnerung
+    helfen bei der Gestaltung der Antworten. Cuddavi verspricht keinen perfekten oder
+    unbegrenzten Speicher.
+- question: Wo werden meine Haustierdaten gespeichert?
+  answer: Begleiter, Chatverlauf und gemeinsame Erinnerungen werden lokal auf Ihrem
+    iPhone gespeichert. KI-Gespräche erfordern eine Fernverarbeitung, wie vor der
+    Verwendung erläutert.
+- question: Ist die App jetzt verfügbar?
+  answer: Cuddavi wird für die Überprüfung von App Store vorbereitet. Die Download-Buttons
+    öffnen den App Store, sobald die Veröffentlichung verfügbar ist.
+closing:
+  title: Wen wirst du zuerst treffen?
+  body: Ein Beobachter im Mondschein. Ein Wolkengartenfuchs. Eine kleine warme Sonne.
+    Oder jemand noch Fremder.
+  primary: Download auf App Store
+download_modal:
+  title: Ihr Begleiter ist fast fertig.
+  body: Cuddavi wird für die Überprüfung von App Store vorbereitet. Dieser Download
+    wird auf App Store geöffnet, sobald die Version verfügbar ist.
+  close: Verstanden
+  support: Kontaktieren Sie den Support
+ui:
+  cuddavi_legal_and_support_links: Cuddavi Rechts- und Support-Links
+  cuddavi_home: Cuddavi-Startseite
+  cloudfox_a_curious_blue_cuddavi_companion: Cloudfox, ein neugieriger blauer Cuddavi-Begleiter
+  curious: Neugierig
+  today: heute ♡
+  you_always: "„Du glaubst immer"
+  believe_in_me: an mich.“ ♡
+  what_makes_cuddavi_different: Was Cuddavi anders macht
+  different_hearts: Verschiedene Herzen.
+  a_brighter_you: Ein helleres Du.
+  embercub_cloudfox_moonling_mossling_and_starwhale_gathered_togeth: Embercub, Cloudfox,
+    Moonling, Mossling und Starwhale versammelten sich
+  every_new_life_opens_a_different_world: Jedes neue Leben eröffnet eine andere Welt.
+  some_arrive_from_cloud_gardens_others_carry_forests_small_suns_qu: Einige kommen
+    aus Wolkengärten. Andere tragen Wälder, kleine Sonnen, stille Monde oder ganze
+    Sternenmeere mit sich.
+  different_worlds: Verschiedene Welten.
+  deeper_bonds: Tiefere Bindungen.
+  different_moments_a_deeper_bond: Verschiedene Momente. Eine tiefere Bindung.
+  a_warm_breakfast_bowl_with_berries_and_a_paw_emblem: Eine warme Frühstücksschüssel
+    mit Beeren und einem Pfotenemblem
+  a_warmer_morning: Ein wärmerer Morgen
+  you_prepare_a_favourite_breakfast: Sie bereiten Ihr Lieblingsfrühstück zu,
+  and_they_greet_the_day_a_little_brighter: und sie begrüßen den Tag etwas fröhlicher.
+  an_open_journal_with_a_paw_mark_and_a_curious_thought: Ein offenes Tagebuch mit
+    einem Pfotenabdruck und einem merkwürdigen Gedanken
+  curious_conversations: Neugierige Gespräche
+  you_talk_about_big_questions: Sie sprechen über große Fragen
+  and_little_wonders_and_they_remember: und kleine Wunder, und sie erinnern sich
+  what_matters_to_you: was dir wichtig ist.
+  soft_blue_blankets_under_a_crescent_moon_and_stars: Weiche blaue Decken unter einem
+    Halbmond und Sternen
+  a_remembered_bedtime_story: Eine erinnerte Gute-Nacht-Geschichte
+  you_settle_in_and_they_recall: Man gewöhnt sich ein und sie erinnern sich
+  your_favourite_story_just_like_last_time: Deine Lieblingsgeschichte, genau wie beim
+    letzten Mal.
+  moonling_embercub_mossling_and_starwhale_together_among_soft_clou: Moonling, Embercub,
+    Mossling und Starwhale zusammen zwischen weichen Wolken
+  different_souls: Verschiedene Seelen.
+  same_kind_of_love: Dieselbe Art von Liebe. ♡
+  more_companions: Weitere Begleiter
+  to_meet: sich treffen… →
+  from_a_quiet_moon: Von einem ruhigen Mond
+  moonling: Moonling
+  gentle_observant_playful_when_comfortable: Sanft, aufmerksam, verspielt, wenn es
+    bequem ist.
+  every_companion_begins_with_a_nature_of_their_own_what_happens_ne: Jeder Begleiter
+    beginnt mit einer eigenen Natur. Was als nächstes passiert, gehört euch beiden.
+  choose_a_companion_to_meet: Wählen Sie einen Begleiter, den Sie treffen möchten
+  orbit_owl_thoughtful_and_fond_of_questions: Orbit-Eule, nachdenklich und fragenfreudig
+  is_a_home_still_a_place_if_we_keep_adding_new_constellations_to_i: "„Ist ein Zuhause
+    noch ein Ort, wenn wir ihm immer wieder neue Konstellationen hinzufügen?“"
+  included: Im Lieferumfang enthalten
+  begin_with_one_companion: Beginnen Sie mit einem Begleiter
+  adopt_care_talk_and_keep_a_shared_memory_together: Adoptieren, kümmern Sie sich,
+    reden Sie und bewahren Sie gemeinsam eine gemeinsame Erinnerung.
+  make_room_for_more_lives: Schaffen Sie Platz für mehr Leben
+  welcome_more_companions_each_with_their_own_needs_bond_conversati: Heißen Sie weitere
+    Gefährten willkommen, jeder mit seinen eigenen Bedürfnissen, Bindungen, Gesprächen
+    und Erinnerungen.
+  before_you_meet: Bevor Sie sich treffen.
+  cuddavi_app_icon: Cuddavi App-Symbol
+  close: Schließen
+interaction:
+  a_happy_little_nibble: Ein fröhliches kleines Knabbern.
+  that_was_fun: Das hat Spaß gemacht!
+  a_peaceful_pause: Eine friedliche Pause.
+  cuddavi_companion: Cuddavi Begleiter

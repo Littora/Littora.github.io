@@ -1,0 +1,21 @@
+{%- assign language_app = include.app_id -%}
+{%- assign language_locale = page.lang | default: site.lang | split: '-' | first -%}
+{%- assign language_label = site.data.app_i18n[language_locale].language | default: site.data.app_i18n.en.language -%}
+{%- assign current_language = site.data.app_i18n.locales[language_locale].name -%}
+{%- assign language_subpage = page.app_subpage | default: page.widgetflair_subpage | default: page.chatura_subpage -%}
+<details class="language-menu{% if include.inline %} language-menu--inline{% endif %}{% if include.footer %} language-menu--footer{% endif %}{% if include.end %} language-menu--end{% endif %}{% if include.inline or include.footer %}{% unless include.dark %} language-menu--light{% endunless %}{% endif %}" data-language-menu data-language-app="{{ language_app }}">
+  <summary class="language-menu__trigger" aria-label="{{ language_label | escape }}: {{ current_language | escape }}">
+    <span class="language-menu__globe" aria-hidden="true"></span>
+    <span class="language-menu__current" lang="{{ language_locale }}">{{ current_language }}</span>
+    <span class="language-menu__chevron" aria-hidden="true"></span>
+  </summary>
+  <div class="language-menu__popover">
+    <ul class="language-menu__list" aria-label="{{ language_label | escape }}">
+      {% for language in site.data.app_i18n.locales %}
+        {% assign code = language[0] %}
+        {% capture language_path %}/apps/{{ language_app }}/{% unless code == 'en' %}{{ code }}/{% endunless %}{% if language_subpage %}{{ language_subpage }}/{% endif %}{% endcapture %}
+        <li><a class="language-menu__option" href="{{ language_path | relative_url }}?lang={{ code }}" lang="{{ code }}" hreflang="{{ code }}"{% if code == language_locale %} aria-current="page"{% endif %}>{{ language[1].name }}</a></li>
+      {% endfor %}
+    </ul>
+  </div>
+</details>

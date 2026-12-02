@@ -1,0 +1,20 @@
+ui:
+  skip_to_content: 콘텐츠로 건너뛰기
+  favorite: 즐겨찾기
+  visit_support: 방문지원
+  close_download_message: 다운로드 메시지 닫기
+  email_support: 이메일 지원
+  download: 다운로드
+  download_for: 다운로드 대상
+  menu: 메뉴
+  primary: 기본
+  support: 지원
+  what_s_new: 새로운 소식
+  privacy_policy: 개인 정보 보호 정책
+  terms_of_service: 서비스 약관
+  littora_home: Littora 홈
+  primary_navigation: 기본 탐색
+  orin: Orin
+  free: 무료
+  contact_support: 지원팀에 문의
+language: 언어

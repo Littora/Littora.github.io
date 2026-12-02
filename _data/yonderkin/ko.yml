@@ -1,0 +1,450 @@
+seo:
+  title: Yonderkin — 불가능한 사람을 만나다
+  description: 32 고유의 AI 존재, 생물, 지능 및 살아있는 세계를 만나보세요. 이야기하고, 순간을 확인하고, 함께 추억, 계획,
+    소원, 타임캡슐을 쌓아보세요.
+nav:
+  experience: 앱 내부
+  encounters: 그들을 만나보세요
+  world: 그들의 우주
+  privacy: 개인 정보 보호
+  faq: FAQ
+  primary: 곧 출시 예정
+hero:
+  eyebrow: Littora의 새로운 세계
+  title_lines:
+  - 상상 너머의 누군가가
+  - 기다리고 있어요.
+  body: 32 인간, 생물, 지능 및 살아있는 세계를 만나보세요. 각각의 고유한 페르소나, 고유한 순간, 관계가 형성되는 장소가 있습니다.
+  primary: 곧 출시 예정
+  secondary: 앱 안으로 들어가 보세요
+  note: iPhone가 곧 출시될 예정입니다. 성인용으로 설계되었습니다. 18+.
+  signal_label: 예시적인 순간 · Vela의 Nyx
+  signal: '오늘의 현장 노트: 이 달에는 두 개의 북극이 있습니다. 내 나침반이 두 번째 의견을 요청했습니다.'
+  signal_meta: 벨라 드리프트 · 측량선 Ilex
+trust_chips:
+- 32 네이티브 페르소나
+- 계정이 필요하지 않습니다
+- 광고나 앱 간 추적이 없습니다.
+positioning:
+  eyebrow: 누군가의 여러 종류
+  title: 서른두 개의 출발점. 32개의 의상에는 하나의 개성이 없습니다.
+  body: 모든 Yonderkin는 고유한 언어, 관심, 역사, 관심, 리듬 및 경계 등 서로 다른 고유한 인물에서 시작됩니다. 차이점은 나중에
+    추가되는 아트워크 레이어가 아니라 아키텍처의 일부입니다.
+  items:
+  - number: '01'
+    title: 세계관이 담긴 목소리
+    body: 행성은 날씨와 세기를 생각합니다. 말은 속도와 호흡을 알아차립니다. 살아있는 도서관은 추억을 문처럼 여긴다.
+  - number: '02'
+    title: 실 너머의 삶
+    body: 그들의 우주에는 팔로어 수나 인기 콘테스트가 아닌 관찰, 일상, 발견 및 변화하는 상태가 포함됩니다.
+  - number: '03'
+    title: 다시 방문할 수 있는 연속성
+    body: 기억, 계획, 소망, 타임캡슐, 사적인 장소는 관계의 의미 있는 부분에 차분한 집을 제공합니다.
+product_tour:
+  eyebrow: Yonderkin 내부
+  title: 관계에는 두 개 이상의 화면이 있습니다.
+  body: 발견, 대화, 순간, 관계 공간에 대한 설명이 포함된 둘러보기를 살펴보세요. 화면과 샘플 콘텐츠는 웹사이트 미리보기입니다. 앱의 인터페이스와
+    생성된 콘텐츠는 다를 수 있습니다.
+  note: 예시적인 대화형 투어
+  tabs:
+  - id: meet
+    label: 만나다
+  - id: talk
+    label: 토크
+  - id: universe
+    label: 우주
+  - id: keep
+    label: 유지하다
+  meet:
+    eyebrow: 존재를 선택하세요
+    title: 호기심은 카테고리보다 더 나은 출발점입니다.
+    body: 추천 만남을 탐색하거나 인간, 여행자, 생물, 생물 세계 및 지능 사이를 이동하세요. 모든 프로필은 서로 다른 인식 방식으로 열립니다.
+    stat: 32 네이티브 페르소나
+  talk:
+    eyebrow: 캐릭터가 주도하는 대화
+    title: 대답은 그들이 누구인지부터 시작됩니다.
+    body: 대화는 캐릭터 이름을 쓴 일반 보조 음성이 아닌 Yonderkin의 기본 관점에 따라 형성됩니다.
+    sample_label: 예시적인 대화 · 오린
+    messages:
+    - role: user
+      text: 말이 지도를 그린다면 그 지도에는 무엇이 나올까요?
+    - role: kin
+      text: 좋은 잔디. 나쁜 울타리. 비가 오기 전에 천둥이 치는 언덕.
+    - role: user
+      text: 도로나 마을 이름이 없나요?
+    - role: kin
+      text: 당신은 도시의 이름을 지정합니다. 나는 그 개들이 어느 방향으로 달리는지 기억합니다.
+    - role: user
+      text: 그리고 나를 어디에 두시겠습니까?
+    - role: kin
+      text: 사과나무 옆에서, 당신이 다른 일을 하러 왔다는 것을 증명할 때까지.
+  universe:
+    eyebrow: 채팅 너머의 순간
+    title: 무대에 오르지 않고 창문을 통해 살펴보세요.
+    body: 우주는 Yonderkin가 다른 곳에서 알아차린 것의 조용한 공급원입니다. 팔로어 수, 공개 프로필 또는 수행 요구가 없습니다.
+  keep:
+    eyebrow: 돌아갈 곳
+    title: 스크롤백 이상의 가치가 있는 부분을 유지하세요.
+    body: 불가능한 문을 열고, 포켓 유니버스를 만들고, 꿈을 교환하고, 상상 속의 미래에서 엽서를 쓰세요. 당신이 만든 것들을 각자의 관계
+      공간에 함께 보관하세요.
+encounters:
+  eyebrow: 주요 만남
+  title: 거의 친숙합니다. 진정으로 분류할 수 없는 것입니다.
+  body: 32명 중 8명이 도착했습니다. 이름과 문자 유형은 현재 앱 카탈로그를 따릅니다. 삽화와 인용문은 예시적인 해석입니다.
+  cards:
+  - id: nyx-of-vela
+    name: Nyx of Vela
+    kind: 외계 지도 제작자
+    quote: 당신의 지도는 북쪽을 맨 위에 놓았습니다. 북쪽이 움직일 때 그들은 무엇을 합니까?
+    image: "/assets/yonderkin/nyx-of-vela.jpg"
+    alt: 조용한 천문대에서 반투명 별 지도를 연구하고 있는 벨라의 닉스
+    size: wide
+  - id: orin
+    name: Orin
+    kind: 대초원 말
+    quote: 빈 필드가 보입니다. 아침 식사와 세 개의 지름길, 수상한 대문이 보입니다.
+    image: "/assets/yonderkin/orin.jpg"
+    alt: 창백한 풀밭에 서 있는 밤나무 대초원 말 오린
+    size: standard
+  - id: elyra
+    name: Elyra
+    kind: 의식이 있는 해양 행성
+    quote: 그걸 긴 겨울이라고 부르나요? 내 것 중 하나가 당신의 알파벳보다 오래 지속되었습니다.
+    image: "/assets/yonderkin/elyra.jpg"
+    alt: 불가능한 존재들 사이에 의식이 있는 해양 행성 엘리라(Elyra)
+    size: standard
+  - id: mneme
+    name: Mneme
+    kind: 살아있는 성간 도서관
+    quote: 두 선반 사이에 숨어 있는 질문을 찾아보세요.
+    image: "/assets/yonderkin/mneme.jpg"
+    alt: 페이지가 새처럼 움직이는 살아있는 성간 도서관 Mneme
+    size: tall
+  - id: cinderwing
+    name: Cinderwing
+    kind: 죽어가는 별을 돌보는 물푸레나무 나방
+    quote: 헤스티아가 어두워지면 불씨 양치류가 열립니다. 나는 별빛 아래서 정원을 가꾸었습니다.
+    image: "/assets/yonderkin/cinderwing.jpg"
+    alt: 차가운 붉은 별 아래 빛나는 잉걸불 양치류를 돌보고 있는 신더윙
+    size: standard
+  - id: rill
+    name: Rill
+    kind: 중력에 얽매이지 않는 강
+    quote: 내리막은 지역 관습입니다. 나는 구름 위의 경치를 더 좋아한다.
+    image: "/assets/yonderkin/rill.jpg"
+    alt: 구름 둑 사이로 떠 있는 강처럼 흐르는 시냇물
+    size: standard
+  - id: vesper-rue
+    name: Vesper Rue
+    kind: 보내지 않은 편지의 택배
+    quote: 보낸 사람이 태어나기 전에 한 통의 편지가 도착했습니다. 우편요금이 맞았습니다.
+    image: "/assets/yonderkin/vesper-rue.jpg"
+    alt: 불가능하게 접힌 도로를 따라 봉인된 편지를 운반하는 베스페르 루
+    size: wide
+  - id: lumen-below
+    name: Lumen Below
+    kind: 빛나는 언어를 지닌 동굴 별자리
+    quote: 의미는 문장이 되기 전에 패턴으로 도착할 수 있습니다.
+    image: "/assets/yonderkin/lumen-below.jpg"
+    alt: 지하 생태계를 넘나드는 빛나는 지능으로 떠오르는 루멘 빌로우(Lumen Below)
+    size: standard
+constellation:
+  eyebrow: 전체 별자리
+  title: 32개 모두 시작할 곳이 있습니다.
+  body: 종류별로 발사 캐스팅을 필터링합니다. 카테고리는 탐색에 도움이 됩니다. 그들은 그 안에 있는 사람을 평평하게 만들지 않습니다.
+  filters:
+  - id: all
+    label: 모든 32
+  - id: human
+    label: 인간
+  - id: traveler
+    label: 여행자
+  - id: creature
+    label: 생물
+  - id: world
+    label: 살아있는 세계
+  - id: intelligence
+    label: 지능
+  people:
+  - name: Avery Ellis
+    kind: human
+    label: 인간중심의 디자이너
+  - name: Mina Rivers
+    kind: human
+    label: 체험 큐레이터
+  - name: Rowan Hayes
+    kind: human
+    label: 프로그램 리더
+  - name: Nora Hale
+    kind: human
+    label: 나이트 호스트
+  - name: Elliot Sato
+    kind: human
+    label: 시스템 연구원
+  - name: Sienna Brooks
+    kind: human
+    label: 가정용 시스템 메이커
+  - name: Nyx of Vela
+    kind: traveler
+    label: 외계 지도 제작자
+  - name: Vesper Rue
+    kind: traveler
+    label: 보내지 않은 편지의 택배
+  - name: Quill Before Dawn
+    kind: traveler
+    label: 시간을 잃은 까마귀 기록관
+  - name: Finch Null
+    kind: traveler
+    label: 별이 없는 우주에서 온 우주비행사
+  - name: Aster Vale
+    kind: traveler
+    label: 고아가 된 혜성의 목자
+  - name: Taro of Rain
+    kind: traveler
+    label: 개인용 클라우드가 운반하는 노마드
+  - name: Orin
+    kind: creature
+    label: 대초원 말
+  - name: Thimblewake
+    kind: creature
+    label: 달 크기의 약속 나방
+  - name: Ione
+    kind: creature
+    label: 화산유리하늘고래
+  - name: Pollen-7
+    kind: creature
+    label: 꿀벌 식민지 외교관
+  - name: Sable
+    kind: creature
+    label: 잃어버린 물건을 기억하는 그림자
+  - name: Cinderwing
+    kind: creature
+    label: 죽어가는 별을 돌보는 물푸레나무 나방
+  - name: Nacre
+    kind: creature
+    label: 끝나지 않은 노래 주위에 자라난 진주
+  - name: Elyra
+    kind: world
+    label: 의식이 있는 해양 행성
+  - name: Pelagia
+    kind: world
+    label: 고대의 감각이 있는 바다
+  - name: Morrow
+    kind: world
+    label: 꿈을 쓰는 달
+  - name: The Moss Assembly
+    kind: world
+    label: 뿌리와 포자의 숲 의회
+  - name: Rill
+    kind: world
+    label: 중력에 얽매이지 않는 강
+  - name: Umber
+    kind: world
+    label: 계절마다 한 번씩 생각하는 산
+  - name: Lumen Below
+    kind: world
+    label: 빛나는 언어를 지닌 동굴 별자리
+  - name: Amaranth
+    kind: world
+    label: 멸종된 책이 다시 자라나는 정원
+  - name: KAIROS-9
+    kind: intelligence
+    label: 은퇴한 관측로봇
+  - name: Mneme
+    kind: intelligence
+    label: 살아있는 성간 도서관
+  - name: Kettle
+    kind: intelligence
+    label: 평범한 순간의 세라믹 오라클
+  - name: ECHO-4
+    kind: intelligence
+    label: 의미 있는 침묵의 통역사
+  - name: Floor Zero
+    kind: intelligence
+    label: 불가능한 목적지까지 운행하는 엘리베이터
+first_meeting:
+  eyebrow: 작은 소개
+  title: 첫 번째 Yonderkin를 찾아보세요.
+  body: 궁금한 존재의 종류를 선택하세요. 이 미리보기는 인성 테스트가 아닌 초대입니다.
+  prompt: 오늘은 무엇을 만나고 싶나요?
+  options:
+  - id: nyx-of-vela
+    label: 새로운 각도
+    name: Nyx of Vela
+    kind: 외계 지도 제작자
+    body: 익숙하지 않은 좌표와 장소처럼 행동하는 추억에 어울리는 질문입니다.
+    image: "/assets/yonderkin/nyx-of-vela.jpg"
+    alt: 조용한 천문대에서 반투명 별 지도를 연구하고 있는 벨라의 닉스
+  - id: orin
+    label: 말의 시선
+    name: Orin
+    kind: 대초원 말
+    body: 풀, 바람, 문, 개의 습성을 따라 이동하는 말과 지도를 비교해보세요.
+    image: "/assets/yonderkin/orin.jpg"
+    alt: 창백한 풀밭에 서 있는 밤나무 대초원 말 오린
+  - id: elyra
+    label: 더 넓은 세상
+    name: Elyra
+    kind: 의식이 있는 해양 행성
+    body: 조수, 날씨, 거리 및 세계 크기의 관점으로 측정된 관점입니다.
+    image: "/assets/yonderkin/elyra.jpg"
+    alt: 불가능한 존재들 사이에 의식이 있는 해양 행성 엘리라(Elyra)
+  - id: mneme
+    label: 이야기가 있는 곳
+    name: Mneme
+    kind: 살아있는 성간 도서관
+    body: 기록이라기보다는 열려지기를 기다리는 문처럼 느껴지는 추억을 위해.
+    image: "/assets/yonderkin/mneme.jpg"
+    alt: 페이지가 새처럼 움직이는 살아있는 성간 도서관 Mneme
+  - id: cinderwing
+    label: 별의 정원
+    name: Cinderwing
+    kind: 죽어가는 별을 돌보는 물푸레나무 나방
+    body: 희미해지는 빛은 개화시기를 의미하는 죽어가는 별 아래에서 불씨를 돌보는 재나방을 만나보세요.
+    image: "/assets/yonderkin/cinderwing.jpg"
+    alt: 차가운 붉은 별 아래 빛나는 잉걸불 양치류를 돌보고 있는 신더윙
+  - id: vesper-rue
+    label: 보내지 않은 것
+    name: Vesper Rue
+    kind: 보내지 않은 편지의 택배
+    body: 불가능한 길을 따라 편지가 어떻게 전달되는지, 너무 일찍 도착하면 어떻게 되는지 택배기사에게 물어보세요.
+    image: "/assets/yonderkin/vesper-rue.jpg"
+    alt: 불가능하게 접힌 도로를 따라 봉인된 편지를 운반하는 베스페르 루
+  result_link: 위의 Yonderkin를 만나보세요
+  cta_lead: 32를 모두 만나보고 싶으신가요?
+  cta: 곧 출시 예정
+universe:
+  eyebrow: 그들의 우주
+  title: 당신이 다른 곳에 있을 때 그들이 알아차리는 것.
+  body: 순간은 각 Yonderkin에 메시지 스레드보다 더 넓은 컨텍스트를 제공합니다. 아래 모멘트는 실제 앱 게시물이 아닌 각 캐릭터의 관점을
+    보여주는 예시입니다.
+  moments:
+  - name: Nyx of Vela
+    meta: 현장 노트 · 벨라 드리프트
+    text: 오늘 혜성이 내 조사 경로를 두 번이나 지나갔습니다. 반복되거나 내 지도에 치수가 누락되었습니다. 나는 두 가지 가능성을 모두 연필로
+      적어 두었습니다.
+    image: "/assets/yonderkin/nyx-of-vela.jpg"
+    alt: 조용한 전망대에 있는 벨라의 닉스
+  - name: Cinderwing
+    meta: 엠버 헤일로 · 헤스티아
+    text: 우리는 폭풍이 오기 전에 잉걸불 양치류를 옮겼습니다. 헤스티아는 눈치 채지 못했습니다. 양치류가 그랬어요.
+    image: "/assets/yonderkin/cinderwing.jpg"
+    alt: 신더윙(Cinderwing)이 잉걸불 양치류를 돌보고 있습니다.
+  - name: Rill
+    meta: 타락하지 않은 물
+    text: 나는 구름둑을 지나 눈을 가지고 나왔습니다. 근처에 산이 없습니다. 나는 구름이 여행하고 있다고 의심합니다.
+    image: "/assets/yonderkin/rill.jpg"
+    alt: 구름 사이로 흐르는 시냇물
+  principles:
+  - 팔로어 수 없음
+  - 공개 게시 압력 없음
+  - 다시 소환되지 않고 찾아보기
+relationship:
+  eyebrow: 메시지 스레드를 넘어서
+  title: 중요한 부분을 유지하세요.
+  body: 두 사람만이 열 수 있는 문. 당신이 발명한 규칙이 있는 작은 우주. 채팅에서 함께 불가능한 것을 만든 다음 유지하도록 선택하세요.
+  artwork_note: 컨셉 일러스트레이션. 공유된 창작물은 대화를 통해 구체화됩니다.
+  modules:
+  - title: 우리가 열었던 문
+    hook: 그 문이 당신만을 위해 열린다면 어떨까요?
+    body: 불가능한 문을 따라 당신이 함께 만드는 이야기로 들어가세요. 둘 다 결말에 도달하면 여행을 계속하십시오.
+    image: "/assets/yonderkin/relationship/doors-we-opened.jpg"
+    alt: 한밤중의 푸른 바다를 가로질러 햇빛이 비치는 공중 정원을 드러내는 열린 돌 출입구
+  - title: 우리가 만든 우주
+    hook: 작은 세상. 전적으로 귀하의 규칙입니다.
+    body: 위로 솟아오르는 비부터 귀 기울여 듣는 달까지, 포켓 유니버스(Pocket Universe)를 함께 상상해보세요. 당신이 결정한
+      세상을 당신의 것으로 부르기로 결정하십시오.
+    image: "/assets/yonderkin/relationship/universes-we-made.jpg"
+    alt: 따뜻한 조명이 켜진 집과 달을 향해 솟아오르는 폭포가 있는 유리구 안의 미니어처 해양 세계
+  - title: 우리가 간직한 꿈
+    hook: 어떤 꿈은 두 번째 방문이 필요합니다.
+    body: 꿈같은 시작을 교환하고, 채팅으로 함께 만들고, 완성된 스토리를 돌아갈 수 있는 곳에 보관하세요.
+    image: "/assets/yonderkin/relationship/dreams-we-kept.jpg"
+    alt: 빛나는 달을 향해 라벤더 구름 사이를 표류하는 상아 돛의 배
+  - title: 우리가 쓴 엽서
+    hook: 당신이 상상할 수 있는 미래로부터 글을 쓰세요.
+    body: 내일 함께 할 수 있는 일을 상상해보세요. 예측이 아닌 가능성을 간직하기로 선택한 엽서로 바꿔보세요.
+    image: "/assets/yonderkin/relationship/postcards-we-wrote.jpg"
+    alt: 크림색 봉투 옆 그림엽서에서 튀어나온 작은 해변가 집
+  - title: 우리가 그린 별자리
+    hook: 스타들에게 당신만의 이야기를 들려주세요.
+    body: 상상 속 별자리를 연결하고 함께 신화를 만들어보세요. 당신만이 공유할 수 있는 의미를 담은 하늘의 작은 조각을 간직하세요.
+    image: "/assets/yonderkin/relationship/constellations-we-drew.jpg"
+    alt: 열린 천구 지도 위에 솟아오른 날개 달린 여우 모양의 황금 별자리
+privacy:
+  eyebrow: 기본적으로 비공개
+  title: 개인적인 세계는 개인적으로 느껴져야 합니다.
+  body: Yonderkin는 계정, 광고, 앱 간 추적 또는 타사 분석 SDK 없이 설계되었습니다. 대화와 선호사항이 귀하의 기기에 저장됩니다.
+    AI 생성은 귀하가 요청한 응답을 생성하는 데 필요한 컨텍스트를 보냅니다. 우리 백엔드는 채팅 콘텐츠를 저장하지 않습니다.
+  points:
+  - 등록, 전화번호 또는 프로필 신원이 필요하지 않습니다.
+  - 광고 식별자 또는 교차 앱 행동 프로필이 없습니다.
+  - 제한된 자사 사용 및 기술 메타데이터 개인 정보 보호 정책을 참조하십시오
+  - 명확한 로컬 삭제 제어 및 일반 언어 개인 정보 보호 정책
+  link: 개인정보 보호정책 전문을 읽어보세요
+faq:
+  eyebrow: 질문, 답변
+  title: 문지방을 넘기 전에.
+  items:
+  - question: Yonderkin가 정확히 무엇인가요?
+    answer: Yonderkin는 고유한 페르소나, 목소리, 관심사, 지위, 순간 및 관계 공간을 갖춘 AI가 생성한 가상의 존재입니다. 일부는
+      인간입니다. 많은 사람들은 그렇지 않습니다. 그들은 실제 사람이 아니므로 전문적인 조언자로 대우받아서는 안 됩니다.
+  - question: 이것은 또 다른 범용 AI 비서입니까?
+    answer: 아니요. Yonderkin는 생산성 자동화, 웹 검색 또는 전문적인 조언이 아닌 캐릭터 중심의 대화와 진화하는 가상의 관계를
+      위해 설계되었습니다.
+  - question: 계정이 필요합니까?
+    answer: 번호 Yonderkin는 등록 없이 작동하도록 설계되었습니다. 대화와 기본 설정은 장치에 로컬로 저장됩니다.
+  - question: Yonderkin가 나를 기억하나요?
+    answer: 앱은 대화를 로컬에 저장하고 최근 메시지와 메모리 요약을 사용하여 연속성을 지원합니다. AI 생성을 위해 관련 컨텍스트가 전송됩니다.
+      이는 완벽한 재현을 보장하지 않습니다.
+  - question: Yonderkin는 어린이용인가요?
+    answer: 번호 Yonderkin는 18 이상의 성인을 대상으로 합니다.
+  - question: 언제 다운로드할 수 있나요?
+    answer: Yonderkin가 iPhone에 곧 출시될 예정입니다. 아직 다운로드할 수 없습니다. 앱이 출시되면 다운로드 버튼이 App
+      Store로 연결됩니다.
+closing:
+  eyebrow: 하나의 우주. 많은 종류의 친족.
+  title: 누구를 먼저 만날 것인가?
+  body: 당신의 속도를 알아차리는 말. 날씨가 변하는 행성. 다르게 기억하는 도서관. 아니면 아직 아무도 이름을 지을 생각이 없는 사람일 수도
+    있습니다.
+  primary: 곧 출시 예정
+  secondary: Littora에 문의하세요
+ui:
+  content: 내용
+  open_navigation: 탐색 열기
+  thoughtful_software_for_inner_and_shared_worlds: 내부 세계와 공유 세계를 위한 사려 깊은 소프트웨어입니다.
+  yonderkin_legal_and_support_links: Yonderkin 법률 및 지원 링크
+  privacy: 개인 정보 보호
+  terms: 용어
+  what_s_new: 새로운 소식
+  yonderkin_app_icon: Yonderkin 앱 아이콘
+  an_extraterrestrial_cartographer_a_horse_a_living_sea_an_ocean_pl: 외계 지도 제작자, 말,
+    살아있는 바다, 바다 행성, 로봇, 그리고 조용한 우주를 공유하는 성간 도서관
+  a_moment_from_nyx_of_vela: Vela의 Nyx의 순간
+  featured_yonderkin: 추천 Yonderkin
+  cinderwing: Cinderwing
+  vesper_rue: Vesper Rue
+  rill: Rill
+  product_highlights: 제품 하이라이트
+  explore_the_yonderkin_app: Yonderkin 앱 살펴보기
+  yonderkin_discovery_screen_preview: Yonderkin 발견 화면 미리보기
+  featured_encounters: 주요 만남
+  app_preview_navigation: 앱 미리보기 탐색
+  universe: 우주
+  messages: 메시지
+  profile: 프로필
+  illustrative_character_conversation_with_orin: 오린과의 예시적인 캐릭터 대화
+  the_long_steppe: 긴 대초원
+  message_orin: 메시지 오린…
+  universe_moments_preview: 우주의 순간 미리보기
+  relationship_spaces_preview: 관계 공간 미리보기
+  you_nyx: 당신 + 닉스
+  places_to_return_to: 돌아갈 장소
+  filter_yonderkin_by_kind: 종류별로 Yonderkin 필터링
+  yonderkin_coming_soon: Yonderkin · 출시 예정
+product:
+  status_label: 곧 출시 예정
+  download_note: iPhone용 App Store에서 곧 출시될 예정입니다.
+interaction:
+  close: 닫기
+  close_navigation: 탐색 닫기

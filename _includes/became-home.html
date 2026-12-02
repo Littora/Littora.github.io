@@ -1,52 +1,53 @@
-{% assign copy = site.data.became.en %}
+{% include app-i18n/locale.html %}
+{% assign copy = app_copy %}
 {% assign app = site.data.became.app %}
 <main id="main-content">
   <section class="bc-hero bc-shell" aria-labelledby="bc-hero-title">
     <div class="bc-hero__copy">
-      <p class="bc-eyebrow"><span aria-hidden="true"></span> Your personal milestone collection</p>
+      <p class="bc-eyebrow"><span aria-hidden="true"></span> {{ app_copy.ui.your_personal_milestone_collection | escape }}</p>
       <h1 id="bc-hero-title">{{ copy.hero.title }}<br><em>{{ copy.hero.accent }}</em></h1>
       <p class="bc-lead">{{ copy.hero.description }}</p>
       <div class="bc-hero__actions">
         {% include became-download-button.html %}
-        <a class="bc-text-link" href="#how-it-works">Meet Became <span aria-hidden="true">↓</span></a>
+        <a class="bc-text-link" href="#how-it-works">{{ app_copy.ui.meet_became | escape }} <span aria-hidden="true">↓</span></a>
       </div>
       <p class="bc-hero__note">{{ copy.hero.note }}</p>
     </div>
-    <div class="bc-hero__visual" aria-label="Illustrative examples of recorded milestones">
+    <div class="bc-hero__visual" aria-label="{{ app_copy.ui.illustrative_examples_of_recorded_milestones | escape }}">
       <div class="bc-hero__orbit" aria-hidden="true"></div>
       <div class="bc-hero__back">{% include became-record.html example="career" presentation="editorial" mini=true eager=true %}</div>
       <div class="bc-hero__front">{% include became-record.html example="graduation" presentation="gallery" mini=true eager=true %}</div>
-      <div class="bc-hero__stamp" aria-hidden="true"><span>Worth<br>remembering.</span><svg viewBox="0 0 40 40" fill="none"><path d="M20 7v26M7 20h26M11 11l18 18M29 11L11 29" stroke="currentColor" stroke-width="1.5"/></svg></div>
-      <p class="bc-preview-note">Illustrative milestone previews.</p>
+      <div class="bc-hero__stamp" aria-hidden="true"><span>{{ app_copy.ui.worth | escape }}<br>{{ app_copy.ui.remembering | escape }}</span><svg viewBox="0 0 40 40" fill="none"><path d="M20 7v26M7 20h26M11 11l18 18M29 11L11 29" stroke="currentColor" stroke-width="1.5"/></svg></div>
+      <p class="bc-preview-note">{{ app_copy.ui.illustrative_milestone_previews | escape }}</p>
     </div>
   </section>
 
   <section class="bc-occasions bc-shell" aria-labelledby="bc-occasions-title">
-    <p id="bc-occasions-title">Some things deserve<br> a lasting record.</p>
-    <ul><li>Personal growth</li><li>Career</li><li>Relationships</li><li>Experiences</li><li>Life events</li></ul>
+    <p id="bc-occasions-title">{{ app_copy.ui.some_things_deserve | escape }}<br> {{ app_copy.ui.a_lasting_record | escape }}</p>
+    <ul><li>{{ app_copy.ui.personal_growth | escape }}</li><li>{{ app_copy.ui.career | escape }}</li><li>{{ app_copy.ui.relationships | escape }}</li><li>{{ app_copy.ui.experiences | escape }}</li><li>{{ app_copy.ui.life_events | escape }}</li></ul>
   </section>
 
   <section class="bc-section bc-shell" id="how-it-works" aria-labelledby="bc-how-title">
     <div class="bc-section-heading">
-      <p class="bc-eyebrow">From a few words to a lasting record</p>
-      <h2 id="bc-how-title">Simple to record.<br>Meaningful to return to.</h2>
-      <p>Bring the significance. Became helps you give it shape.</p>
+      <p class="bc-eyebrow">{{ app_copy.ui.from_a_few_words_to_a_lasting_record | escape }}</p>
+      <h2 id="bc-how-title">{{ app_copy.ui.simple_to_record | escape }}<br>{{ app_copy.ui.meaningful_to_return_to | escape }}</h2>
+      <p>{{ app_copy.ui.bring_the_significance_became_helps_you_give_it_shape | escape }}</p>
     </div>
     <div class="bc-steps">
       <article class="bc-step">
-        <div class="bc-step__visual bc-notes" aria-label="Example event notes"><span>EVENT NOTES</span><p>Finished my first marathon.<br>Six months of training.<br>Proud I kept going.</p><div><span>Oct 20, 2025</span><span>Personal growth</span></div></div>
-        <div class="bc-step__heading"><span>01</span><h3>Start in your own words.</h3></div>
-        <p>Describe the event, choose a date, and add a category. A few details are enough to begin.</p>
+        <div class="bc-step__visual bc-notes" aria-label="{{ app_copy.ui.example_event_notes | escape }}"><span>{{ app_copy.ui.event_notes | escape }}</span><p>{{ app_copy.ui.finished_my_first_marathon | escape }}<br>{{ app_copy.ui.six_months_of_training | escape }}<br>{{ app_copy.ui.proud_i_kept_going | escape }}</p><div><span>{{ app_copy.ui.oct_20_2025 | escape }}</span><span>{{ app_copy.ui.personal_growth | escape }}</span></div></div>
+        <div class="bc-step__heading"><span>01</span><h3>{{ app_copy.ui.start_in_your_own_words | escape }}</h3></div>
+        <p>{{ app_copy.ui.describe_the_event_choose_a_date_and_add_a_category_a_few_details | escape }}</p>
       </article>
       <article class="bc-step">
-        <div class="bc-step__visual bc-refine"><span class="bc-refine__label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5Z" fill="currentColor"/></svg> Optional AI refinement</span><p>“After six months of consistent training, I completed my first marathon…”</p><span class="bc-refine__note">Illustrative refinement · Always editable</span></div>
-        <div class="bc-step__heading"><span>02</span><h3>Give the details their due.</h3></div>
-        <p>Refine your description and create an illustration with AI, or keep your own words and photo. You decide.</p>
+        <div class="bc-step__visual bc-refine"><span class="bc-refine__label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5Z" fill="currentColor"/></svg> {{ app_copy.ui.optional_ai_refinement | escape }}</span><p>{{ app_copy.ui.after_six_months_of_consistent_training_i_completed_my_first_mara | escape }}</p><span class="bc-refine__note">{{ app_copy.ui.illustrative_refinement_always_editable | escape }}</span></div>
+        <div class="bc-step__heading"><span>02</span><h3>{{ app_copy.ui.give_the_details_their_due | escape }}</h3></div>
+        <p>{{ app_copy.ui.refine_your_description_and_create_an_illustration_with_ai_or_kee | escape }}</p>
       </article>
       <article class="bc-step">
-        <div class="bc-step__visual bc-finish"><div class="bc-finish__card"><img src="{{ '/assets/became/became-horizon.svg' | relative_url }}" width="720" height="540" alt="" loading="lazy"><strong>My first marathon</strong></div><span class="bc-finish__saved"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10 4 4 8-8" fill="none" stroke="currentColor" stroke-width="2"/></svg> Milestone saved</span></div>
-        <div class="bc-step__heading"><span>03</span><h3>Make it yours. Keep it.</h3></div>
-        <p>Choose a presentation, review the title and description, and save. Beautiful records, with you in control.</p>
+        <div class="bc-step__visual bc-finish"><div class="bc-finish__card"><img src="{{ '/assets/became/became-horizon.svg' | relative_url }}" width="720" height="540" alt="" loading="lazy"><strong>{{ app_copy.ui.my_first_marathon | escape }}</strong></div><span class="bc-finish__saved"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10 4 4 8-8" fill="none" stroke="currentColor" stroke-width="2"/></svg> {{ app_copy.ui.milestone_saved | escape }}</span></div>
+        <div class="bc-step__heading"><span>03</span><h3>{{ app_copy.ui.make_it_yours_keep_it | escape }}</h3></div>
+        <p>{{ app_copy.ui.choose_a_presentation_review_the_title_and_description_and_save_b | escape }}</p>
       </article>
     </div>
   </section>
@@ -54,65 +55,65 @@
   <section class="bc-studio-wrap" id="presentations" aria-labelledby="bc-studio-title">
     <div class="bc-studio bc-shell">
       <div class="bc-studio__copy">
-        <p class="bc-eyebrow">A milestone deserves a considered design</p>
-        <h2 id="bc-studio-title">The same achievement.<br><em>Your way to keep it.</em></h2>
-        <p>Image-led, editorial, or beautifully framed. Three presentations to match the significance of your milestone.</p>
-        <div class="bc-style-picker" role="group" aria-label="Choose a milestone presentation">
+        <p class="bc-eyebrow">{{ app_copy.ui.a_milestone_deserves_a_considered_design | escape }}</p>
+        <h2 id="bc-studio-title">{{ app_copy.ui.the_same_achievement | escape }}<br><em>{{ app_copy.ui.your_way_to_keep_it | escape }}</em></h2>
+        <p>{{ app_copy.ui.image_led_editorial_or_beautifully_framed_three_presentations_to_ | escape }}</p>
+        <div class="bc-style-picker" role="group" aria-label="{{ app_copy.ui.choose_a_milestone_presentation | escape }}">
           {% for style in copy.presentations %}<button type="button" data-bc-presentation="{{ style.id }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}" aria-controls="bc-presentation-preview">{{ style.name }}</button>{% endfor %}
         </div>
         <div class="bc-style-descriptions" aria-live="polite" aria-atomic="true">
           {% for style in copy.presentations %}<p data-bc-style-description="{{ style.id }}"{% unless forloop.first %} hidden{% endunless %}>{{ style.description }}</p>{% endfor %}
         </div>
-        <p class="bc-studio__footnote">All three styles are included. Change the presentation whenever you wish.</p>
+        <p class="bc-studio__footnote">{{ app_copy.ui.all_three_styles_are_included_change_the_presentation_whenever_yo | escape }}</p>
       </div>
       <div class="bc-studio__preview" id="bc-presentation-preview">
         {% include became-record.html example="marathon" presentation="gallery" live=true %}
-        <p class="bc-preview-note">Interactive illustration of the app’s card styles.</p>
+        <p class="bc-preview-note">{{ app_copy.ui.interactive_illustration_of_the_app_s_card_styles | escape }}</p>
       </div>
     </div>
   </section>
 
   <section class="bc-revisit bc-section bc-shell" aria-labelledby="bc-revisit-title">
-    <div class="bc-collection" aria-label="Illustrative collection preview">
-      <div class="bc-collection__header"><span>My milestones</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15 15 5 5" stroke="currentColor" stroke-width="1.5"/></svg></div>
-      <p class="bc-collection__year">2026 <span>YOUR PROGRESS, PRESERVED</span></p>
-      <div class="bc-collection__row"><span class="bc-collection__date">JUN<strong>18</strong></span><img src="{{ '/assets/became/became-horizon.svg' | relative_url }}" width="720" height="540" alt="" loading="lazy"><div><span>Personal growth</span><h3>My graduation</h3></div><span class="bc-heart" aria-label="Favorite">♡</span></div>
-      <div class="bc-collection__row"><span class="bc-collection__date">APR<strong>07</strong></span><img src="{{ '/assets/became/became-ascent.svg' | relative_url }}" width="720" height="540" alt="" loading="lazy"><div><span>Career</span><h3>A new chapter in my career</h3></div></div>
-      <div class="bc-anniversary"><span aria-hidden="true">↺</span><div><strong>On this day</strong><p>A milestone worth revisiting.</p></div></div>
-      <p class="bc-preview-note">Illustrative collection and anniversary preview.</p>
+    <div class="bc-collection" aria-label="{{ app_copy.ui.illustrative_collection_preview | escape }}">
+      <div class="bc-collection__header"><span>{{ app_copy.ui.my_milestones | escape }}</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15 15 5 5" stroke="currentColor" stroke-width="1.5"/></svg></div>
+      <p class="bc-collection__year">2026 <span>{{ app_copy.ui.your_progress_preserved | escape }}</span></p>
+      <div class="bc-collection__row"><span class="bc-collection__date">{{ app_copy.ui.jun | escape }}<strong>18</strong></span><img src="{{ '/assets/became/became-horizon.svg' | relative_url }}" width="720" height="540" alt="" loading="lazy"><div><span>{{ app_copy.ui.personal_growth | escape }}</span><h3>{{ app_copy.ui.my_graduation | escape }}</h3></div><span class="bc-heart" aria-label="{{ app_common.ui.favorite | escape }}">♡</span></div>
+      <div class="bc-collection__row"><span class="bc-collection__date">{{ app_copy.ui.apr | escape }}<strong>07</strong></span><img src="{{ '/assets/became/became-ascent.svg' | relative_url }}" width="720" height="540" alt="" loading="lazy"><div><span>{{ app_copy.ui.career | escape }}</span><h3>{{ app_copy.ui.a_new_chapter_in_my_career | escape }}</h3></div></div>
+      <div class="bc-anniversary"><span aria-hidden="true">↺</span><div><strong>{{ app_copy.ui.on_this_day | escape }}</strong><p>{{ app_copy.ui.a_milestone_worth_revisiting | escape }}</p></div></div>
+      <p class="bc-preview-note">{{ app_copy.ui.illustrative_collection_and_anniversary_preview | escape }}</p>
     </div>
     <div class="bc-revisit__copy">
-      <p class="bc-eyebrow">Keep the perspective you’ve earned</p>
-      <h2 id="bc-revisit-title">Look back.<br>See how far you’ve come.</h2>
-      <p>A collection of significant events, easy to browse and beautiful to revisit.</p>
-      <ul class="bc-feature-list"><li><span aria-hidden="true">↗</span><div><h3>Find what matters.</h3><p>Search your records, browse by category, or return to your favorites.</p></div></li><li><span aria-hidden="true">↺</span><div><h3>Let anniversaries bring you back.</h3><p>Revisit a milestone on the date it happened.</p></div></li><li><span aria-hidden="true">↥</span><div><h3>Share what you choose.</h3><p>Share the description or a beautifully rendered milestone card.</p></div></li></ul>
+      <p class="bc-eyebrow">{{ app_copy.ui.keep_the_perspective_you_ve_earned | escape }}</p>
+      <h2 id="bc-revisit-title">{{ app_copy.ui.look_back | escape }}<br>{{ app_copy.ui.see_how_far_you_ve_come | escape }}</h2>
+      <p>{{ app_copy.ui.a_collection_of_significant_events_easy_to_browse_and_beautiful_t | escape }}</p>
+      <ul class="bc-feature-list"><li><span aria-hidden="true">↗</span><div><h3>{{ app_copy.ui.find_what_matters | escape }}</h3><p>{{ app_copy.ui.search_your_records_browse_by_category_or_return_to_your_favorite | escape }}</p></div></li><li><span aria-hidden="true">↺</span><div><h3>{{ app_copy.ui.let_anniversaries_bring_you_back | escape }}</h3><p>{{ app_copy.ui.revisit_a_milestone_on_the_date_it_happened | escape }}</p></div></li><li><span aria-hidden="true">↥</span><div><h3>{{ app_copy.ui.share_what_you_choose | escape }}</h3><p>{{ app_copy.ui.share_the_description_or_a_beautifully_rendered_milestone_card | escape }}</p></div></li></ul>
     </div>
   </section>
 
   <section class="bc-private bc-shell" aria-labelledby="bc-private-title">
     <div class="bc-private__mark" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none"><rect x="14" y="29" width="36" height="27" rx="8" stroke="currentColor" stroke-width="2"/><path d="M22 29V19a10 10 0 0 1 20 0v10" stroke="currentColor" stroke-width="2"/><circle cx="32" cy="42" r="3" fill="currentColor"/></svg></div>
-    <div><p class="bc-eyebrow">Personal by design</p><h2 id="bc-private-title">Your records. Your device.</h2><p>No account or social feed. Your milestones and photos stay in your local collection, with backup export and import when you need them.</p></div>
-    <p class="bc-private__ai">AI is your choice. Generation sends your description and selected style to the AI service after consent. Your imported photos are never uploaded.</p>
+    <div><p class="bc-eyebrow">{{ app_copy.ui.personal_by_design | escape }}</p><h2 id="bc-private-title">{{ app_copy.ui.your_records_your_device | escape }}</h2><p>{{ app_copy.ui.no_account_or_social_feed_your_milestones_and_photos_stay_in_your | escape }}</p></div>
+    <p class="bc-private__ai">{{ app_copy.ui.ai_is_your_choice_generation_sends_your_description_and_selected_ | escape }}</p>
   </section>
 
   <section class="bc-plans bc-section bc-shell" aria-labelledby="bc-plans-title">
-    <div class="bc-section-heading"><p class="bc-eyebrow">Begin freely. Create more with Premium.</p><h2 id="bc-plans-title">Room for every milestone.</h2><p>Start with your first {{ app.free_lifetime_milestones }} finished milestones. Premium gives you unlimited milestones, with full support for writing, photos, and launch presentations.</p></div>
+    <div class="bc-section-heading"><p class="bc-eyebrow">{{ app_copy.ui.begin_freely_create_more_with_premium | escape }}</p><h2 id="bc-plans-title">{{ app_copy.ui.room_for_every_milestone | escape }}</h2><p>{{ app_copy.ui.start_with_your_first | escape }} {{ app.free_lifetime_milestones }} {{ app_copy.ui.finished_milestones_premium_gives_you_unlimited_milestones_with_f | escape }}</p></div>
     <div class="bc-plan-grid">
-      <article class="bc-plan"><p class="bc-plan__name">Became · Free</p><h3>A thoughtful place to begin.</h3><p class="bc-plan__allowance"><strong>{{ app.free_lifetime_milestones }}</strong> finished milestones, in total</p><ul><li>Full manual writing and your own photos for the first {{ app.free_lifetime_milestones }} milestones</li><li>All launch presentations for the first {{ app.free_lifetime_milestones }} milestones</li><li>{{ app.free_lifetime_ai_text_creations }} AI text generations or refinements — one-time gift</li><li>{{ app.free_lifetime_ai_image_creations }} AI illustrations — one-time gift</li><li>Always revisit, edit, use basic sharing, and export existing milestones</li></ul></article>
-      <article class="bc-plan bc-plan--premium"><p class="bc-plan__name"><span aria-hidden="true">✦</span> Became Premium</p><h3>More possibilities for what’s next.</h3><p class="bc-plan__allowance"><strong aria-hidden="true">∞</strong> Unlimited finished milestones</p><ul><li>Full support for manual writing and your own photos</li><li>All launch presentations</li><li>{{ app.premium_monthly_ai_text_creations }} AI text generations or refinements each month</li><li>{{ app.premium_monthly_ai_image_creations }} AI illustrations each month</li><li>Always revisit, edit, use basic sharing, and export existing milestones</li><li>Monthly or yearly subscription in the app</li></ul></article>
+      <article class="bc-plan"><p class="bc-plan__name">{{ app_copy.ui.became_free | escape }}</p><h3>{{ app_copy.ui.a_thoughtful_place_to_begin | escape }}</h3><p class="bc-plan__allowance"><strong>{{ app.free_lifetime_milestones }}</strong> {{ app_copy.ui.finished_milestones_in_total | escape }}</p><ul><li>{{ app_copy.ui.full_manual_writing_and_your_own_photos_for_the_first | escape }} {{ app.free_lifetime_milestones }} {{ app_copy.ui.milestones | escape }}</li><li>{{ app_copy.ui.all_launch_presentations_for_the_first | escape }} {{ app.free_lifetime_milestones }} {{ app_copy.ui.milestones | escape }}</li><li>{{ app.free_lifetime_ai_text_creations }} {{ app_copy.ui.ai_text_generations_or_refinements_one_time_gift | escape }}</li><li>{{ app.free_lifetime_ai_image_creations }} {{ app_copy.ui.ai_illustrations_one_time_gift | escape }}</li><li>{{ app_copy.ui.always_revisit_edit_use_basic_sharing_and_export_existing_milesto | escape }}</li></ul></article>
+      <article class="bc-plan bc-plan--premium"><p class="bc-plan__name"><span aria-hidden="true">✦</span> {{ app_copy.ui.became_premium | escape }}</p><h3>{{ app_copy.ui.more_possibilities_for_what_s_next | escape }}</h3><p class="bc-plan__allowance"><strong aria-hidden="true">∞</strong> {{ app_copy.ui.unlimited_finished_milestones | escape }}</p><ul><li>{{ app_copy.ui.full_support_for_manual_writing_and_your_own_photos | escape }}</li><li>{{ app_copy.ui.all_launch_presentations | escape }}</li><li>{{ app.premium_monthly_ai_text_creations }} {{ app_copy.ui.ai_text_generations_or_refinements_each_month | escape }}</li><li>{{ app.premium_monthly_ai_image_creations }} {{ app_copy.ui.ai_illustrations_each_month | escape }}</li><li>{{ app_copy.ui.always_revisit_edit_use_basic_sharing_and_export_existing_milesto | escape }}</li><li>{{ app_copy.ui.monthly_or_yearly_subscription_in_the_app | escape }}</li></ul></article>
     </div>
-    <p class="bc-plans__note">Free milestone and AI allowances are one-time totals. Text and illustration allowances are separate. Failed AI requests do not count. Unused monthly AI allowances do not roll over. Subscription prices and terms are shown in the app.</p>
+    <p class="bc-plans__note">{{ app_copy.ui.free_milestone_and_ai_allowances_are_one_time_totals_text_and_ill | escape }}</p>
   </section>
 
   <section class="bc-faq bc-section bc-shell" aria-labelledby="bc-faq-title">
-    <div><p class="bc-eyebrow">A few things to know</p><h2 id="bc-faq-title">Made clear.</h2><a class="bc-text-link" href="{{ '/apps/became/support/' | relative_url }}">Visit support <span aria-hidden="true">↗</span></a></div>
+    <div><p class="bc-eyebrow">{{ app_copy.ui.a_few_things_to_know | escape }}</p><h2 id="bc-faq-title">{{ app_copy.ui.made_clear | escape }}</h2><a class="bc-text-link" href="{{ app_root | append: 'support/' | relative_url }}">{{ app_common.ui.visit_support | escape }} <span aria-hidden="true">↗</span></a></div>
     <div>{% for faq in copy.faqs %}<details><summary>{{ faq.question }}<span aria-hidden="true">+</span></summary><p>{{ faq.answer }}</p></details>{% endfor %}</div>
   </section>
 
   <section class="bc-final bc-shell" aria-labelledby="bc-final-title">
     <img src="{{ app.web_icon | relative_url }}" width="76" height="76" alt="" loading="lazy">
-    <h2 id="bc-final-title">You made it happen.<br><em>Make a record of it.</em></h2>
-    <p>Start your collection of milestones with Became.</p>
+    <h2 id="bc-final-title">{{ app_copy.ui.you_made_it_happen | escape }}<br><em>{{ app_copy.ui.make_a_record_of_it | escape }}</em></h2>
+    <p>{{ app_copy.ui.start_your_collection_of_milestones_with_became | escape }}</p>
     {% include became-download-button.html %}
   </section>
 </main>

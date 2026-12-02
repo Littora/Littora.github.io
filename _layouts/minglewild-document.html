@@ -1,0 +1,8 @@
+---
+layout: minglewild
+---
+{% include app-i18n/locale.html %}
+<main id="main-content" class="mw-document mw-shell">
+  <a class="mw-back" href="{{ app_root | relative_url }}">{{ app_copy.ui.back_to_minglewild | escape }}</a>
+  <article>{% include app-i18n/document-content.html app_id="minglewild" %}</article>
+</main>

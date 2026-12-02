@@ -1,11 +1,9 @@
 name: Yonderkin
 developer: Littora
 bundle_id: art.littora.yonderkin
-site_path: /apps/yonderkin/
+site_path: "/apps/yonderkin/"
 availability: prelaunch
-app_store_url: "https://apps.apple.com/app/yonderkin/id6801139460"
-status_label: "Coming soon"
-download_note: "Coming soon on the App Store for iPhone."
+app_store_url: https://apps.apple.com/app/yonderkin/id6801139460
 support_email: littoraart@gmail.com
 minimum_age: 18
 character_count: 32

@@ -1,0 +1,248 @@
+common:
+  skip: 本文へ移動
+  home: WidgetFlair ホーム
+  download: ダウンロード
+  download_for: ダウンロード対象
+  app_store: App StoreでWidgetFlairをダウンロード
+  download_label: iPhone用WidgetFlairをダウンロード
+  free: 無料
+  premium: Premium
+  icon_alt: WidgetFlairのアプリアイコン
+nav:
+  menu: メニュー
+  primary: メインナビゲーション
+  widgets: ウィジェット
+  explore: ウィジェットを見る
+  language: 言語
+footer:
+  label: WidgetFlairの情報
+  support: サポート
+  whats_new: 新着情報
+  privacy: プライバシーポリシー
+  terms: 利用規約
+hero:
+  title: 小さな彩りを。
+  second_line: 毎日に。
+  body: iPhoneを自分らしく彩る、オフラインで使えるウィジェット。陽だまりの時計、ポケットの庭、読書の棚、毎日の小さな習慣まで。
+  secondary: 自分らしさを見つける
+  notes:
+  - 無料のデザインから始めよう
+  - オフラインで使える
+  - アカウント不要
+preview:
+  label: WidgetFlairのデザインを試せるプレビュー
+  clock_label: スタジオ時計のプレビュー：10月5日月曜日、10時08分
+  quote_label: 今日のひとことのプレビュー：驚きのための余白を少し。
+  note_label: 小さなメモのプレビュー：小さな喜びの居場所を。
+  try_color: 色を試す
+  choose_palette: スタジオ時計のパレットを選択
+  palette_label: "%color%のパレット"
+  note: イメージプレビューです。デザインも、中身も、あなたらしく。
+  palette_message: スタジオ時計のプレビュー：%color%のパレット。
+  water_message: 水分補給のサンプル：8杯中%count%杯。
+  water_label: 操作できる水分補給のサンプル
+  date: 10月5日（月）
+  quote: 驚きのための余白を少し。
+  reminder: 小さなリマインダー
+  note_text: 小さな喜びの居場所を。
+  water_add: サンプルに水を1杯追加
+  water_goal: 今日の目標を達成しました。
+  water_caption: 今日飲んだ杯数
+palettes:
+  butter: バター
+  cream: クリーム
+  lavender: ラベンダー
+  clay: クレイ
+  forest: フォレスト
+  midnight: ミッドナイト
+  sky: スカイ
+  peach: ピーチ
+  rose: ローズ
+proof:
+  label: WidgetFlairの特長
+  items:
+  - title: 広がり続ける
+    body: コレクション
+  - title: 自分だけの
+    body: パレット
+  - title: ホーム画面と
+    body: ロック画面に
+  - title: オフラインで
+    body: 使える
+gallery:
+  title: 小さなスペースに、たくさんの可能性。
+  body: お気に入りの瞬間、次の旅、小さな仲間。新しいデザインやアイデアで広がっていくコレクションから、いくつかをご紹介。すべてのデザインはアプリでご覧いただけます。
+  status: 選りすぐりのプレビュー。続きはアプリで。
+  filter_label: ウィジェットのカテゴリを選択
+  category_status: "%category%のプレビューです。続きはアプリで。"
+  image_alt: "%name% — WidgetFlairで描画したサンプルデザイン"
+  footnote: アプリのデザイン例を、英語のサンプル内容と活動記録で表示しています。小・中・大のサイズでカスタマイズでき、対応デザインはロック画面でも使えます。
+  filters:
+  - id: all
+    label: すべて
+  - id: clocks
+    label: 時計
+  - id: dates
+    label: 日付
+  - id: productivity
+    label: 仕事・作業
+  - id: wellbeing
+    label: ウェルビーイング
+  - id: playful
+    label: 遊び
+  - id: inspiration
+    label: ひらめき
+  - id: progress
+    label: 進み具合
+templates:
+  studioClock:
+    name: スタジオ時計
+    description: 飽きのこない文字盤に、新鮮な彩りを。
+  digitalClock:
+    name: やさしいデジタル時計
+    description: 時刻を、美しくシンプルに。
+  horizonClock:
+    name: ゴールデンアワー
+    description: 陽だまりの切り絵の風景に、あなたの時間を。
+  windowClock:
+    name: 窓辺の時間
+    description: 光が差し込むイラストの窓に、今の時刻を。
+  worldClock:
+    name: 時差を越えて
+    description: 離れていても、大切な人を近くに。
+  calendar:
+    name: カレンダータイル
+    description: 今月をひと目で。
+  countdown:
+    name: 楽しみな日まで
+    description: 次のうれしい予定を、いつも近くに。
+  travelTicket:
+    name: 次の行き先
+    description: 次の冒険を、自分だけのチケットに。
+  note:
+    name: 小さなメモ
+    description: 目に留めておきたい言葉を。
+  checklist:
+    name: 小さな達成
+    description: いくつかの優先事項で、少しすっきり。
+  readingShelf:
+    name: 読書の棚
+    description: 読書の進み具合を、しおりのように。
+  hydration:
+    name: 水分補給
+    description: ひと口ずつ、毎日のリズムに。
+  gratitudeJar:
+    name: 感謝の瓶
+    description: 毎日ひとつ、小さなよかったことを。
+  pocketGarden:
+    name: ポケットの庭
+    description: 小さな習慣と、一緒に育つ庭。
+  moodBloom:
+    name: 気分の花
+    description: 今日に色を。1週間の気持ちをそばに。
+  pixelPet:
+    name: ポケットの仲間
+    description: 今日の気分を映す、小さなピクセルの友達。
+  decisionPebble:
+    name: 小さな冒険を選ぶ
+    description: あなたの選択肢に、遊び心を少し。
+  fortuneCookie:
+    name: 小さなおみくじ
+    description: 今日のための、やさしいひとことを開こう。
+  quote:
+    name: 今日のひとこと
+    description: 毎日に、静かなひとことを。
+  photo:
+    name: フォトフレーム
+    description: お気に入りの写真を、いつもそばに。
+  paperVoyage:
+    name: 紙の旅
+    description: 描かれた小さな旅と、寄り添う言葉。
+  dayProgress:
+    name: 今日をもう少し
+    description: 大切なことのために、余白を。
+  yearProgress:
+    name: 点で見る1年
+    description: 1年が形になるのを眺めよう。
+  waffleDay:
+    name: ワッフルの1日
+    description: 24個の小さなマスで、1日をおいしく眺めよう。
+offline:
+  title: 見た目も素敵に。
+  second_line: どこでも一緒に。
+  body: 朝の通勤中も、雲の上でも、電波の届かない場所でも。あなたの毎日に、ウィジェットが寄り添います。
+  items:
+  - 作成もカスタマイズも利用もオフラインで
+  - 保存したデザインと個人の内容は端末内に
+  - アカウント、広告、アプリの利用分析なし
+  note: 購入と復元にはAppleへの接続が必要です。iCloudにのみ保存された写真は、先にダウンロードが必要な場合があります。
+how:
+  title: 数回のタップで、自分だけの画面に。
+  steps:
+  - number: '01'
+    title: お気に入りを見つける
+    body: カテゴリから探したり、おすすめのセットから始めたり。すべてのデザインを無料でプレビューできます。
+  - number: '02'
+    title: 自分らしさを添える
+    body: パレットとサイズを選び、言葉、写真、日付、目標を加えて保存しましょう。
+  - number: '03'
+    title: 画面に迎える
+    body: 端末のウィジェットギャラリーからWidgetFlairを追加し、「ウィジェットを編集」で保存したデザインを選びます。
+  compatibility: ホーム画面と対応するロック画面のデザイン
+  guide: 設定ガイドを見る
+premium:
+  title: 無料で始めよう。
+  second_line: Premiumでもっと。
+  body: 毎日の定番から、自分らしく彩る広がり続けるコレクションへ。
+  free:
+    title: 毎日の定番を。
+    headline: いつものお気に入り。
+    emphasis: 無料で、あなたのものに。
+    items:
+    - 時計、カレンダー、メモ、小さな習慣など
+    - すべてのカラーパレット
+    - コレクション全体を無料でプレビュー
+    - 小・中・大のサイズ
+    - オフラインで使える自分だけのライブラリ
+  paid:
+    title: 自分らしさを、もう少し。
+    headline: すべてのデザイン。
+    emphasis: あなたらしく楽しむ方法がもっと。
+    items:
+    - 無料コレクションのすべて
+    - イラストの時計、読書の棚、庭、遊び心のあるデザイン
+    - 有効な購読期間中に追加される新しいPremiumデザイン
+    - Premium終了後も保存済みデザインはオフラインで使え、編集も可能
+  note: 月額または年額のサブスクリプションです。現在の価格はアプリ内に表示されます。
+faq_heading:
+  title: 知っておきたい
+  second_line: 小さなこと。
+  help: お困りですか？
+  link: サポートはこちら。
+faq:
+- question: WidgetFlairはオフラインで使えますか？
+  answer: はい。ウィジェットの閲覧、編集、保存、利用はオフラインでできます。Premiumの購入と復元はAppleのApp Storeを利用するため、インターネット接続が必要です。iCloudにのみ保存された写真は、事前のダウンロードが必要な場合があります。
+- question: 無料で使えるものは？
+  answer: スタジオ時計、やさしいデジタル時計、カレンダータイル、小さなメモ、小さな達成、水分補給、感謝の瓶、ポケットの仲間、今日のひとこと、今日をもう少しから始められます。すべてのパレットとホーム画面のサイズが使え、全コレクションを無料でプレビューできます。
+- question: Premiumで使える機能は？
+  answer: イラストの時計、読書の進捗、遊び心のある選択、気分の花、習慣の庭など、全コレクションの作成とカスタマイズができます。有効な購読期間中に追加される新しいPremiumデザインも含まれます。コレクションは拡充しますが、決まった公開日程はお約束していません。
+- question: ホーム画面への追加方法は？
+  answer: まずWidgetFlairでデザインを保存します。ホーム画面を長押しし、「編集 → ウィジェットを追加」（または＋）からWidgetFlairを選びます。追加したウィジェットを長押しして「ウィジェットを編集」を開き、保存したデザインを選んでください。アプリ内で保存するだけでは自動追加されません。
+- question: ロック画面でも使えますか？
+  answer: 対応デザインはインライン、円形、長方形のロック画面形式をサポートします。利用できる形式はデザインと端末によって異なります。アプリの設定ガイドで対応デザインを確認できます。
+- question: ウィジェットを操作できますか？
+  answer: 対応デザインでは、水分の記録、優先事項のチェック、習慣の記録、集中タイマーの開始、気分の記録、読書ページの送り、小さな冒険の選択ができます。感謝のメモなど、一部の内容はアプリ内で編集します。更新のタイミングはiOSが管理します。
+- question: Premiumをやめるとどうなりますか？
+  answer: 保存したデザインはライブラリに残り、オフラインで使え、引き続き編集できます。新しいPremiumデザインの作成には、有効なPremiumサブスクリプションが必要です。
+- question: 対応端末と言語は？
+  answer: iOS 17以降のiPhoneに対応しています。「マイウィジェット → 設定 → アプリの言語」で英語、ドイツ語、フランス語、イタリア語、日本語、韓国語、ノルウェー語（ブークモール）を選ぶか、システム言語に合わせられます。
+closing:
+  title: あなたらしさを、
+  second_line: 画面にも。
+  body: 少し便利に。少し素敵に。小さな彩りを。
+download_modal:
+  title: もうすぐ、ホーム画面に。
+  body: WidgetFlairはApp Storeでの初回リリースを準備しています。公開後、このページからダウンロードできるようになります。もうしばらくお待ちください。
+  close: わかりました
+  dismiss: ダウンロードの案内を閉じる
+  contact: ご質問はメールでどうぞ

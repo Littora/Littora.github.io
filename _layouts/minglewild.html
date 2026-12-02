@@ -1,21 +1,15 @@
+{% include app-i18n/locale.html %}
 <!DOCTYPE html>
 <html lang="{{ page.lang | default: 'en' }}" class="minglewild-root">
   {% include minglewild-head.html %}
-  <body class="mw-site{% unless page.minglewild_home %} mw-site--document{% endunless %}">
-    <a class="mw-skip" href="#main-content">Skip to content</a>
+  <body class="app-localized mw-site{% unless page.minglewild_home %} mw-site--document{% endunless %}">
+    <a class="mw-skip" href="#main-content">{{ app_common.ui.skip_to_content | escape }}</a>
     {% include minglewild-header.html %}
-    {% if page.minglewild_home %}
-      {{ content }}
-    {% else %}
-      <main id="main-content" class="mw-document mw-shell">
-        <a class="mw-back" href="{{ site.data.minglewild.app.site_path | relative_url }}">Back to Minglewild</a>
-        <article>{{ content }}</article>
-      </main>
-    {% endif %}
+    {{ content }}
     {% include minglewild-footer.html %}
     {% include minglewild-download-dialog.html %}
     {% if site.data.minglewild.app.app_store_url == '' %}
-      <noscript><aside id="minglewild-download-note" class="mw-shell mw-nojs">Minglewild is not yet available on the App Store. The download link will be added here when the app is released. Questions? <a href="mailto:{{ site.data.minglewild.app.support_email }}">Email support</a>.</aside></noscript>
+      <noscript><aside id="minglewild-download-note" class="mw-shell mw-nojs">{{ app_copy.ui.minglewild_is_not_yet_available_on_the_app_store_the_download_lin | escape }} <a href="mailto:{{ site.data.minglewild.app.support_email }}">{{ app_common.ui.email_support | escape }}</a>.</aside></noscript>
     {% endif %}
   </body>
 </html>

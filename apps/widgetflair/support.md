@@ -1,6 +1,7 @@
 ---
-layout: widgetflair
+layout: widgetflair-document
 lang: en-US
+widgetflair_subpage: support
 title: "WidgetFlair Support"
 description: "Help with adding WidgetFlair widgets, offline use, local designs and Premium subscriptions. Contact Littora support."
 permalink: /apps/widgetflair/support/

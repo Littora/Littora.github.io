@@ -1,4 +1,5 @@
 (() => {
+  const t = window.LittoraAppI18n.t;
   "use strict";
   const site = document.querySelector(".fm-site");
   if (!site) return;
@@ -46,6 +47,6 @@
     front.hidden = !showFront;
     back.hidden = showFront;
     flip.setAttribute("aria-pressed", String(!showFront));
-    status.textContent = showFront ? "The front · illustrative keepsake" : "The back · illustrative story & handwriting";
+    status.textContent = showFront ? t("the_front_illustrative_keepsake") : t("the_back_illustrative_story_handwriting");
   });
 })();

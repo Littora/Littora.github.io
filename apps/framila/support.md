@@ -1,5 +1,6 @@
 ---
-layout: framila
+app_subpage: support
+layout: framila-document
 lang: en-US
 title: "Framila Support"
 description: "Help with framing photos, stories and handwriting, offline use, exports, local keepsakes and Framila Premium. Contact Littora support."

@@ -1,0 +1,5 @@
+.app-localized h1, .app-localized h2, .app-localized h3, .app-localized p { overflow-wrap: anywhere; }
+@media (max-width: 700px) {
+  .app-localized .fm-header__inner, .app-localized .mw-header__inner { flex-wrap: wrap; gap: 12px; padding-block: 12px; }
+  .app-localized .fm-nav, .app-localized .mw-nav { flex-wrap: wrap; }
+}

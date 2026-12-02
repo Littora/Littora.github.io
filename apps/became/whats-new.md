@@ -1,5 +1,6 @@
 ---
-layout: became
+app_subpage: whats-new
+layout: became-document
 lang: en-US
 title: "What’s New in Became"
 description: "Explore the first Became release: personal milestone recording, optional AI refinement and illustrations, and a beautiful local collection."

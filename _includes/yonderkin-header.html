@@ -1,24 +1,24 @@
-{% assign copy = site.data.yonderkin.en %}
+{% assign copy = app_copy %}
 {% assign app = site.data.yonderkin.app %}
-<a class="skip-link" href="#main-content">Skip to content</a>
+<a class="skip-link" href="#main-content">{{ app_common.ui.skip_to_content | escape }}</a>
 <header class="site-header" data-site-header>
   <div class="site-header__inner">
-    <a class="site-brand" href="https://littora.art/" aria-label="Littora home">
+    <a class="site-brand" href="https://littora.art/" aria-label="{{ app_common.ui.littora_home | escape }}">
       <span class="site-brand__name">{% include littora-logo.html %}</span>
       <span class="site-brand__divider" aria-hidden="true"></span>
       <span class="site-brand__product">Yonderkin</span>
     </a>
 
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation" data-menu-toggle>
-      <span class="menu-toggle__label">Menu</span>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="{{ app_copy.ui.open_navigation | escape }}" data-menu-toggle>
+      <span class="menu-toggle__label">{{ app_common.ui.menu | escape }}</span>
     </button>
 
-    <nav class="site-nav" id="site-navigation" aria-label="Primary navigation" data-site-nav>
-      <a href="{{ app.site_path }}#inside">{{ copy.nav.experience }}</a>
-      <a href="{{ app.site_path }}#encounters">{{ copy.nav.encounters }}</a>
-      <a href="{{ app.site_path }}#beyond-chat">{{ copy.nav.world }}</a>
-      <a href="{{ app.site_path }}#privacy">{{ copy.nav.privacy }}</a>
-      <a href="{{ app.site_path }}#faq">{{ copy.nav.faq }}</a>
+    <nav class="site-nav" id="site-navigation" aria-label="{{ app_common.ui.primary_navigation | escape }}" data-site-nav>
+      <a href="{{ app_root | relative_url }}#inside">{{ copy.nav.experience }}</a>
+      <a href="{{ app_root | relative_url }}#encounters">{{ copy.nav.encounters }}</a>
+      <a href="{{ app_root | relative_url }}#beyond-chat">{{ copy.nav.world }}</a>
+      <a href="{{ app_root | relative_url }}#privacy">{{ copy.nav.privacy }}</a>
+      <a href="{{ app_root | relative_url }}#faq">{{ copy.nav.faq }}</a>
       {% include yonderkin-download-link.html class="button button--small" %}
     </nav>
   </div>

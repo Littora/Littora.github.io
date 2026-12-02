@@ -1,0 +1,284 @@
+hero:
+  eyebrow: Ein kleines Studio für aussagekräftige Fotos
+  title: Manche Momente
+  second_line: verdienen einen Rahmen.
+  body: Verwandeln Sie ein Foto, das Ihnen gefällt, in ein wunderschön gerahmtes Andenken.
+    Fügen Sie auf der Rückseite eine Geschichte hinzu. Halten Sie es griffbereit,
+    drucken Sie es aus oder geben Sie es jemandem, der dabei war.
+  secondary: Entdecken Sie die Rahmen
+story:
+  title: Das Foto hält einen Moment fest.
+  second_line: Du hältst die Geschichte.
+  body: Ein Ort. Ein Datum. Die Worte, die Sie nicht vergessen möchten. Geben Sie
+    Ihrem Foto eine Rückseite und halten Sie die Vorderseite schön schlicht.
+  quote: Du hast es einen gewöhnlichen Nachmittag genannt. Ich glaube, ich werde mich
+    für immer daran erinnern.
+  place: Sonntag, mit dir
+  date: Mai 2024
+faq:
+- question: Funktioniert Framila offline?
+  answer: Ja. Erstellen, bearbeiten, speichern und exportieren Sie auf Ihrem Gerät,
+    ohne ein Konto. Fotos, die nur in iCloud gespeichert sind, müssen zuerst heruntergeladen
+    werden. Durch den Kauf oder die Wiederherstellung von Premium wird eine Verbindung
+    zu Apple hergestellt.
+- question: Was kann ich kostenlos machen?
+  answer: Beginnen Sie mit Galerie, Andenken und Porträt. Passen Sie Passepartout,
+    Farben, Zuschnitt, Beschriftung und Datum an. Fügen Sie auf der Rückseite eine
+    Geschichte und eine echte Handschrift hinzu. Speichern Sie Ihre Arbeit und exportieren
+    Sie wasserzeichenfreie PNGs mit einer Pixelbreite 1,600 oder ein zweiseitiges
+    A4 PDF.
+- question: Was fügt Premium hinzu?
+  answer: Heirloom-, Noir- und Leinenrahmen, Zwei-Foto-Kompositionen „Damals und Heute“
+    und PNG-Exporte mit einer Pixelbreite von 3,200. In der App sind Monats- und Jahresabonnements
+    verfügbar, in denen Sie die aktuellen Preise einsehen können. Gespeicherte Premium-Werke
+    können nach Ablauf Ihres Abonnements weiterhin bearbeitet und exportiert werden.
+    Neue Premium-Designs erfordern aktiven Zugriff.
+- question: Kann ich meine eigene Handschrift verwenden?
+  answer: Ja. Schreiben oder zeichnen Sie mit dem Finger auf die Rückseite. Ihre Striche
+    werden Teil des Andenkens und seines Exports.
+- question: Kann ich beide Seiten ausdrucken oder teilen?
+  answer: Exportieren Sie die Vorderseite, die Rückseite oder beide als separate PNGs.
+    Exportieren Sie zum Drucken ein zweiseitiges Dokument A4 PDF mit einer Seite auf
+    jeder Seite und verwenden Sie dann das Systemfreigabeblatt. Die Druckschärfe hängt
+    von Ihrem Originalfoto und dem Zuschnitt ab. Framila bietet keine physischen Rahmen
+    oder einen Drucklieferservice an.
+- question: Wo werden meine Fotos und Erinnerungsstücke gespeichert?
+  answer: Ihre Bibliothek bleibt auf Ihrem Gerät. Framila verfügt über kein Konto,
+    keine Anzeigen, App-Analysen oder Entwickler-Cloud-Speicher. Ihr Originalfoto
+    bleibt unverändert. Gerätesicherungen folgen Ihren iOS-Einstellungen; Durch das
+    Löschen von Framila kann die lokale Bibliothek entfernt werden. Exportieren Sie
+    daher wichtige Arbeiten zur sicheren Aufbewahrung in Dateien.
+- question: Welche Geräte und Sprachen werden unterstützt?
+  answer: Framila unterstützt iPhone mit iOS 17 oder höher. Die App folgt Ihrer Systemsprache
+    und unterstützt Englisch, Deutsch, Französisch, Italienisch, Japanisch, Koreanisch
+    und Norwegisch (Bokmål).
+ui:
+  framila_home: Framila-Startseite
+  download_framila_on_the_app_store: Laden Sie Framila auf App Store herunter
+  a_little_care_for_what_matters: Ein wenig Sorgfalt für das Wesentliche.
+  framila_information: Framila-Informationen
+  three_free_frames_to_begin_no_account_needed: Drei freie Frames für den Anfang.
+    Kein Konto erforderlich.
+  a_memory_in_your_words: EINE ERINNERUNG, IN DEINEN WORTEN
+  an_ordinary: Ein gewöhnlicher
+  afternoon: Nachmittag.
+  a_memory: Eine Erinnerung
+  forever: für immer.
+  a_photograph: Ein Foto.
+  a_little_more_meaning: Etwas mehr Bedeutung.
+  illustrative_keepsake_sample_photograph_story: Illustratives Andenken · Beispielfoto
+    und Geschichte
+  explore_what_makes_a_framila_keepsake: Entdecken Sie, was ein Framila-Andenken ausmacht
+  a_frame_that_feels_right: Ein Rahmen, der sich richtig anfühlt.
+  thoughtful_proportions_quiet_materials: Durchdachte Proportionen. Leise Materialien.
+  your_story_on_the_back: Ihre Geschichte auf der Rückseite.
+  personal_words_real_handwriting: Persönliche Worte. Echte Handschrift.
+  made_to_leave_the_screen: Gemacht, den Bildschirm zu verlassen.
+  share_or_print_no_watermark: Teilen oder drucken. Kein Wasserzeichen.
+  preview_a_free_frame_style: Vorschau eines kostenlosen Rahmenstils
+  choose_a_sample_photograph: Wählen Sie ein Beispielfoto
+  milo_at_home_march_2024: Milo, zu Hause · März 2024
+  illustrative_photos_frames_make_either_your_own: Illustrative Fotos und Rahmen ·
+    Erstellen Sie Ihre eigenen
+  01_give_it_a_frame: 01 / Geben Sie ihm einen Rahmen
+  less_decoration: Weniger Dekoration.
+  more_photograph: Mehr Foto.
+  considered_proportions_quiet_materials_room_to_breathe_start_with: Überlegte Proportionen.
+    Leise Materialien. Raum zum Atmen. Beginnen Sie mit einer vollständigen Komposition
+    und machen Sie dann jedes Detail zu Ihrem eigenen.
+  portrait_square_or_landscape: Hochformat, Quadrat oder Querformat
+  mat_width_muted_palettes_photo_inspired_colors: Mattenbreite, gedämpfte Paletten
+    und von Fotos inspirierte Farben
+  keep_the_whole_photo_or_choose_your_crop: Behalten Sie das gesamte Foto oder wählen
+    Sie Ihren Ausschnitt
+  a_name_a_date_a_little_note_only_if_you_want: Ein Name, ein Datum, eine kleine Notiz
+    – nur wenn Sie möchten
+  02_keep_the_words_too: 02 / Behalten Sie auch die Worte
+  a_handwriting_only_you_know: Eine Handschrift, die nur Sie kennen.
+  write_with_your_finger_a_signature_a_small_drawing_a_few_imperfec: Schreiben Sie
+    mit Ihrem Finger. Eine Unterschrift, eine kleine Zeichnung, ein paar unvollkommene
+    Worte. Manchmal sind das das Beste.
+  make_something_personal: Machen Sie etwas Persönliches
+  illustrative_handwritten_signature: Illustrative handschriftliche Unterschrift
+  the_story_behind_the_photo: Die Geschichte hinter dem Foto
+  flip_the_keepsake: Drehen Sie das Andenken um
+  the_back_illustrative_story_handwriting: Die Rückseite · illustrative Geschichte
+    und Handschrift
+  03_then_now: 03 / Damals und heute
+  two_photographs: Zwei Fotos.
+  all_the_years_between: Alle Jahre dazwischen.
+  the_first_day_of_school_and_graduation_the_day_you_moved_in_and_t: Der erste Schultag
+    und der Abschluss. Der Tag Ihres Einzugs und der Tag Ihrer Abreise. Derselbe Ort,
+    Jahre auseinander.
+  bring_two_photos_together_with_one_frame_their_dates_and_a_few_wo: Fügen Sie zwei
+    Fotos mit einem Rahmen, ihrem Datum und ein paar Worten zusammen. Lassen Sie die
+    Distanz zwischen ihnen ihre eigene Geschichte erzählen.
+  the_same_alpine_lake_in_early_summer_with_green_trees_and_a_rowin: Derselbe Alpensee
+    im Frühsommer, mit grünen Bäumen und einem Ruderboot
+  june_2018: Juni 2018
+  the_alpine_lake_in_autumn_with_golden_leaves_and_a_rowing_boat: Der Alpensee im
+    Herbst mit goldenen Blättern und einem Ruderboot
+  october_2024: Oktober 2024
+  the_same_lake_a_different_chapter: Derselbe See. Ein anderes Kapitel.
+  illustrative_two_photo_composition_sample_photos_dates: Illustrative Zwei-Foto-Komposition
+    · Beispielfotos und -daten
+  from_your_camera_roll_to_something_more: Von Ihrer Kamerarolle bis hin zu etwas
+    mehr
+  keep_it_show_it: Behalte es. Zeigen Sie es.
+  give_it_with_love: Verschenke es mit Liebe.
+  a_finished_keepsake_is_made_to_leave_the_editor_decide_how_you_wa: Ein fertiges
+    Andenken wird angefertigt, um den Herausgeber zu verlassen. Entscheiden Sie, wie
+    Sie daran festhalten möchten.
+  no_watermark: Kein Wasserzeichen
+  a_collection_that_stays_close: Eine Sammlung, die nah bleibt.
+  save_on_your_device_search_your_stories_find_a_favorite_and_retur: Speichern Sie
+    auf Ihrem Gerät. Durchsuchen Sie Ihre Geschichten, finden Sie einen Favoriten
+    und kehren Sie zu den wichtigen Momenten zurück.
+  a_photo_a_story_or_both: Ein Foto, eine Geschichte oder beides.
+  share_the_front_the_back_or_both_as_separate_images_no_watermark_: Teilen Sie die
+    Vorderseite, die Rückseite oder beide als separate Bilder. Kein Wasserzeichen
+    steht zwischen Ihrem Foto und seiner Bedeutung.
+  something_you_can_hold: Etwas, das du halten kannst.
+  export_a_two_page_a4_pdf_for_printing_slip_it_into_a_card_put_it_: Exportieren Sie
+    ein zweiseitiges A4 PDF zum Drucken. Stecken Sie es in eine Karte, hängen Sie
+    es an die Wand oder schenken Sie es jemandem, den Sie lieben.
+  illustration_of_family_pet_and_travel_keepsakes_stored_in_a_local: Illustration
+    von Familien-, Haustier- und Reiseerinnerungen, die in einer lokalen iPhone-Sammlung
+    aufbewahrt werden
+  my_memories: Meine Erinnerungen
+  saved_on_this_iphone: Gespeichert bei diesem iPhone
+  then_now: Damals und heute
+  two_chapters_together: Zwei Kapitel zusammen
+  your_studio: Dein Studio
+  even_in_airplane_mode: Auch im Flugmodus.
+  illustrative_local_collection: Illustrative lokale Sammlung
+  a_complete_studio_on_your_iphone: Ein komplettes Studio auf Ihrem iPhone
+  your_studio_0588a7: Dein Studio.
+  wherever_you_are: Wo auch immer Sie sind.
+  on_a_long_journey_in_a_quiet_corner_somewhere_with_no_signal_turn: Auf einer langen
+    Reise. In einer ruhigen Ecke. Irgendwo ohne Signal. Verwandeln Sie ein Foto in
+    etwas Bedeutungsvolles, vom ersten Zuschnitt bis zum endgültigen Export.
+  make_the_whole_keepsake_offline: Machen Sie das gesamte Andenken offline.
+  choose_a_frame_write_on_the_back_save_and_export_every_creative_s: Wählen Sie einen
+    Rahmen, schreiben Sie auf die Rückseite, speichern Sie und exportieren Sie. Jeder
+    kreative Schritt funktioniert ohne WLAN.
+  your_collection_stays_on_your_iphone: Ihre Sammlung bleibt auf Ihrem iPhone.
+  no_account_to_open_no_ads_or_app_analytics_just_your_photos_your_: Kein Konto zum
+    Eröffnen. Keine Werbung oder App-Analyse. Nur Ihre Fotos, Ihre Worte und einen
+    Ort, an dem Sie sie aufbewahren können.
+  download_icloud_only_photos_first_purchases_and_restores_connect_: Laden Sie zuerst
+    nur iCloud-Fotos herunter. Käufe und Wiederherstellungen werden mit Apple verknüpft.
+    Exportieren Sie wertvolle Andenken zur sicheren Aufbewahrung.
+  a_few_thoughtful_touches: Ein paar nachdenkliche Details
+  one_photo_is_all_it_takes: Ein Foto genügt.
+  choose_what_matters: Wählen Sie, worauf es ankommt.
+  a_person_a_place_a_wonderfully_ordinary_afternoon_pick_a_photo_fr: Eine Person,
+    ein Ort, ein wunderbar gewöhnlicher Nachmittag. Wählen Sie ein Foto aus Ihrer
+    Bibliothek aus.
+  give_it_a_little_care: Geben Sie ihm etwas Pflege.
+  find_its_frame_adjust_the_space_and_colors_add_a_date_a_story_or_: Finden Sie seinen
+    Rahmen. Passen Sie den Raum und die Farben an. Fügen Sie ein Datum, eine Geschichte
+    oder Ihre Handschrift hinzu.
+  make_it_a_keepsake: Machen Sie daraus ein Andenken.
+  save_it_to_your_collection_export_share_or_print_it_whenever_you_: Speichern Sie
+    es in Ihrer Sammlung. Exportieren, teilen oder drucken Sie es, wann immer Sie
+    möchten.
+  begin_with_a_photograph: Beginnen Sie mit einem Foto
+  meaning_comes_free: Der Sinn kommt umsonst.
+  more_possibilities_with_premium: Mehr Möglichkeiten mit Premium.
+  a_beautiful_place_to_start: Ein schöner Ausgangspunkt.
+  everything_you_need_for_a_single_photo_keepsake: Alles, was Sie für ein Einzelfoto-Andenken
+    benötigen.
+  gallery_keepsake_portrait_frames: Galerie-, Erinnerungs- und Porträtrahmen
+  colors_mat_width_crop_caption_date: Farben, Passepartoutbreite, Zuschnitt, Bildunterschrift
+    und Datum
+  a_story_real_handwriting_on_the_back: Eine Geschichte und echte Handschrift auf
+    der Rückseite
+  local_collection_search_favorites: Lokale Sammlung, Suche und Favoriten
+  1_600_pixel_png_two_page_a4_pdf_exports: 1,600-Pixel PNG und zweiseitige A4 PDF-Exporte
+  a_wider_world_of_keepsakes: Eine größere Welt voller Andenken.
+  for_more_ways_to_tell_your_story: Weitere Möglichkeiten, Ihre Geschichte zu erzählen.
+  everything_in_framila: Alles in Framila
+  heirloom_noir_linen_frames: Erbstück-, Noir- und Leinenrahmen
+  two_photo_then_now_compositions: Zwei-Foto-Kompositionen „Damals und heute“.
+  3_200_pixel_png_exports: 3,200-pixel PNG Exporte
+  saved_premium_works_stay_editable_after_expiry: Gespeicherte Premium-Werke bleiben
+    nach Ablauf bearbeitbar
+  monthly_or_yearly_current_prices_appear_in_the_app: Monatlich oder jährlich. Aktuelle
+    Preise erscheinen in der App.
+  the_useful_details: Die nützlichen Details
+  a_few_things: Ein paar Dinge
+  you_might_wonder: Sie fragen sich vielleicht.
+  framila_app_icon: Framila App-Symbol
+  there_s_probably_a_photo_you_re_thinking_of: Es gibt wahrscheinlich ein Foto, an
+    das Sie denken.
+  give_it: Gib es
+  a_place_to_stay: ein Ort zum Verweilen.
+  make_something_worth_keeping: Machen Sie etwas, das es wert ist, behalten zu werden.
+  for_iphone_ios_17_or_later: Für iPhone · iOS 17 oder höher
+  the_frames: Die Rahmen
+  preview_photo: Vorschau des %name%-Fotos
+product:
+  styles:
+  - id: gallery
+    name: Galerie
+    premium: false
+    description: Ein feiner, zurückhaltender Rahmen. Großzügiger Elfenbeinraum. Das
+      Foto steht an erster Stelle.
+  - id: keepsake
+    name: Andenken
+    premium: false
+    description: Warmes Papier, eine weiche Holzkante und Platz für eine kleine, bedeutungsvolle
+      Notiz.
+  - id: portrait
+    name: Porträt
+    premium: false
+    description: Ein gelassener, formeller Rahmen für einen Namen, ein Datum und einen
+      erinnerungswürdigen Meilenstein.
+  - id: heirloom
+    name: Erbstück
+    premium: true
+    description: Die ruhige Wärme von Walnuss.
+  - id: noir
+    name: Noir
+    premium: true
+    description: Holzkohle und eine feine Messingkante.
+  - id: linen
+    name: Leinen
+    premium: true
+    description: Sanfte, natürliche Leinentöne.
+  memories:
+    family:
+      label: Familie
+      image: "/assets/framila/memory-family.webp"
+      alt: Eine Mutter und ihre Tochter verbringen gemeinsam einen ruhigen Nachmittag
+        in einem sonnendurchfluteten Garten
+      caption: Sonntag, mit dir
+      date: Mai 2024
+      width: 900
+      height: 1125
+    companion:
+      label: Begleiter
+      image: "/assets/framila/memory-companion.webp"
+      alt: Ein Golden Retriever ruht an einer sonnenbeschienenen Küchentür
+      caption: Milo, zu Hause
+      date: März 2024
+      width: 900
+      height: 1125
+    lake:
+      label: Ein Ort
+      image: "/assets/framila/memory-autumn.webp"
+      alt: Ein Holzboot auf einem ruhigen Alpensee mit goldenen Bäumen und Bergen
+      caption: Ein Tag am See
+      date: Oktober 2024
+      width: 900
+      height: 1125
+interaction:
+  the_front_illustrative_keepsake: Die Vorderseite · illustratives Andenken
+structured_features:
+- Offline-Fotorahmen
+- Sechs Rahmenkollektionen
+- Persönliche Geschichten und Handschrift auf der Rückseite
+- Zwei-Foto-Kompositionen „Damals und Heute“ mit Premium
+- Lokale Bibliothek, Suche und Favoriten
+- Wasserzeichenfreier PNG und zweiseitiger A4 PDF-Export

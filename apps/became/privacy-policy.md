@@ -1,5 +1,6 @@
 ---
-layout: became
+app_subpage: privacy-policy
+layout: became-document
 lang: en-US
 title: "Became Privacy Policy"
 description: "The official privacy-policy page for Became."

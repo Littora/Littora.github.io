@@ -1,5 +1,6 @@
 ---
-layout: became
+app_subpage: terms-of-service
+layout: became-document
 lang: en-US
 title: "Became Terms of Service"
 description: "The official terms-of-service page for Became."
@@ -17,7 +18,7 @@ sitemap: false
 
 These Terms of Service ("**Terms**") govern your use of the Became iOS application and its related milestone-creation and AI services (collectively, the "**Service**"). "**We**," "**us**," and "**our**" refer to the operator of the Service.
 
-By downloading or using the Service, you agree to these Terms. If you do not agree, do not use the Service. Our [Privacy Policy](https://littora.art/apps/became/privacy-policy/) explains how information is handled.
+By downloading or using the Service, you agree to these Terms. If you do not agree, do not use the Service. Our [Privacy Policy]({{ '/apps/became/privacy-policy/' | relative_url }}) explains how information is handled.
 
 ## 1) Eligibility
 

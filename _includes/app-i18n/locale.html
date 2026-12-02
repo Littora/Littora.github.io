@@ -1,0 +1,6 @@
+{%- assign app_id = page.app_id -%}
+{%- assign app_locale = page.lang | default: 'en' | split: '-' | first -%}
+{%- assign app_copy = site.data[app_id][app_locale] | default: site.data[app_id].en -%}
+{%- assign app_common = site.data.app_i18n[app_locale] | default: site.data.app_i18n.en -%}
+{%- capture app_root -%}{{ site.data[app_id].app.site_path }}{% unless app_locale == 'en' %}{{ app_locale }}/{% endunless %}{%- endcapture -%}
+{%- capture app_suffix -%}{% if page.app_subpage %}{{ page.app_subpage }}/{% endif %}{%- endcapture -%}

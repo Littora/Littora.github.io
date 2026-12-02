@@ -1,9 +1,12 @@
 ---
+layout: yonderkin-document
+app_subpage: whats-new
 favicon: /assets/yonderkin/yonderkin-icon-current.png
 apple_touch_icon: /assets/yonderkin/yonderkin-icon-current.png
 title: "What’s New in Yonderkin"
 description: "Release notes and product updates for Yonderkin."
 permalink: /apps/yonderkin/whats-new/
+lang: en-US
 ---
 
 # What’s New

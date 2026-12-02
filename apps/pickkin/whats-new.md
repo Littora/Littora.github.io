@@ -1,5 +1,6 @@
 ---
-layout: pickkin
+app_subpage: whats-new
+layout: pickkin-document
 lang: en-US
 title: "What’s New in Pickkin"
 description: "Product updates and release notes for Pickkin, your AI decision buddy."

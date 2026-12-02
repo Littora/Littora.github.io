@@ -1,0 +1,3 @@
+{% capture shared_head %}{% include head.html %}{% endcapture %}
+{% capture localized_head %}{% include app-i18n/head.html %}</head>{% endcapture %}
+{{ shared_head | replace: '</head>', localized_head }}
