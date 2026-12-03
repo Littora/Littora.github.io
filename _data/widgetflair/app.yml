@@ -2,7 +2,7 @@ name: WidgetFlair
 developer: Littora
 site_path: /apps/widgetflair/
 support_email: littoraart@gmail.com
-app_store_url: ""
+app_store_url: "https://apps.apple.com/app/widgetflair/id6821305704"
 minimum_ios: "17"
 supported_devices: [iPhone]
 icon: /assets/widgetflair/widgetflair-icon.png
