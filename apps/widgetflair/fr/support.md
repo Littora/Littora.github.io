@@ -7,14 +7,11 @@ permalink: "/apps/widgetflair/fr/support/"
 widgetflair_subpage: "support"
 ---
 
-# Un peu d’aide, quand vous en avez besoin.
+{% include app-support/introduction.html app_id="widgetflair" %}
 
-<p class="wf-document__lead">Une question, une idée ou quelque chose qui ne fonctionne pas ? Nous sommes là pour vous.</p>
+{% include app-support/information.html app_id="widgetflair" %}
 
-<p><a class="wf-download wf-download--compact" href="https://discord.gg/4pewa6Avse">Assistance Discord <span aria-hidden="true">↗</span></a></p>
-
-Vous pouvez aussi écrire à **[littoraart@gmail.com](mailto:littoraart@gmail.com?subject=WidgetFlair%20Support)**.
-
+{% capture support_guide %}
 ## Ajouter votre premier widget à l’écran d’accueil
 
 1. Ouvrez WidgetFlair, choisissez une création dans **Explorer**, personnalisez-la et touchez **Enregistrer**.
@@ -59,7 +56,5 @@ Créations, notes, photos choisies, eau, habitudes, humeurs, lecture et gratitud
 ## Quelles langues sont disponibles ?
 
 Dans **Mes widgets → Réglages → Langue de l’app**, choisissez anglais, allemand, français, italien, japonais, coréen ou norvégien bokmål. **Suivre le système** utilise la préférence de l’appareil. Ce choix s’applique à l’app et à ses widgets.
-
-## Décrivez le problème
-
-Indiquez le modèle de l’appareil, la version d’iOS, celle de WidgetFlair et une courte description. Vous pouvez joindre une capture d’écran si vous le souhaitez. N’incluez pas de notes privées, photos personnelles ou données de paiement.
+{% endcapture %}
+{% include app-support/guides.html content=support_guide %}

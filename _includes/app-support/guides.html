@@ -1,0 +1,21 @@
+{% assign guide_locale = page.lang | default: 'en' | split: '-' | first %}
+{% assign guide_copy = site.data.app_support[guide_locale] | default: site.data.app_support.en %}
+{% comment %}Each level-two Markdown heading starts a help topic; its answer stays in the page's Markdown source.{% endcomment %}
+{% capture guide_separator %}
+## {% endcapture %}
+{% capture guide_newline %}
+{% endcapture %}
+{% assign guide_topics = include.content | split: guide_separator %}
+<section class="app-support-guides" aria-labelledby="support-guides-title">
+  <h2 id="support-guides-title">{{ include.heading | default: guide_copy.guides_title | escape }}</h2>
+  {% for topic in guide_topics offset:1 %}
+    {% assign topic_heading = topic | split: guide_newline | first | strip %}
+    {% assign topic_answer = topic | remove_first: topic_heading | strip %}
+    {% capture topic_heading_source %}## {{ topic_heading }}{% endcapture %}
+    {% assign topic_id = topic_heading_source | markdownify | split: 'id="' | last | split: '"' | first %}
+    <details id="{{ topic_id | escape }}">
+      <summary>{{ topic_heading | markdownify | remove: '<p>' | remove: '</p>' | strip }}</summary>
+      <div class="app-support-guide-answer">{{ topic_answer | markdownify }}</div>
+    </details>
+  {% endfor %}
+</section>

@@ -10,14 +10,11 @@ app_subpage: "support"
 
 {% include app-i18n/locale.html %}
 
-# Un piccolo aiuto, con attenzione.
+{% include app-support/introduction.html app_id="framila" %}
 
-<p class="fm-document__lead">A domanda, un'idea o qualcosa che non funziona? Siamo qui per aiutarti.</p>
+{% include app-support/information.html app_id="framila" %}
 
-<p><a class="fm-download fm-download--compact" href="https://discord.gg/Z5RcnY5U9J">Discord supporto <span aria-hidden="true">↗</span></a></p>
-
-Puoi anche scrivere a **[littoraart@gmail.com](mailto:littoraart@gmail.com?subject=Framila%20Support)**.
-
+{% capture support_guide %}
 ## Fai il tuo primo ricordo
 
 1. Scegli una fotografia dalla tua libreria o prova il campione incluso.
@@ -64,7 +61,5 @@ L'eliminazione di un ricordo non comporta l'eliminazione della foto originale in
 ## Dispositivi e linguaggi
 
 Framila supporta iPhone con iOS 17 o successivo. Segue la lingua del tuo sistema e supporta inglese, tedesco, francese, italiano, giapponese, coreano e norvegese Bokmål.
-
-## Dicci cos'e' successo.
-
-Includi il tuo modello di dispositivo, la versione iOS, la versione Framila e una breve descrizione del problema. Includi uno screenshot se ti aiuta e ti senti a tuo agio a condividerlo. Lascia perdere foto personali, storie private e dettagli di pagamento.
+{% endcapture %}
+{% include app-support/guides.html content=support_guide %}

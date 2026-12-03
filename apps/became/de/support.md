@@ -12,14 +12,11 @@ app_subpage: "support"
 
 {% assign app = site.data.became.app %}
 
-# Eine kleine Hilfe auf dem Weg.
+{% include app-support/introduction.html app_id="became" %}
 
-<p class="bc-document__lead">A Frage, eine Idee oder etwas, das nicht funktioniert? Wir sind hier, um zu helfen.</p>
+{% include app-support/information.html app_id="became" %}
 
-<p><a class="bc-download bc-download--compact" href="https://discord.gg/AtNErHKHnW">Discord unterstützt <span aria-hidden="true">↗</span></a></p>
-
-Sie können auch an **[littoraart@gmail.com](mailto:littoraart@gmail.com?subject=Became%20Support)** schreiben.
-
+{% capture support_guide %}
 ## Notieren Sie Ihren ersten Meilenstein
 
 1. Tippen Sie unter **Heute** auf **Meilenstein aufzeichnen**.
@@ -59,7 +56,5 @@ Exportieren Sie ein Backup, bevor Sie die App entfernen oder Datensätze lösche
 Öffnen Sie Premium unter **Heute** oder **Einstellungen** und wählen Sie dann **Käufe wiederherstellen** mit dem Apple Account, mit dem Sie den Kauf getätigt haben. Eine Internetverbindung ist erforderlich.
 
 Verwalten oder kündigen Sie Abonnements in Ihrem iPhone unter **Einstellungen → Apple Account → Abonnements** oder verwenden Sie den Link **Abonnements verwalten** in Became. Ihre gespeicherten Meilensteine ​​bleiben in Ihrer Sammlung, wenn ein Abonnement endet.
-
-## Senden Sie eine nützliche Supportanfrage
-
-Geben Sie Ihre Became-Version, Ihre iOS-Version und die Schritte an, die zu dem Problem geführt haben. Ein Screenshot kann helfen; Lassen Sie alle persönlichen Aufzeichnungen oder Informationen weg, die Sie nicht weitergeben möchten.
+{% endcapture %}
+{% include app-support/guides.html content=support_guide %}

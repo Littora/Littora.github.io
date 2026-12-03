@@ -1,0 +1,22 @@
+{% assign support_app = site.data[include.app_id].app %}
+{% assign support_locale = page.lang | default: 'en' | split: '-' | first %}
+{% assign support_copy = site.data.app_support[support_locale] | default: site.data.app_support.en %}
+{% capture support_terms_path %}{{ support_app.site_path }}{% unless support_locale == 'en' %}{{ support_locale }}/{% endunless %}terms-of-service/{% endcapture %}
+<section class="app-support-info" id="subscriptions-and-operator-information" aria-labelledby="subscription-information-title">
+  <h2 id="subscription-information-title">{{ support_copy.subscriptions_title | escape }}</h2>
+  {% capture marketplace_source %}chatura/legal/marketplace.{{ support_locale }}.md{% endcapture %}
+  {% capture marketplace_copy %}{% include {{ marketplace_source }} %}{% endcapture %}
+  {{ marketplace_copy | markdownify }}
+
+  <section class="app-support-japan" id="japan-disclosure" lang="ja" aria-labelledby="japan-disclosure-title">
+    <h3 id="japan-disclosure-title">特定商取引法に基づく表記（日本のアプリストアでの購入）</h3>
+    {% capture japan_copy %}{% include app-support/japan.ja.md %}{% endcapture %}
+    {{ japan_copy | markdownify }}
+  </section>
+</section>
+{% if support_app.has_chat %}
+<section class="app-support-info" id="chat-safety" aria-labelledby="chat-safety-title">
+  <h2 id="chat-safety-title">{{ support_copy.chat_safety_title | escape }}</h2>
+  <p>{{ support_copy.chat_safety_body | replace: '%app%', support_app.name | escape }}</p>
+</section>
+{% endif %}

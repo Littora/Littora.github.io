@@ -7,14 +7,11 @@ permalink: "/apps/widgetflair/de/support/"
 widgetflair_subpage: "support"
 ---
 
-# Ein wenig Hilfe, wenn du sie brauchst.
+{% include app-support/introduction.html app_id="widgetflair" %}
 
-<p class="wf-document__lead">Eine Frage, eine Idee oder etwas funktioniert nicht? Wir sind für dich da.</p>
+{% include app-support/information.html app_id="widgetflair" %}
 
-<p><a class="wf-download wf-download--compact" href="https://discord.gg/4pewa6Avse">Discord-Support <span aria-hidden="true">↗</span></a></p>
-
-Du kannst auch an **[littoraart@gmail.com](mailto:littoraart@gmail.com?subject=WidgetFlair%20Support)** schreiben.
-
+{% capture support_guide %}
 ## Dein erstes Widget auf dem Home-Bildschirm
 
 1. Öffne WidgetFlair, wähle unter **Entdecken** ein Design, passe es an und tippe auf **Speichern**.
@@ -59,7 +56,5 @@ Designs, Notizen, ausgewählte Fotos, Wasser, Gewohnheiten, Stimmungen, Lesefort
 ## Welche Sprachen gibt es?
 
 Unter **Meine Widgets → Einstellungen → App-Sprache** wählst du Englisch, Deutsch, Französisch, Italienisch, Japanisch, Koreanisch oder Norwegisch Bokmål. **Systemsprache verwenden** folgt deinem Gerät. Die Auswahl gilt für App und Widgets.
-
-## Beschreibe uns das Problem
-
-Nenne Gerätemodell, iOS- und WidgetFlair-Version sowie eine kurze Beschreibung. Ein Screenshot ist freiwillig. Lasse private Notizen, persönliche Fotos und Zahlungsdaten weg.
+{% endcapture %}
+{% include app-support/guides.html content=support_guide %}

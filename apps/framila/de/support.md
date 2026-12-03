@@ -10,14 +10,11 @@ app_subpage: "support"
 
 {% include app-i18n/locale.html %}
 
-# Eine kleine Hilfe, mit Sorgfalt.
+{% include app-support/introduction.html app_id="framila" %}
 
-<p class="fm-document__lead">A Frage, eine Idee oder etwas, das nicht funktioniert? Wir sind hier, um zu helfen.</p>
+{% include app-support/information.html app_id="framila" %}
 
-<p><a class="fm-download fm-download--compact" href="https://discord.gg/Z5RcnY5U9J">Discord Unterstützung <span aria-hidden="true">↗</span></a></p>
-
-Sie können auch an **[littoraart@gmail.com](mailto:littoraart@gmail.com?subject=Framila%20Support)** schreiben.
-
+{% capture support_guide %}
 ## Machen Sie Ihr erstes Andenken
 
 1. Wählen Sie ein Foto aus Ihrer Bibliothek oder probieren Sie das mitgelieferte Beispiel aus.
@@ -64,7 +61,5 @@ Durch das Löschen eines Andenkens wird das Originalfoto in Fotos nicht gelösch
 ## Geräte und Sprachen
 
 Framila unterstützt iPhone mit iOS 17 oder höher. Es folgt Ihrer Systemsprache und unterstützt Englisch, Deutsch, Französisch, Italienisch, Japanisch, Koreanisch und Norwegisch (Bokmål).
-
-## Erzählen Sie uns, was passiert ist
-
-Bitte geben Sie Ihr Gerätemodell, die iOS-Version, die Framila-Version und eine kurze Beschreibung des Problems an. Fügen Sie einen Screenshot hinzu, wenn es hilfreich ist und Sie ihn gerne teilen möchten. Lassen Sie persönliche Fotos, private Geschichten und Zahlungsdetails weg.
+{% endcapture %}
+{% include app-support/guides.html content=support_guide %}

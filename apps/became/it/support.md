@@ -12,14 +12,11 @@ app_subpage: "support"
 
 {% assign app = site.data.became.app %}
 
-# Un piccolo aiuto lungo la strada.
+{% include app-support/introduction.html app_id="became" %}
 
-<p class="bc-document__lead">A domanda, un'idea o qualcosa che non funziona? Siamo qui per aiutarti.</p>
+{% include app-support/information.html app_id="became" %}
 
-<p><a class="bc-download bc-download--compact" href="https://discord.gg/AtNErHKHnW">Discord supporto <span aria-hidden="true">↗</span></a></p>
-
-Puoi anche scrivere a **[littoraart@gmail.com](mailto:littoraart@gmail.com?subject=Became%20Support)**.
-
+{% capture support_guide %}
 ## Registra la tua prima pietra miliare
 
 1. In **Oggi**, tocca **Registra una pietra miliare**.
@@ -59,7 +56,5 @@ Esporta un backup prima di rimuovere l'app o eliminare i record se desideri cons
 Aprire Premium da **Oggi** o **Impostazioni**, quindi scegliere **Ripristinare gli acquisti** utilizzando Apple Account che ha effettuato l'acquisto. È necessaria una connessione internet.
 
 Gestisci o annulla gli abbonamenti nel tuo iPhone **Impostazioni → Apple Account → Abbonamenti**, oppure utilizza il link **Gestisci gli abbonamenti** in Became. Le tue pietre miliari salvate rimangono nella tua collezione al termine dell'abbonamento.
-
-## Inviare una richiesta di supporto utile
-
-Includi la tua versione Became, la versione iOS e i passi che hanno portato al problema. Uno screenshot può aiutare; tralascia qualsiasi record personale o informazione che non vuoi condividere.
+{% endcapture %}
+{% include app-support/guides.html content=support_guide %}

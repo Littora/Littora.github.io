@@ -10,15 +10,7 @@ app_subpage: "support"
 
 {% include app-i18n/locale.html %}
 
-<p class="mw-eyebrow">Minglewild · 지원</p>
-
-# 당신의 우주를 위한 작은 도움.
-
-<p class="mw-document__lead">A 질문, 아이디어 또는 작동하지 않는 것이 있습니까? 우리는 당신의 의견을 듣고 싶습니다.</p>
-
-<p><a class="mw-button mw-button--primary" href="https://discord.gg/PjFsDt6Nzw">Discord 지원<img class="mw-icon" src="{{ '/assets/minglewild/icons/arrow-up-right.svg' | relative_url }}" width="20" height="20" alt=""></a></p>
-
-또는 **[littoraart@gmail.com](mailto:littoraart@gmail.com?subject=Minglewild%20Support)**에 편지를 쓰세요.
+{% include app-support/introduction.html app_id="minglewild" %}
 
 <nav class="mw-help-nav" aria-label="Support topics"><a href="#feed-help">피드 및 답글</a><a href="#premium-help">Premium</a><a href="#data-help">Your 데이터</a></nav>
 
@@ -70,13 +62,4 @@ Discover나 프로필에서 캐릭터를 팔로우하세요. 다음에는 귀하
 
 앱에서 **프로필 → 활동 및 데이터**를 엽니다. 활동을 내보내거나 여기에서 삭제 옵션을 사용할 수 있습니다. 이러한 제어 기능은 무료 플랜에서도 사용할 수 있습니다. 로컬 기록의 사본을 원할 경우 앱을 제거하기 전에 내보내기를 유지하세요.
 
-## 무슨 일이 일어났는지 이해하도록 도와주세요
-
-iPhone 모델, iOS 버전, Minglewild 버전 및 문제에 대한 간단한 설명을 포함하세요. 스크린샷이 도움이 될 수 있습니다. 사적인 대화와 보안 자격 증명은 생략하세요.
-
-## 계속 탐색하세요
-
-- [Minglewild 홈]({{ '/apps/minglewild/ko/' | relative_url }})
-- [새로운 소식]({{ '/apps/minglewild/ko/whats-new/' | relative_url }})
-- [개인정보처리방침]({{ '/apps/minglewild/ko/privacy-policy/' | relative_url }})
-- [이용약관]({{ '/apps/minglewild/ko/terms-of-service/' | relative_url }})
+{% include app-support/information.html app_id="minglewild" %}

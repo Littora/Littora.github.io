@@ -12,14 +12,11 @@ app_subpage: "support"
 
 {% assign app = site.data.became.app %}
 
-# 途中で少しお手伝い。
+{% include app-support/introduction.html app_id="became" %}
 
-<p class="bc-document__lead">A 質問、アイデア、または機能しないものはありますか?私たちがお手伝いします。</p>
+{% include app-support/information.html app_id="became" %}
 
-<p><a class="bc-download bc-download--compact" href="https://discord.gg/AtNErHKHnW">Discordサポート<span aria-hidden="true">↗</span></a></p>
-
-**[littoraart@gmail.com](mailto:littoraart@gmail.com?subject=Became%20Support)**に書き込むこともできます。
-
+{% capture support_guide %}
 ## 最初のマイルストーンを記録する
 
 1. **今日**で、**マイルストーンを記録**をタップします。
@@ -59,7 +56,5 @@ AIなしでマイルストーンを記録することができ、コンテンツ
 **今日** または **設定** から Premium を開き、購入した Apple Account を使用して **購入を復元** を選択します。インターネット接続が必要です。
 
 iPhone の **設定 → Apple Account → サブスクリプション** でサブスクリプションを管理またはキャンセルするか、Became の **サブスクリプションの管理** リンクを使用します。保存したマイルストーンは、サブスクリプションが終了してもコレクションに残ります。
-
-## 役立つサポート リクエストを送信する
-
-Became バージョン、iOS バージョン、および問題の原因となった手順を含めてください。スクリーンショットが役に立ちます。共有したくない個人的な記録や情報は除外してください。
+{% endcapture %}
+{% include app-support/guides.html content=support_guide %}

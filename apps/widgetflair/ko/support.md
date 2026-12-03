@@ -7,14 +7,11 @@ permalink: "/apps/widgetflair/ko/support/"
 widgetflair_subpage: "support"
 ---
 
-# 필요할 때, 작은 도움을 드려요.
+{% include app-support/introduction.html app_id="widgetflair" %}
 
-<p class="wf-document__lead">질문이나 아이디어가 있거나 문제가 생겼나요? 도와드릴게요.</p>
+{% include app-support/information.html app_id="widgetflair" %}
 
-<p><a class="wf-download wf-download--compact" href="https://discord.gg/4pewa6Avse">Discord 지원 <span aria-hidden="true">↗</span></a></p>
-
-이메일: **[littoraart@gmail.com](mailto:littoraart@gmail.com?subject=WidgetFlair%20Support)**
-
+{% capture support_guide %}
 ## 홈 화면에 첫 위젯 추가하기
 
 1. WidgetFlair의 **둘러보기**에서 디자인을 선택하고 꾸민 뒤 **저장**하세요.
@@ -59,7 +56,5 @@ Premium이 끝나도 저장 디자인은 계속 사용하고 편집할 수 있�
 ## 언어 선택하기
 
 **내 위젯 → 설정 → 앱 언어**에서 영어, 독일어, 프랑스어, 이탈리아어, 일본어, 한국어, 노르웨이어 보크몰을 선택하세요. **시스템 따르기**는 기기 언어를 사용합니다. 선택은 앱과 위젯에 모두 적용돼요.
-
-## 문제를 알려 주세요
-
-기기 모델, iOS 버전, WidgetFlair 버전, 간단한 증상을 보내 주세요. 원하시면 스크린샷을 첨부해도 좋아요. 개인 메모, 사적인 사진, 결제 정보는 제외해 주세요.
+{% endcapture %}
+{% include app-support/guides.html content=support_guide %}

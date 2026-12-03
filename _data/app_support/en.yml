@@ -1,0 +1,13 @@
+---
+heading: Support
+intro: We care deeply about your experience with %app% and value every piece of feedback.
+body: If you have a question, run into a problem, want to share an idea, or simply want to tell us how %app% feels to use, you can contact us anytime. You do not need to prepare a detailed report. A short message is enough.
+contact_heading: Contact us
+email_label: Email us
+promise: We will read your message carefully and reply as soon as we can.
+helpful_heading: Helpful, but optional
+helpful_body: If you are reporting a bug, it can help to include what happened and what you expected to happen. Screenshots, app version, iOS version, or device model are welcome if they are easy to share, but they are not required.
+subscriptions_title: Subscriptions and operator information
+chat_safety_title: Chat safety
+chat_safety_body: "%app%'s chat safety instructions are designed to recognize expressions of suicidal thoughts or self-harm and prevent responses that encourage or facilitate harm. When such expressions are recognized, the chat response is directed to guide the user to appropriate crisis services."
+guides_title: Guides and answers

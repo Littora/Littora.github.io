@@ -14,14 +14,11 @@ image:
 
 {% assign app = site.data.became.app %}
 
-# A little help along the way.
+{% include app-support/introduction.html app_id="became" %}
 
-<p class="bc-document__lead">A question, an idea, or something that isn’t working? We’re here to help.</p>
+{% include app-support/information.html app_id="became" %}
 
-<p><a class="bc-download bc-download--compact" href="https://discord.gg/AtNErHKHnW">Discord support <span aria-hidden="true">↗</span></a></p>
-
-You can also write to **[littoraart@gmail.com](mailto:littoraart@gmail.com?subject=Became%20Support)**.
-
+{% capture support_guide %}
 ## Record your first milestone
 
 1. In **Today**, tap **Record a milestone**.
@@ -61,7 +58,5 @@ Export a backup before removing the app or deleting records if you want to keep 
 Open Premium from **Today** or **Settings**, then choose **Restore purchases** using the Apple Account that made the purchase. An internet connection is required.
 
 Manage or cancel subscriptions in your iPhone’s **Settings → Apple Account → Subscriptions**, or use the **Manage subscriptions** link in Became. Your saved milestones remain in your collection when a subscription ends.
-
-## Send a useful support request
-
-Include your Became version, iOS version, and the steps that led to the issue. A screenshot can help; leave out any personal record or information you do not want to share.
+{% endcapture %}
+{% include app-support/guides.html content=support_guide %}

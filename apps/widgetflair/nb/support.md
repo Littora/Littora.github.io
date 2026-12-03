@@ -7,14 +7,11 @@ permalink: "/apps/widgetflair/nb/support/"
 widgetflair_subpage: "support"
 ---
 
-# Litt hjelp, når du trenger det.
+{% include app-support/introduction.html app_id="widgetflair" %}
 
-<p class="wf-document__lead">Et spørsmål, en idé eller noe som ikke fungerer? Vi er her for å hjelpe.</p>
+{% include app-support/information.html app_id="widgetflair" %}
 
-<p><a class="wf-download wf-download--compact" href="https://discord.gg/4pewa6Avse">Brukerstøtte på Discord <span aria-hidden="true">↗</span></a></p>
-
-Du kan også skrive til **[littoraart@gmail.com](mailto:littoraart@gmail.com?subject=WidgetFlair%20Support)**.
-
+{% capture support_guide %}
 ## Legg til din første widget på Hjem-skjermen
 
 1. Åpne WidgetFlair, velg et design i **Utforsk**, tilpass det og trykk **Lagre**.
@@ -59,7 +56,5 @@ Design, notater, valgte bilder, vann, vaner, humør, lesing og takknemlighet lag
 ## Tilgjengelige språk
 
 I **Mine widgeter → Innstillinger → Appspråk** velger du engelsk, tysk, fransk, italiensk, japansk, koreansk eller norsk bokmål. **Følg systemet** bruker enhetens språk. Valget gjelder appen og widgetene.
-
-## Fortell hva som skjedde
-
-Ta med enhetsmodell, iOS-versjon, WidgetFlair-versjon og en kort beskrivelse. Skjermbilde er valgfritt. Utelat private notater, personlige bilder og betalingsopplysninger.
+{% endcapture %}
+{% include app-support/guides.html content=support_guide %}

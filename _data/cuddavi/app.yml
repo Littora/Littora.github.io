@@ -1,4 +1,6 @@
 name: Cuddavi
+discord_url: "https://discord.gg/KnKyRcR2dx"
+has_chat: true
 developer: Littora
 bundle_id: art.littora.cuddavi
 site_path: /apps/cuddavi/

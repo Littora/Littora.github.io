@@ -7,14 +7,11 @@ description: "Help with adding WidgetFlair widgets, offline use, local designs a
 permalink: /apps/widgetflair/support/
 ---
 
-# A little help, when you need it.
+{% include app-support/introduction.html app_id="widgetflair" %}
 
-<p class="wf-document__lead">Have a question, an idea, or something that isn’t working? We’re here to help.</p>
+{% include app-support/information.html app_id="widgetflair" %}
 
-<p><a class="wf-download wf-download--compact" href="https://discord.gg/4pewa6Avse">Discord support <span aria-hidden="true">↗</span></a></p>
-
-You can also write to **[littoraart@gmail.com](mailto:littoraart@gmail.com?subject=WidgetFlair%20Support)**.
-
+{% capture support_guide %}
 ## Add your first Home Screen widget
 
 1. Open WidgetFlair, choose a design in **Explore**, customize it, and tap **Save**.
@@ -59,7 +56,5 @@ Your designs, notes, chosen photos, water logs, habits, moods, reading progress,
 ## Which languages can I use?
 
 Open **My widgets → Settings → App language** to choose English, German, French, Italian, Japanese, Korean, or Norwegian Bokmål. Choose **Follow system** to use your device’s language preference. The selection applies to the app and its widgets.
-
-## Tell us what happened
-
-Please include your device model, iOS version, WidgetFlair version, and a short description of the issue. You can attach a screenshot if you’re comfortable sharing it. Leave out private notes, personal photos, and payment details.
+{% endcapture %}
+{% include app-support/guides.html content=support_guide %}

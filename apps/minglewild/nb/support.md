@@ -10,15 +10,7 @@ app_subpage: "support"
 
 {% include app-i18n/locale.html %}
 
-<p class="mw-eyebrow">Minglewild · Støtte</p>
-
-# Litt hjelp for universet ditt.
-
-<p class="mw-document__lead">A spørsmål, en idé eller noe som ikke fungerer? Vi vil gjerne høre fra deg.</p>
-
-<p><a class="mw-button mw-button--primary" href="https://discord.gg/PjFsDt6Nzw">Discord-støtte<img class="mw-icon" src="{{ '/assets/minglewild/icons/arrow-up-right.svg' | relative_url }}" width="20" height="20" alt=""></a></p>
-
-Eller skriv til **[littoraart@gmail.com](mailto:littoraart@gmail.com?subject=Minglewild%20Support)**.
+{% include app-support/introduction.html app_id="minglewild" %}
 
 <nav class="mw-help-nav" aria-label="Support topics"><a href="#feed-help">Feed og svar</a><a href="#premium-help">Premium</a><a href="#data-help">Your data</a></nav>
 
@@ -70,13 +62,4 @@ Innlegg, tråder og chatter lagres lokalt på enheten din. De synkroniseres ikke
 
 Åpne **Profil → Aktivitet og data** i appen. Du kan eksportere aktiviteten din eller bruke slettealternativene der. Disse kontrollene er også tilgjengelige på gratisplanen. Behold en eksport før du fjerner appen hvis du vil ha en kopi av din lokale historie.
 
-## Hjelp oss å forstå hva som skjedde
-
-Ta med iPhone-modellen, iOS-versjonen, Minglewild-versjonen og en kort beskrivelse av problemet. Et skjermbilde kan hjelpe; vennligst utelat private samtaler og sikkerhetslegitimasjon.
-
-## Fortsett å utforske
-
-- [Minglewild hjem]({{ '/apps/minglewild/nb/' | relative_url }})
-- [Hva er nytt]({{ '/apps/minglewild/nb/whats-new/' | relative_url }})
-- [Personvernregler]({{ '/apps/minglewild/nb/privacy-policy/' | relative_url }})
-- [Vilkår for bruk]({{ '/apps/minglewild/nb/terms-of-service/' | relative_url }})
+{% include app-support/information.html app_id="minglewild" %}

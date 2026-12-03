@@ -12,14 +12,11 @@ app_subpage: "support"
 
 {% assign app = site.data.became.app %}
 
-# Un peu d'aide en cours de route.
+{% include app-support/introduction.html app_id="became" %}
 
-<p class="bc-document__lead">A une question, une idée ou quelque chose qui ne fonctionne pas ? Nous sommes là pour vous aider.</p>
+{% include app-support/information.html app_id="became" %}
 
-<p><a class="bc-download bc-download--compact" href="https://discord.gg/AtNErHKHnW">Discord prend en charge <span aria-hidden="true">↗</span></a></p>
-
-Vous pouvez également écrire dans **[littoraart@gmail.com](mailto:littoraart@gmail.com?subject=Became%20Support)**.
-
+{% capture support_guide %}
 ## Enregistrez votre premier jalon
 
 1. Dans **Aujourd'hui**, appuyez sur **Enregistrer un jalon**.
@@ -59,7 +56,5 @@ Exportez une sauvegarde avant de supprimer l'application ou de supprimer des enr
 Ouvrez le Premium depuis **Aujourd'hui** ou **Paramètres**, puis choisissez **Restaurer les achats** à l'aide du Apple Account qui a effectué l'achat. Une connexion Internet est requise.
 
 Gérez ou annulez les abonnements dans **Paramètres → Apple Account → Abonnements** de votre iPhone, ou utilisez le lien **Gérer les abonnements** dans Became. Vos jalons enregistrés restent dans votre collection à la fin d'un abonnement.
-
-## Envoyer une demande d'assistance utile
-
-Incluez votre version Became, votre version iOS et les étapes qui ont conduit au problème. Une capture d'écran peut aider ; omettez tout dossier personnel ou information que vous ne souhaitez pas partager.
+{% endcapture %}
+{% include app-support/guides.html content=support_guide %}

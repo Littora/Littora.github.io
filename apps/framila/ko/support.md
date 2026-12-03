@@ -10,14 +10,11 @@ app_subpage: "support"
 
 {% include app-i18n/locale.html %}
 
-# 약간의 도움, 조심스럽게.
+{% include app-support/introduction.html app_id="framila" %}
 
-<p class="fm-document__lead">A 질문, 아이디어 또는 작동하지 않는 것이 있습니까? 우리가 도와드리겠습니다.</p>
+{% include app-support/information.html app_id="framila" %}
 
-<p><a class="fm-download fm-download--compact" href="https://discord.gg/Z5RcnY5U9J">Discord 지원 <span aria-hidden="true">↗</span></a></p>
-
-**[littoraart@gmail.com](mailto:littoraart@gmail.com?subject=Framila%20Support)**에 쓸 수도 있습니다.
-
+{% capture support_guide %}
 ## 첫 번째 기념품 만들기
 
 1. 라이브러리에서 사진을 선택하거나 포함된 샘플을 사용해 보세요.
@@ -64,7 +61,5 @@ Premium를 사용하면 각각 고유한 자르기와 날짜가 있는 두 장�
 ## 장치 및 언어
 
 Framila는 iOS 17 이상과 함께 iPhone를 지원합니다. 시스템 언어를 따르며 영어, 독일어, 프랑스어, 이탈리아어, 일본어, 한국어 및 노르웨이어(보크몰)를 지원합니다.
-
-## 무슨 일이 있었는지 알려주세요
-
-장치 모델, iOS 버전, Framila 버전 및 문제에 대한 간단한 설명을 포함해 주세요. 도움이 되고 공유해도 괜찮다면 스크린샷을 포함하세요. 개인 사진, 사적인 이야기, 결제 세부정보는 생략하세요.
+{% endcapture %}
+{% include app-support/guides.html content=support_guide %}

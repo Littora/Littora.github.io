@@ -12,14 +12,11 @@ app_subpage: "support"
 
 {% assign app = site.data.became.app %}
 
-# 도중에 약간의 도움이 됩니다.
+{% include app-support/introduction.html app_id="became" %}
 
-<p class="bc-document__lead">A 질문, 아이디어 또는 작동하지 않는 것이 있습니까? 우리가 도와드리겠습니다.</p>
+{% include app-support/information.html app_id="became" %}
 
-<p><a class="bc-download bc-download--compact" href="https://discord.gg/AtNErHKHnW">Discord 지원 <span aria-hidden="true">↗</span></a></p>
-
-**[littoraart@gmail.com](mailto:littoraart@gmail.com?subject=Became%20Support)**에 쓸 수도 있습니다.
-
+{% capture support_guide %}
 ## 첫 번째 이정표를 기록하세요
 
 1. **오늘**에서 **이정표 기록**을 탭하세요.
@@ -59,7 +56,5 @@ AI 없이 이정표를 기록할 수 있습니다. 콘텐츠가 포함된 새 �
 **오늘** 또는 **설정**에서 Premium를 연 다음 구매한 Apple Account를 사용하여 **구매 복원**을 선택하세요. 인터넷 연결이 필요합니다.
 
 iPhone의 **설정 → Apple Account → 구독**에서 구독을 관리 또는 취소하거나 Became의 **구독 관리** 링크를 사용하세요. 구독이 종료되어도 저장된 마일스톤은 컬렉션에 남아 있습니다.
-
-## 유용한 지원 요청 보내기
-
-Became 버전, iOS 버전 및 문제를 발생시킨 단계를 포함하세요. 스크린샷이 도움이 될 수 있습니다. 공유하고 싶지 않은 개인 기록이나 정보는 삭제하세요.
+{% endcapture %}
+{% include app-support/guides.html content=support_guide %}

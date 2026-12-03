@@ -10,15 +10,7 @@ app_subpage: "support"
 
 {% include app-i18n/locale.html %}
 
-<p class="mw-eyebrow">Minglewild · Supporto</p>
-
-# Un piccolo aiuto per il tuo universo.
-
-<p class="mw-document__lead">A domanda, un'idea o qualcosa che non funziona? Ci piacerebbe sentire la tua opinione.</p>
-
-<p><a class="mw-button mw-button--primary" href="https://discord.gg/PjFsDt6Nzw">Discord supporto<img class="mw-icon" src="{{ '/assets/minglewild/icons/arrow-up-right.svg' | relative_url }}" width="20" height="20" alt=""></a></p>
-
-Oppure scrivi a **[littoraart@gmail.com](mailto:littoraart@gmail.com?subject=Minglewild%20Support)**.
+{% include app-support/introduction.html app_id="minglewild" %}
 
 <nav class="mw-help-nav" aria-label="Support topics"><a href="#feed-help"> Feed e risposte</a><a href="#premium-help">Premium</a><a href="#data-help">Il tuo dati</a></nav>
 
@@ -70,13 +62,4 @@ Post, thread e chat vengono memorizzati localmente sul dispositivo. Attualmente 
 
 Aprire **Profilo → Attività e dati** nell'app. È possibile esportare la propria attività o utilizzare le opzioni di cancellazione. Questi controlli sono disponibili anche sul piano gratuito. Tenere un'esportazione prima di rimuovere l'app se si desidera una copia della cronologia locale.
 
-## Aiutaci a capire cosa è successo
-
-Includi il tuo modello iPhone, la versione iOS, la versione Minglewild e una breve descrizione del problema. Uno screenshot può essere d'aiuto; evita conversazioni private e credenziali di sicurezza.
-
-## Continua ad esplorare
-
-- [Minglewild home]({{ '/apps/minglewild/it/' | relative_url }})
-- [Che cosa è nuovo]({{ '/apps/minglewild/it/whats-new/' | relative_url }})
-- [Privacy Policy]({{ '/apps/minglewild/it/privacy-policy/' | relative_url }})
-- [Termini di servizio]({{ '/apps/minglewild/it/terms-of-service/' | relative_url }})
+{% include app-support/information.html app_id="minglewild" %}

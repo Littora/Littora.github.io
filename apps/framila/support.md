@@ -12,14 +12,11 @@ image:
   alt: "Framila — some moments deserve a frame"
 ---
 
-# A little help, with care.
+{% include app-support/introduction.html app_id="framila" %}
 
-<p class="fm-document__lead">A question, an idea, or something that isn’t working? We’re here to help.</p>
+{% include app-support/information.html app_id="framila" %}
 
-<p><a class="fm-download fm-download--compact" href="https://discord.gg/Z5RcnY5U9J">Discord support <span aria-hidden="true">↗</span></a></p>
-
-You can also write to **[littoraart@gmail.com](mailto:littoraart@gmail.com?subject=Framila%20Support)**.
-
+{% capture support_guide %}
 ## Make your first keepsake
 
 1. Choose a photograph from your library, or try the included sample.
@@ -66,7 +63,5 @@ Deleting a keepsake does not delete its original photo in Photos.
 ## Devices and languages
 
 Framila supports iPhone with iOS 17 or later. It follows your system language and supports English, German, French, Italian, Japanese, Korean, and Norwegian Bokmål.
-
-## Tell us what happened
-
-Please include your device model, iOS version, Framila version, and a short description of the issue. Include a screenshot if it helps and you’re comfortable sharing it. Leave out personal photos, private stories, and payment details.
+{% endcapture %}
+{% include app-support/guides.html content=support_guide %}

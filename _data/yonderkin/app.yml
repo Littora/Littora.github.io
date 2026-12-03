@@ -1,4 +1,6 @@
 name: Yonderkin
+discord_url: "https://discord.gg/G2UpGT4Zmq"
+has_chat: true
 developer: Littora
 bundle_id: art.littora.yonderkin
 site_path: "/apps/yonderkin/"

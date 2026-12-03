@@ -12,14 +12,11 @@ app_subpage: "support"
 
 {% assign app = site.data.became.app %}
 
-# Litt hjelp på veien.
+{% include app-support/introduction.html app_id="became" %}
 
-<p class="bc-document__lead">A spørsmål, en idé eller noe som ikke fungerer? Vi er her for å hjelpe.</p>
+{% include app-support/information.html app_id="became" %}
 
-<p><a class="bc-download bc-download--compact" href="https://discord.gg/AtNErHKHnW">Discord støtte <span aria-hidden="true">↗</span></a></p>
-
-Du kan også skrive til **[littoraart@gmail.com](mailto:littoraart@gmail.com?subject=Became%20Support)**.
-
+{% capture support_guide %}
 ## Registrer din første milepæl
 
 1. I **I dag** trykker du på **Ta opp en milepæl**.
@@ -59,7 +56,5 @@ Eksporter en sikkerhetskopi før du fjerner appen eller sletter poster hvis du v
 Åpne Premium fra **I dag** eller **Innstillinger**, og velg deretter **Gjenopprett kjøp** ved å bruke Apple Account som foretok kjøpet. Internett-tilkobling kreves.
 
 Administrer eller avbryt abonnementer i iPhones **Innstillinger → Apple Account → Abonnementer**, eller bruk koblingen **Administrer abonnementer** i Became. Dine lagrede milepæler forblir i samlingen din når et abonnement avsluttes.
-
-## Send en nyttig støtteforespørsel
-
-Inkluder din Became-versjon, iOS-versjonen og trinnene som førte til problemet. Et skjermbilde kan hjelpe; utelate enhver personlig registrering eller informasjon du ikke ønsker å dele.
+{% endcapture %}
+{% include app-support/guides.html content=support_guide %}

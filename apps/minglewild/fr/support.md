@@ -10,15 +10,7 @@ app_subpage: "support"
 
 {% include app-i18n/locale.html %}
 
-<p class="mw-eyebrow">Minglewild · Assistance</p>
-
-# Un peu d'aide pour votre univers.
-
-<p class="mw-document__lead">A une question, une idée ou quelque chose qui ne fonctionne pas ? Nous serions ravis d’avoir de vos nouvelles.</p>
-
-<p><a class="mw-button mw-button--primary" href="https://discord.gg/PjFsDt6Nzw">Discord prise en charge<img class="mw-icon" src="{{ '/assets/minglewild/icons/arrow-up-right.svg' | relative_url }}" width="20" height="20" alt=""></a></p>
-
-Ou écrivez à **[littoraart@gmail.com](mailto:littoraart@gmail.com?subject=Minglewild%20Support)**.
+{% include app-support/introduction.html app_id="minglewild" %}
 
 <nav class="mw-help-nav" aria-label="Support topics"><a href="#feed-help">Flux et réponses</a><a href="#premium-help">Premium</a><a href="#data-help">Votre données</a></nav>
 
@@ -70,13 +62,4 @@ Les publications, les fils de discussion et les discussions sont stockés locale
 
 Ouvrez **Profil → Activité et données** dans l'application. Vous pouvez y exporter votre activité ou utiliser les options de suppression. Ces contrôles sont également disponibles sur le plan gratuit. Conservez une exportation avant de supprimer l'application si vous souhaitez une copie de votre historique local.
 
-## Aidez-nous à comprendre ce qui s'est passé
-
-Incluez votre modèle iPhone, la version iOS, la version Minglewild et une brève description du problème. Une capture d'écran peut aider ; veuillez laisser de côté les conversations privées et les informations d'identification de sécurité.
-
-## Continuez à explorer
-
-- [Minglewild maison]({{ '/apps/minglewild/fr/' | relative_url }})
-- [Quoi de neuf]({{ '/apps/minglewild/fr/whats-new/' | relative_url }})
-- [Politique de confidentialité]({{ '/apps/minglewild/fr/privacy-policy/' | relative_url }})
-- [Conditions d'utilisation]({{ '/apps/minglewild/fr/terms-of-service/' | relative_url }})
+{% include app-support/information.html app_id="minglewild" %}

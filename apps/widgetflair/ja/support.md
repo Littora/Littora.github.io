@@ -7,14 +7,11 @@ permalink: "/apps/widgetflair/ja/support/"
 widgetflair_subpage: "support"
 ---
 
-# 困ったときは、お手伝いします。
+{% include app-support/introduction.html app_id="widgetflair" %}
 
-<p class="wf-document__lead">ご質問やアイデア、不具合があれば、お気軽にご連絡ください。</p>
+{% include app-support/information.html app_id="widgetflair" %}
 
-<p><a class="wf-download wf-download--compact" href="https://discord.gg/4pewa6Avse">Discordサポート <span aria-hidden="true">↗</span></a></p>
-
-メール：**[littoraart@gmail.com](mailto:littoraart@gmail.com?subject=WidgetFlair%20Support)**
-
+{% capture support_guide %}
 ## ホーム画面に初めて追加する
 
 1. WidgetFlairの**見つける**でデザインを選び、カスタマイズして**保存**します。
@@ -59,7 +56,5 @@ Premium終了後も保存したデザインは編集・利用できます。新�
 ## 言語を選ぶ
 
 **マイウィジェット → 設定 → アプリの言語**で、英語、ドイツ語、フランス語、イタリア語、日本語、韓国語、ノルウェー語（ブークモール）を選べます。**システムに合わせる**で端末の言語設定に従います。選択はアプリとウィジェットの両方に適用されます。
-
-## 不具合のご連絡
-
-端末モデル、iOSのバージョン、WidgetFlairのバージョン、症状を簡潔にお知らせください。差し支えなければスクリーンショットも添付できます。私的なメモ、個人の写真、支払い情報は含めないでください。
+{% endcapture %}
+{% include app-support/guides.html content=support_guide %}

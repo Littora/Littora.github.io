@@ -10,14 +10,11 @@ app_subpage: "support"
 
 {% include app-i18n/locale.html %}
 
-# Litt hjelp, med forsiktighet.
+{% include app-support/introduction.html app_id="framila" %}
 
-<p class="fm-document__lead">A spørsmål, en idé eller noe som ikke fungerer? Vi er her for å hjelpe.</p>
+{% include app-support/information.html app_id="framila" %}
 
-<p><a class="fm-download fm-download--compact" href="https://discord.gg/Z5RcnY5U9J">Discord støtte <span aria-hidden="true">↗</span></a></p>
-
-Du kan også skrive til **[littoraart@gmail.com](mailto:littoraart@gmail.com?subject=Framila%20Support)**.
-
+{% capture support_guide %}
 ## Lag ditt første minne
 
 1. Velg et fotografi fra biblioteket ditt, eller prøv den inkluderte prøven.
@@ -64,7 +61,5 @@ Sletting av et minnesmerke sletter ikke originalbildet i Bilder.
 ## Enheter og språk
 
 Framila støtter iPhone med iOS 17 eller nyere. Den følger systemspråket ditt og støtter engelsk, tysk, fransk, italiensk, japansk, koreansk og norsk bokmål.
-
-## Fortell oss hva som skjedde
-
-Inkluder enhetsmodellen din, iOS-versjonen, Framila-versjonen og en kort beskrivelse av problemet. Ta med et skjermbilde hvis det hjelper og du er komfortabel med å dele det. Utelat personlige bilder, private historier og betalingsdetaljer.
+{% endcapture %}
+{% include app-support/guides.html content=support_guide %}

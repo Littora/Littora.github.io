@@ -10,15 +10,7 @@ app_subpage: "support"
 
 {% include app-i18n/locale.html %}
 
-<p class="mw-eyebrow">Minglewild・ サポート</p>
-
-# あなたの宇宙にちょっとしたお手伝いを。
-
-<p class="mw-document__lead">A 質問、アイデア、または機能しないものはありますか?ご意見をお待ちしております。</p>
-
-<p><a class="mw-button mw-button--primary" href="https://discord.gg/PjFsDt6Nzw">Discordサポート<img class="mw-icon" src="{{ '/assets/minglewild/icons/arrow-up-right.svg' | relative_url }}" width="20" height="20" alt=""></a></p>
-
-または、**[littoraart@gmail.com](mailto:littoraart@gmail.com?subject=Minglewild%20Support)** に書き込んでください。
+{% include app-support/introduction.html app_id="minglewild" %}
 
 <nav class="mw-help-nav" aria-label="Support topics"><a href="#feed-help">フィードと返信</a><a href="#premium-help">Premium</a><a href="#data-help">あなたのデータ</a></nav>
 
@@ -70,13 +62,4 @@ Discover またはプロフィールでキャラクターをフォローしま�
 
 アプリで **プロフィール → アクティビティとデータ** を開きます。アクティビティをエクスポートしたり、そこで削除オプションを使用したりできます。これらのコントロールは無料プランでも利用できます。ローカル履歴のコピーが必要な場合は、アプリを削除する前にエクスポートを保存してください。
 
-## 何が起こったのか理解してください
-
-iPhone モデル、iOS バージョン、Minglewild バージョン、および問題の簡単な説明を含めてください。スクリーンショットが役に立ちます。プライベートな会話やセキュリティ認証情報は省いてください。
-
-## 探索を続けてください
-
-- [Minglewild ホーム]({{ '/apps/minglewild/ja/' | relative_url }})
-- [新着情報]({{ '/apps/minglewild/ja/whats-new/' | relative_url }})
-- [プライバシーポリシー]({{ '/apps/minglewild/ja/privacy-policy/' | relative_url }})
-- [利用規約]({{ '/apps/minglewild/ja/terms-of-service/' | relative_url }})
+{% include app-support/information.html app_id="minglewild" %}

@@ -7,14 +7,11 @@ permalink: "/apps/widgetflair/it/support/"
 widgetflair_subpage: "support"
 ---
 
-# Un piccolo aiuto, quando serve.
+{% include app-support/introduction.html app_id="widgetflair" %}
 
-<p class="wf-document__lead">Una domanda, un’idea o qualcosa che non funziona? Siamo qui per aiutarti.</p>
+{% include app-support/information.html app_id="widgetflair" %}
 
-<p><a class="wf-download wf-download--compact" href="https://discord.gg/4pewa6Avse">Assistenza Discord <span aria-hidden="true">↗</span></a></p>
-
-Puoi anche scrivere a **[littoraart@gmail.com](mailto:littoraart@gmail.com?subject=WidgetFlair%20Support)**.
-
+{% capture support_guide %}
 ## Aggiungi il primo widget alla Home
 
 1. Apri WidgetFlair, scegli un design in **Esplora**, personalizzalo e tocca **Salva**.
@@ -59,7 +56,5 @@ Design, note, foto scelte, acqua, abitudini, umori, lettura e gratitudine sono a
 ## Lingue disponibili
 
 In **I miei widget → Impostazioni → Lingua dell’app**, scegli inglese, tedesco, francese, italiano, giapponese, coreano o norvegese bokmål. **Segui il sistema** usa la preferenza del dispositivo. La scelta vale per app e widget.
-
-## Raccontaci il problema
-
-Indica modello del dispositivo, versione iOS, versione WidgetFlair e una breve descrizione. Puoi allegare uno screenshot se vuoi. Escludi note private, foto personali e dati di pagamento.
+{% endcapture %}
+{% include app-support/guides.html content=support_guide %}
