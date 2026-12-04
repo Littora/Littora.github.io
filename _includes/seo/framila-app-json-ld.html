@@ -4,7 +4,7 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": {{ app.name | jsonify }},
-  "url": {{ app.site_path | absolute_url | jsonify }},
+  "url": {{ app_root | absolute_url | jsonify }},
   "image": {{ app.icon | absolute_url | jsonify }},
   "description": {{ page.description | jsonify }},
   "applicationCategory": "MultimediaApplication",
@@ -12,6 +12,6 @@
   "availableOnDevice": ["iPhone"],
   "inLanguage": ["en", "de", "fr", "it", "ja", "ko", "nb"],
   "author": {"@type": "Organization", "name": "Littora", "url": {{ '/' | absolute_url | jsonify }}},
-  "featureList": ["Offline photo framing", "Six frame collections", "Personal stories and handwriting on the back", "Two-photo Then & now compositions with Premium", "Local library, search and favorites", "Watermark-free PNG and two-page A4 PDF export"]
+  "featureList": {{ app_copy.structured_features | jsonify }}
 }
 </script>

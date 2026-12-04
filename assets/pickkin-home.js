@@ -1,4 +1,5 @@
 (() => {
+  const t = window.LittoraAppI18n.t;
   "use strict";
   if (!document.body.classList.contains("pickkin-site")) return;
   document.documentElement.classList.add("pickkin-js");
@@ -41,7 +42,7 @@
         if (!dialog.open) dialog.showModal();
         document.body.classList.add("pickkin-modal-open");
       } else {
-        window.alert(document.querySelector("#pickkin-dialog-body")?.textContent || "Pickkin is being prepared for App Store review. Please check back after approval.");
+        window.alert(document.querySelector("#pickkin-dialog-body")?.textContent || t("pickkin_is_being_prepared_for_app_store_review_please_check_back_"));
       }
     });
   });
@@ -97,9 +98,9 @@
     const showNode = (id, moveFocus = true) => {
       const done = id === "done";
       const node = done ? {
-        eyebrow: "That’s your pick.", title: lastPick,
-        body: "A little lighter already. In the app, your choice is saved in My decisions.",
-        actions: [{ label: "Try another dilemma", next: "another" }]
+        eyebrow: t("that_s_your_pick"), title: lastPick,
+        body: t("a_little_lighter_already_in_the_app_your_choice_is_saved_in_my_de"),
+        actions: [{ label: t("try_another_dilemma"), next: "another" }]
       } : example.nodes[id];
       if (!node) return;
       if (node.pick) lastPick = node.pick;
@@ -129,7 +130,7 @@
         button.dataset.pickkinNext = action.next;
         actions.append(button);
       });
-      announcement.textContent = `${node.eyebrow} ${node.title}${done ? " This example is complete." : ""}`;
+      announcement.textContent = `${node.eyebrow} ${node.title}${done ? " " + t("this_example_is_complete") : ""}`;
       if (moveFocus) card.focus({ preventScroll: true });
       if (!motion.matches && typeof card.animate === "function") card.animate([{ opacity: 0.35, transform: "translateY(4px)" }, { opacity: 1, transform: "translateY(0)" }], { duration: 180, easing: "ease-out" });
     };

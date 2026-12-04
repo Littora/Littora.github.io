@@ -1,7 +1,10 @@
 ---
+layout: cuddavi-document
+app_subpage: terms-of-service
 title: "Cuddavi Terms of Service"
 description: "Terms of Service for Cuddavi."
 permalink: /apps/cuddavi/terms-of-service/
+lang: en-US
 ---
 
 # Cuddavi Terms of Service

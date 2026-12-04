@@ -1,0 +1,20 @@
+ui:
+  skip_to_content: コンテンツにスキップ
+  favorite: お気に入り
+  visit_support: 訪問サポート
+  close_download_message: ダウンロードメッセージを閉じる
+  email_support: 電子メールサポート
+  download: ダウンロード
+  download_for: ダウンロード用
+  menu: メニュー
+  primary: プライマリー
+  support: サポート
+  what_s_new: 新着情報
+  privacy_policy: プライバシーポリシー
+  terms_of_service: 利用規約
+  littora_home: Littora ホーム
+  primary_navigation: プライマリナビゲーション
+  orin: Orin
+  free: 無料
+  contact_support: サポートに連絡する
+language: 言語

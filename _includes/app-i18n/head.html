@@ -1,0 +1,13 @@
+{% for language in site.data.app_i18n.locales %}
+  {% assign code = language[0] %}
+  {% capture locale_path %}{{ site.data[app_id].app.site_path }}{% unless code == 'en' %}{{ code }}/{% endunless %}{{ app_suffix }}{% endcapture %}
+  <link rel="alternate" hreflang="{{ code }}" href="{{ locale_path | absolute_url }}">
+  {% for alternate in language[1].alternates %}<link rel="alternate" hreflang="{{ alternate }}" href="{{ locale_path | absolute_url }}">{% endfor %}
+  {% if code == 'en' %}<link rel="alternate" hreflang="x-default" href="{{ locale_path | absolute_url }}">{% endif %}
+  {% unless code == app_locale %}<meta property="og:locale:alternate" content="{{ language[1].og }}">{% endunless %}
+{% endfor %}
+<link rel="stylesheet" href="{{ '/assets/app-i18n.css' | relative_url }}">
+{% include app-i18n/language-head.html app_id=app_id %}
+{% capture messages_json %}{"common":{{ app_common.ui | jsonify }},"ui":{{ app_copy.ui | jsonify }},"interaction":{{ app_copy.interaction | jsonify }}}{% endcapture %}
+<script type="application/json" data-app-i18n-messages>{{ messages_json | replace: '<', '\u003c' }}</script>
+<script src="{{ '/assets/app-i18n.js' | relative_url }}"></script>

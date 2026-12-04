@@ -1,7 +1,10 @@
 ---
+layout: cuddavi-document
+app_subpage: privacy-policy
 title: "Cuddavi Privacy Policy"
 description: "Privacy information for Cuddavi."
 permalink: /apps/cuddavi/privacy-policy/
+lang: en-US
 ---
 
 # Cuddavi Privacy Policy

@@ -1,0 +1,226 @@
+hero:
+  title: Pour les étapes
+  accent: qui vous façonnent.
+  description: Enregistrez les réalisations importantes, les tournants et les événements
+    de la vie. Affinez vos mots avec l'IA en option, choisissez une belle présentation
+    et créez une collection qui mérite d'être consultée.
+  note: Aucun compte requis. Votre collection reste sur votre appareil.
+examples:
+  graduation:
+    title: Mon diplôme
+    date: Juin 18, 2026
+    datetime: '2026-06-18'
+    category: Croissance personnelle
+    image: "/assets/became/became-horizon.svg"
+    description: Trois ans d'apprentissage, de nuits tardives et de travail régulier.
+      Aujourd’hui, j’ai obtenu mon diplôme, fier de l’engagement qu’il a fallu pour
+      arriver ici.
+  career:
+    title: Un nouveau chapitre dans ma carrière
+    date: Avril 7, 2026
+    datetime: '2026-04-07'
+    category: Carrière
+    image: "/assets/became/became-ascent.svg"
+    description: J'ai assumé un rôle pour lequel je travaillais depuis des années.
+      Une nouvelle responsabilité et une reconnaissance significative du chemin parcouru.
+  marathon:
+    title: Mon premier marathon
+    date: Octobre 20, 2025
+    datetime: '2025-10-20'
+    category: Croissance personnelle
+    image: "/assets/became/became-horizon.svg"
+    description: Après six mois d'entraînement constant, j'ai complété mon premier
+      marathon. Franchir la ligne d'arrivée a marqué une réalisation personnelle majeure
+      et l'accomplissement d'un objectif pour lequel je travaillais depuis des mois.
+presentations:
+- id: gallery
+  name: Galerie
+  description: Une couverture illustrée avec un titre saisissant. Donnez à la réalisation
+    son propre espace.
+- id: editorial
+  name: Éditorial
+  description: Une date réfléchie, un titre et une description. Laissez vos mots prendre
+    le dessus.
+- id: postcard
+  name: Carte postale
+  description: Une image magnifiquement encadrée avec une légende personnelle. Une
+    étape que vous pouvez partager.
+faqs:
+- question: Qu'est-ce qui appartient au Became ?
+  answer: 'Réalisations importantes, tournants et événements de la vie : un diplôme,
+    une étape importante dans votre carrière, une relation, une expérience significative
+    ou une décision qui a changé votre direction. Choisissez ce qui mérite un enregistrement
+    durable.'
+- question: Dois-je utiliser l’IA ?
+  answer: Non. Vous pouvez rédiger, modifier, enregistrer et choisir vous-même une
+    présentation. Ajoutez votre propre photo, conservez la couverture conçue ou choisissez
+    le raffinement et l'illustration de l'IA en option.
+- question: Puis-je utiliser le Became hors ligne ?
+  answer: L'enregistrement manuel, votre collection enregistrée et vos choix de présentation
+    fonctionnent hors ligne. La génération d'IA et les achats ou restaurations de
+    l’App Store nécessitent une connexion Internet.
+- question: Où sont conservés mes dossiers ?
+  answer: Vos enregistrements et photos restent dans l'application sur votre appareil
+    et sont inclus dans la sauvegarde de son appareil. Vous pouvez également exporter
+    et importer une sauvegarde Became dans Paramètres. Became ne nécessite pas de
+    compte et ne fournit pas de synchronisation de collection cloud.
+- question: Quels appareils et langues sont pris en charge ?
+  answer: Became est conçu pour iPhone avec iOS 17 ou version ultérieure. L'application
+    prend en charge l'anglais, l'allemand, le français, l'italien, le japonais, le
+    coréen et le bokmål norvégien.
+download_modal:
+  title: Became est presque prêt.
+  body: Became est soumis pour examen App Store. Vous pourrez le télécharger ici après
+    approbation. Veuillez revenir bientôt.
+  close: Je l'ai compris
+ui:
+  became_home: "← Accueil Became"
+  became_is_being_submitted_for_app_store_review_downloads_will_ope: Became est soumis
+    pour examen App Store. Les téléchargements s'ouvriront ici après approbation.
+    Pour obtenir de l'aide, envoyez un e-mail
+  your_personal_milestone_collection: Votre collection de jalons personnels
+  meet_became: Rencontrez Became
+  illustrative_examples_of_recorded_milestones: Exemples illustratifs de jalons enregistrés
+  worth: Ça vaut le coup
+  remembering: se souvenir.
+  illustrative_milestone_previews: Aperçus illustratifs des jalons.
+  some_things_deserve: Certaines choses méritent
+  a_lasting_record: un record durable.
+  personal_growth: Croissance personnelle
+  career: Carrière
+  relationships: Relations
+  experiences: Expériences
+  life_events: Événements de la vie
+  from_a_few_words_to_a_lasting_record: De quelques mots à un disque durable
+  simple_to_record: Simple à enregistrer.
+  meaningful_to_return_to: C'est significatif d'y revenir.
+  bring_the_significance_became_helps_you_give_it_shape: Apportez la signification.
+    Became vous aide à lui donner forme.
+  example_event_notes: Exemples de notes d'événement
+  event_notes: NOTES DE L'ÉVÉNEMENT
+  finished_my_first_marathon: J'ai terminé mon premier marathon.
+  six_months_of_training: Six mois de formation.
+  proud_i_kept_going: Fier d’avoir continué.
+  oct_20_2025: Octobre 20, 2025
+  start_in_your_own_words: Commencez avec vos propres mots.
+  describe_the_event_choose_a_date_and_add_a_category_a_few_details: Décrivez l'événement,
+    choisissez une date et ajoutez une catégorie. Quelques détails suffisent pour
+    commencer.
+  optional_ai_refinement: Affinement de l'IA en option
+  after_six_months_of_consistent_training_i_completed_my_first_mara: "« Après six
+    mois d’entraînement constant, j’ai bouclé mon premier marathon… »"
+  illustrative_refinement_always_editable: Raffinement illustratif · Toujours modifiable
+  give_the_details_their_due: Donnez aux détails ce qui leur est dû.
+  refine_your_description_and_create_an_illustration_with_ai_or_kee: Affinez votre
+    description et créez une illustration avec l'IA, ou conservez vos propres mots
+    et photo. Vous décidez.
+  my_first_marathon: Mon premier marathon
+  milestone_saved: Jalon enregistré
+  make_it_yours_keep_it: Faites-le vôtre. Gardez-le.
+  choose_a_presentation_review_the_title_and_description_and_save_b: Choisissez une
+    présentation, vérifiez le titre et la description, puis enregistrez. De beaux
+    disques, sous votre contrôle.
+  a_milestone_deserves_a_considered_design: Une étape importante mérite une conception
+    réfléchie
+  the_same_achievement: La même réalisation.
+  your_way_to_keep_it: Votre façon de le garder.
+  image_led_editorial_or_beautifully_framed_three_presentations_to_: Mené par l’image,
+    éditorial ou magnifiquement cadré. Trois présentations pour correspondre à l'importance
+    de votre étape importante.
+  choose_a_milestone_presentation: Choisissez une présentation marquante
+  all_three_styles_are_included_change_the_presentation_whenever_yo: Les trois styles
+    sont inclus. Changez la présentation quand vous le souhaitez.
+  interactive_illustration_of_the_app_s_card_styles: Illustration interactive des
+    styles de cartes de l'application.
+  illustrative_collection_preview: Aperçu de la collection illustrative
+  my_milestones: Mes jalons
+  your_progress_preserved: VOTRE PROGRÈS, PRÉSERVÉ
+  jun: JUIN
+  my_graduation: Mon diplôme
+  apr: TAEG
+  a_new_chapter_in_my_career: Un nouveau chapitre dans ma carrière
+  on_this_day: Ce jour-là
+  a_milestone_worth_revisiting: Une étape à revoir.
+  illustrative_collection_and_anniversary_preview: Collection illustrative et aperçu
+    anniversaire.
+  keep_the_perspective_you_ve_earned: Gardez la perspective que vous avez gagnée
+  look_back: Regardez en arrière.
+  see_how_far_you_ve_come: Voyez jusqu'où vous êtes venu.
+  a_collection_of_significant_events_easy_to_browse_and_beautiful_t: Une collection
+    d’événements marquants, faciles à parcourir et beaux à revisiter.
+  find_what_matters: Trouvez ce qui compte.
+  search_your_records_browse_by_category_or_return_to_your_favorite: Recherchez vos
+    enregistrements, parcourez par catégorie ou revenez à vos favoris.
+  let_anniversaries_bring_you_back: Laissez les anniversaires vous ramener.
+  revisit_a_milestone_on_the_date_it_happened: Revisitez une étape importante à la
+    date à laquelle elle s'est produite.
+  share_what_you_choose: Partagez ce que vous choisissez.
+  share_the_description_or_a_beautifully_rendered_milestone_card: Partagez la description
+    ou une carte d'étape magnifiquement rendue.
+  personal_by_design: Conception personnelle
+  your_records_your_device: Vos dossiers. Votre appareil.
+  no_account_or_social_feed_your_milestones_and_photos_stay_in_your: Pas de compte
+    ni de flux social. Vos jalons et photos restent dans votre collection locale,
+    avec une exportation et une importation de sauvegarde lorsque vous en avez besoin.
+  ai_is_your_choice_generation_sends_your_description_and_selected_: L'IA est votre
+    choix. Generation envoie votre description et le style sélectionné au service
+    AI après consentement. Vos photos importées ne sont jamais téléchargées.
+  begin_freely_create_more_with_premium: Commencez librement. Créez davantage avec
+    Premium.
+  room_for_every_milestone: De la place pour chaque étape.
+  start_with_your_first: Commencez par votre premier
+  finished_milestones_premium_gives_you_unlimited_milestones_with_f: jalons terminés.
+    Le Premium vous offre des jalons illimités, avec une prise en charge complète
+    de la rédaction, des photos et des présentations de lancement.
+  became_free: Became · Gratuit
+  a_thoughtful_place_to_begin: Un point de départ réfléchi.
+  finished_milestones_in_total: jalons terminés, au total
+  full_manual_writing_and_your_own_photos_for_the_first: Écriture manuelle complète
+    et vos propres photos pour la première
+  milestones: jalons
+  all_launch_presentations_for_the_first: Toutes les présentations de lancement pour
+    le premier
+  ai_text_generations_or_refinements_one_time_gift: Générations ou améliorations de
+    texte IA – cadeau unique
+  ai_illustrations_one_time_gift: Illustrations IA – cadeau unique
+  always_revisit_edit_use_basic_sharing_and_export_existing_milesto: Revoyez, modifiez,
+    utilisez toujours le partage de base et exportez les jalons existants
+  became_premium: Became Premium
+  more_possibilities_for_what_s_next: Plus de possibilités pour la suite.
+  unlimited_finished_milestones: Jalons terminés illimités
+  full_support_for_manual_writing_and_your_own_photos: Prise en charge complète de
+    l'écriture manuelle et de vos propres photos
+  all_launch_presentations: Toutes les présentations de lancement
+  ai_text_generations_or_refinements_each_month: Générations ou améliorations de texte
+    IA chaque mois
+  ai_illustrations_each_month: Illustrations d'IA chaque mois
+  monthly_or_yearly_subscription_in_the_app: Abonnement mensuel ou annuel dans l'application
+  free_milestone_and_ai_allowances_are_one_time_totals_text_and_ill: Les jalons gratuits
+    et les allocations IA sont des totaux uniques. Les allocations de texte et d’illustration
+    sont distinctes. Les requêtes IA échouées ne comptent pas. Les allocations mensuelles
+    d’IA non utilisées ne sont pas reportées. Les prix et les conditions d'abonnement
+    sont indiqués dans l'application.
+  a_few_things_to_know: Quelques choses à savoir
+  made_clear: C'est clair.
+  you_made_it_happen: Vous avez réussi.
+  make_a_record_of_it: Faites-en un enregistrement.
+  start_your_collection_of_milestones_with_became: Commencez votre collection de jalons
+    avec Became.
+  download_became_on_the_app_store: Téléchargez Became sur l’App Store
+  download_became_for_iphone: Télécharger Became pour iPhone
+  how_it_works: Comment ça marche
+  designs: Dessins
+  explore_became: Explorer Became
+  became_information: Informations Became
+  a_milestone_recorded: Un jalon, enregistré.
+interaction:
+  became_is_being_submitted_for_app_store_review_please_check_back_: Became est soumis
+    pour examen App Store. Veuillez revenir bientôt.
+structured_features:
+- Enregistrement d’une étape importante
+- Affinement du texte et illustrations IA en option
+- Présentations de galerie, d'éditorial et de cartes postales
+- Collection locale, recherche et favoris
+- Resurfaçage anniversaire
+- Partage d'images et de textes
+- Exportation et importation de sauvegarde

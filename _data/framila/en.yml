@@ -2,27 +2,263 @@ hero:
   eyebrow: A small studio for meaningful photos
   title: Some moments
   second_line: deserve a frame.
-  body: "Turn a photo you love into a beautifully framed keepsake. Add a story on the back. Keep it close, print it, or give it to someone who was there."
+  body: Turn a photo you love into a beautifully framed keepsake. Add a story on the
+    back. Keep it close, print it, or give it to someone who was there.
   secondary: Explore the frames
 story:
   title: The photo holds a moment.
   second_line: You hold the story.
-  body: "A place. A date. The words you don’t want to forget. Give your photograph a back, and keep its front beautifully simple."
-  quote: "You called it an ordinary afternoon. I think I’ll remember it forever."
+  body: A place. A date. The words you don’t want to forget. Give your photograph
+    a back, and keep its front beautifully simple.
+  quote: You called it an ordinary afternoon. I think I’ll remember it forever.
   place: Sunday, with you
   date: May 2024
 faq:
-  - question: Does Framila work offline?
-    answer: "Yes. Create, edit, save, and export on your device, without an account. Photos stored only in iCloud need to download first. Buying or restoring Premium connects to Apple."
-  - question: What can I make for free?
-    answer: "Start with Gallery, Keepsake, and Portrait. Customize the mat, colors, crop, caption, and date; add a story and real handwriting on the back. Save your work and export watermark-free PNGs at 1,600 pixels wide or a two-page A4 PDF."
-  - question: What does Premium add?
-    answer: "Heirloom, Noir, and Linen frames, two-photo Then & now compositions, and PNG exports at 3,200 pixels wide. Monthly and yearly subscriptions are available in the app, where you can see current prices. Saved Premium works remain editable and exportable when your subscription ends; new Premium designs require active access."
-  - question: Can I use my own handwriting?
-    answer: "Yes. Write or draw on the back with your finger. Your strokes become part of the keepsake and its export."
-  - question: Can I print or share both sides?
-    answer: "Export the front, the back, or both as separate PNGs. For printing, export a two-page A4 PDF with one side on each page, then use the system share sheet. Print sharpness depends on your original photo and crop. Framila does not provide physical frames or a print-delivery service."
-  - question: Where are my photos and keepsakes stored?
-    answer: "Your library stays on your device. Framila has no account, ads, app analytics, or developer cloud storage. Your original photo stays unchanged. Device backups follow your iOS settings; deleting Framila can remove its local library, so export important work to Files for safekeeping."
-  - question: Which devices and languages are supported?
-    answer: "Framila supports iPhone with iOS 17 or later. The app follows your system language and supports English, German, French, Italian, Japanese, Korean, and Norwegian Bokmål."
+- question: Does Framila work offline?
+  answer: Yes. Create, edit, save, and export on your device, without an account.
+    Photos stored only in iCloud need to download first. Buying or restoring Premium
+    connects to Apple.
+- question: What can I make for free?
+  answer: Start with Gallery, Keepsake, and Portrait. Customize the mat, colors, crop,
+    caption, and date; add a story and real handwriting on the back. Save your work
+    and export watermark-free PNGs at 1,600 pixels wide or a two-page A4 PDF.
+- question: What does Premium add?
+  answer: Heirloom, Noir, and Linen frames, two-photo Then & now compositions, and
+    PNG exports at 3,200 pixels wide. Monthly and yearly subscriptions are available
+    in the app, where you can see current prices. Saved Premium works remain editable
+    and exportable when your subscription ends; new Premium designs require active
+    access.
+- question: Can I use my own handwriting?
+  answer: Yes. Write or draw on the back with your finger. Your strokes become part
+    of the keepsake and its export.
+- question: Can I print or share both sides?
+  answer: Export the front, the back, or both as separate PNGs. For printing, export
+    a two-page A4 PDF with one side on each page, then use the system share sheet.
+    Print sharpness depends on your original photo and crop. Framila does not provide
+    physical frames or a print-delivery service.
+- question: Where are my photos and keepsakes stored?
+  answer: Your library stays on your device. Framila has no account, ads, app analytics,
+    or developer cloud storage. Your original photo stays unchanged. Device backups
+    follow your iOS settings; deleting Framila can remove its local library, so export
+    important work to Files for safekeeping.
+- question: Which devices and languages are supported?
+  answer: Framila supports iPhone with iOS 17 or later. The app follows your system
+    language and supports English, German, French, Italian, Japanese, Korean, and
+    Norwegian Bokmål.
+ui:
+  framila_home: Framila home
+  download_framila_on_the_app_store: Download Framila on the App Store
+  a_little_care_for_what_matters: A little care for what matters.
+  framila_information: Framila information
+  three_free_frames_to_begin_no_account_needed: Three free frames to begin. No account
+    needed.
+  a_memory_in_your_words: A MEMORY, IN YOUR WORDS
+  an_ordinary: An ordinary
+  afternoon: afternoon.
+  a_memory: A memory
+  forever: forever.
+  a_photograph: A photograph.
+  a_little_more_meaning: A little more meaning.
+  illustrative_keepsake_sample_photograph_story: Illustrative keepsake · sample photograph
+    & story
+  explore_what_makes_a_framila_keepsake: Explore what makes a Framila keepsake
+  a_frame_that_feels_right: A frame that feels right.
+  thoughtful_proportions_quiet_materials: Thoughtful proportions. Quiet materials.
+  your_story_on_the_back: Your story, on the back.
+  personal_words_real_handwriting: Personal words. Real handwriting.
+  made_to_leave_the_screen: Made to leave the screen.
+  share_or_print_no_watermark: Share or print. No watermark.
+  preview_a_free_frame_style: Preview a free frame style
+  choose_a_sample_photograph: Choose a sample photograph
+  milo_at_home_march_2024: Milo, at home · March 2024
+  illustrative_photos_frames_make_either_your_own: Illustrative photos & frames ·
+    make either your own
+  01_give_it_a_frame: 01 / Give it a frame
+  less_decoration: Less decoration.
+  more_photograph: More photograph.
+  considered_proportions_quiet_materials_room_to_breathe_start_with: Considered proportions.
+    Quiet materials. Room to breathe. Start with a complete composition, then make
+    every detail your own.
+  portrait_square_or_landscape: Portrait, square, or landscape
+  mat_width_muted_palettes_photo_inspired_colors: Mat width, muted palettes & photo-inspired
+    colors
+  keep_the_whole_photo_or_choose_your_crop: Keep the whole photo, or choose your crop
+  a_name_a_date_a_little_note_only_if_you_want: A name, a date, a little note — only
+    if you want
+  02_keep_the_words_too: 02 / Keep the words, too
+  a_handwriting_only_you_know: A handwriting only you know.
+  write_with_your_finger_a_signature_a_small_drawing_a_few_imperfec: Write with your
+    finger. A signature, a small drawing, a few imperfect words. Sometimes, those
+    are the best part.
+  make_something_personal: Make something personal
+  illustrative_handwritten_signature: Illustrative handwritten signature
+  the_story_behind_the_photo: The story behind the photo
+  flip_the_keepsake: Flip the keepsake
+  the_back_illustrative_story_handwriting: The back · illustrative story & handwriting
+  03_then_now: 03 / Then & now
+  two_photographs: Two photographs.
+  all_the_years_between: All the years between.
+  the_first_day_of_school_and_graduation_the_day_you_moved_in_and_t: The first day
+    of school and graduation. The day you moved in and the day you left. The same
+    place, years apart.
+  bring_two_photos_together_with_one_frame_their_dates_and_a_few_wo: Bring two photos
+    together with one frame, their dates, and a few words. Let the distance between
+    them tell its own story.
+  the_same_alpine_lake_in_early_summer_with_green_trees_and_a_rowin: The same alpine
+    lake in early summer, with green trees and a rowing boat
+  june_2018: June 2018
+  the_alpine_lake_in_autumn_with_golden_leaves_and_a_rowing_boat: The alpine lake
+    in autumn, with golden leaves and a rowing boat
+  october_2024: October 2024
+  the_same_lake_a_different_chapter: The same lake. A different chapter.
+  illustrative_two_photo_composition_sample_photos_dates: Illustrative two-photo composition
+    · sample photos & dates
+  from_your_camera_roll_to_something_more: From your camera roll to something more
+  keep_it_show_it: Keep it. Show it.
+  give_it_with_love: Give it with love.
+  a_finished_keepsake_is_made_to_leave_the_editor_decide_how_you_wa: A finished keepsake
+    is made to leave the editor. Decide how you want to hold on to it.
+  no_watermark: No watermark
+  a_collection_that_stays_close: A collection that stays close.
+  save_on_your_device_search_your_stories_find_a_favorite_and_retur: Save on your
+    device. Search your stories, find a favorite, and return to the moments that matter.
+  a_photo_a_story_or_both: A photo, a story, or both.
+  share_the_front_the_back_or_both_as_separate_images_no_watermark_: Share the front,
+    the back, or both as separate images. No watermark gets between your photo and
+    its meaning.
+  something_you_can_hold: Something you can hold.
+  export_a_two_page_a4_pdf_for_printing_slip_it_into_a_card_put_it_: Export a two-page
+    A4 PDF for printing. Slip it into a card, put it on the wall, or give it to someone
+    you love.
+  illustration_of_family_pet_and_travel_keepsakes_stored_in_a_local: Illustration
+    of family, pet and travel keepsakes stored in a local iPhone collection
+  my_memories: My memories
+  saved_on_this_iphone: Saved on this iPhone
+  then_now: Then & now
+  two_chapters_together: Two chapters, together
+  your_studio: Your studio
+  even_in_airplane_mode: Even in airplane mode.
+  illustrative_local_collection: Illustrative local collection
+  a_complete_studio_on_your_iphone: A complete studio, on your iPhone
+  your_studio_0588a7: Your studio.
+  wherever_you_are: Wherever you are.
+  on_a_long_journey_in_a_quiet_corner_somewhere_with_no_signal_turn: On a long journey.
+    In a quiet corner. Somewhere with no signal. Turn a photo into something meaningful,
+    from the first crop to the final export.
+  make_the_whole_keepsake_offline: Make the whole keepsake offline.
+  choose_a_frame_write_on_the_back_save_and_export_every_creative_s: Choose a frame,
+    write on the back, save, and export. Every creative step works without Wi-Fi.
+  your_collection_stays_on_your_iphone: Your collection stays on your iPhone.
+  no_account_to_open_no_ads_or_app_analytics_just_your_photos_your_: No account to
+    open. No ads or app analytics. Just your photos, your words, and a place to keep
+    them.
+  download_icloud_only_photos_first_purchases_and_restores_connect_: Download iCloud-only
+    photos first. Purchases and restores connect to Apple. Export valuable keepsakes
+    for safekeeping.
+  a_few_thoughtful_touches: A few thoughtful touches
+  one_photo_is_all_it_takes: One photo is all it takes.
+  choose_what_matters: Choose what matters.
+  a_person_a_place_a_wonderfully_ordinary_afternoon_pick_a_photo_fr: A person, a place,
+    a wonderfully ordinary afternoon. Pick a photo from your library.
+  give_it_a_little_care: Give it a little care.
+  find_its_frame_adjust_the_space_and_colors_add_a_date_a_story_or_: Find its frame.
+    Adjust the space and colors. Add a date, a story, or your handwriting.
+  make_it_a_keepsake: Make it a keepsake.
+  save_it_to_your_collection_export_share_or_print_it_whenever_you_: Save it to your
+    collection. Export, share, or print it whenever you’re ready.
+  begin_with_a_photograph: Begin with a photograph
+  meaning_comes_free: Meaning comes free.
+  more_possibilities_with_premium: More possibilities with Premium.
+  a_beautiful_place_to_start: A beautiful place to start.
+  everything_you_need_for_a_single_photo_keepsake: Everything you need for a single-photo
+    keepsake.
+  gallery_keepsake_portrait_frames: Gallery, Keepsake & Portrait frames
+  colors_mat_width_crop_caption_date: Colors, mat width, crop, caption & date
+  a_story_real_handwriting_on_the_back: A story & real handwriting on the back
+  local_collection_search_favorites: Local collection, search & favorites
+  1_600_pixel_png_two_page_a4_pdf_exports: 1,600-pixel PNG & two-page A4 PDF exports
+  a_wider_world_of_keepsakes: A wider world of keepsakes.
+  for_more_ways_to_tell_your_story: For more ways to tell your story.
+  everything_in_framila: Everything in Framila
+  heirloom_noir_linen_frames: Heirloom, Noir & Linen frames
+  two_photo_then_now_compositions: Two-photo Then & now compositions
+  3_200_pixel_png_exports: 3,200-pixel PNG exports
+  saved_premium_works_stay_editable_after_expiry: Saved Premium works stay editable
+    after expiry
+  monthly_or_yearly_current_prices_appear_in_the_app: Monthly or yearly. Current prices
+    appear in the app.
+  the_useful_details: The useful details
+  a_few_things: A few things
+  you_might_wonder: you might wonder.
+  framila_app_icon: Framila app icon
+  there_s_probably_a_photo_you_re_thinking_of: There’s probably a photo you’re thinking
+    of.
+  give_it: Give it
+  a_place_to_stay: a place to stay.
+  make_something_worth_keeping: Make something worth keeping.
+  for_iphone_ios_17_or_later: For iPhone · iOS 17 or later
+  the_frames: The frames
+  preview_photo: Preview %name% photo
+product:
+  styles:
+  - id: gallery
+    name: Gallery
+    premium: false
+    description: A fine, restrained frame. Generous ivory space. The photograph comes
+      first.
+  - id: keepsake
+    name: Keepsake
+    premium: false
+    description: Warm paper, a soft wooden edge, and room for a small, meaningful
+      note.
+  - id: portrait
+    name: Portrait
+    premium: false
+    description: A composed, formal setting for a name, a date, and a milestone worth
+      remembering.
+  - id: heirloom
+    name: Heirloom
+    premium: true
+    description: The quiet warmth of walnut.
+  - id: noir
+    name: Noir
+    premium: true
+    description: Charcoal and a fine brass edge.
+  - id: linen
+    name: Linen
+    premium: true
+    description: Soft, natural linen tones.
+  memories:
+    family:
+      label: Family
+      image: "/assets/framila/memory-family.webp"
+      alt: A mother and daughter sharing a quiet afternoon together in a sunlit garden
+      caption: Sunday, with you
+      date: May 2024
+      width: 900
+      height: 1125
+    companion:
+      label: Companion
+      image: "/assets/framila/memory-companion.webp"
+      alt: A golden retriever resting at a sunlit kitchen doorway
+      caption: Milo, at home
+      date: March 2024
+      width: 900
+      height: 1125
+    lake:
+      label: A place
+      image: "/assets/framila/memory-autumn.webp"
+      alt: A wooden boat on a quiet alpine lake, with golden trees and mountains
+      caption: A day by the lake
+      date: October 2024
+      width: 900
+      height: 1125
+interaction:
+  the_front_illustrative_keepsake: The front · illustrative keepsake
+structured_features:
+- Offline photo framing
+- Six frame collections
+- Personal stories and handwriting on the back
+- Two-photo Then & now compositions with Premium
+- Local library, search and favorites
+- Watermark-free PNG and two-page A4 PDF export

@@ -1,0 +1,246 @@
+hero:
+  title: 迷いを、ひとつ軽く。
+  body: あなたが迷っていることを言ってください。思慮深い後押しを受けて反応し、今日にふさわしい選択を見つけてください。
+features:
+- number: '01'
+  title: 角度を変えた質問。
+  body: 場合によっては、予期せぬ質問の 1 つが、他の長所と短所のリストでは分からなかったことに気づくのに役立ちます。
+- number: '02'
+  title: 押し戻せるピック。
+  body: Pickkin が味方になってその理由を教えてくれます。あなたの反応は、次のナッジをより有効なものにするのに役立ちます。
+- number: '03'
+  title: 2つの欲求を言葉にします。
+  body: 2 つのことがあなたを異なる方向に引っ張るときは、2 つの短い行で綱引きを見てください。次に、今日重要なことを選択します。
+steps:
+- number: '1'
+  title: あなたの小さなジレンマを話してください。
+  body: 一文で十分だ。計画、ちょっとした買い物、自由な午後など、行き詰まったところから始めましょう。
+- number: '2'
+  title: ナッジがどのように感じられるかを見てください。
+  body: 反応をタップしたり、押し返したり、ちょっとした詳細を追加したりできます。各ステップは、選択に焦点を当てるのに役立ちます。
+- number: '3'
+  title: ピックを作成します。一日を元気に過ごしましょう。
+  body: 提案を受け入れるか、独自の提案を選択します。 Pickkin は、決定した時点で終了します。
+faq:
+- question: どのような決定を下すことができますか?
+  answer: 日々の予定、ちょっとした買い物、やるべきこと、ちょっとした好み。結果をもたらす決定を、支援するのに最適な立場にある人々や専門家にもたらします。
+- question: ナッジはどのように選ばれるのでしょうか？
+  answer: Pickkin は、あなたが共有した内容を使用して、役立つ次のステップ、つまり明確な質問、理由を伴う提案、またはあなたが感じている魅力を説明する
+    2 行の短い行を選択します。モードを選択する必要はありません。
+- question: その提案が気に入らない場合はどうすればよいですか?
+  answer: 押し戻します。 Pickkin は、あなたの反応を利用して、何が重要なのか、どの状態が欠けているのかを明らかにします。推奨事項は出発点であり、最終的な選択はあなた次第です。
+- question: 無料で始められますか？
+  answer: はい。1週間に%free_nudges%が成功したAIの判定から始めましょう。Pickkin Premiumは、アプリで毎月、毎年のサブスクリプションで、月に%premium_nudges%を提供します。現在の価格と更新の詳細は、購読する前に表示されます。
+- question: 私の決定は、どこへ行くのですか?
+  answer: 保存した決定は、iPhoneにとどまります。AIのナッジを求めると、AIサービスとそのプロバイダにジレンマと関連するコンテキストが送信されます。アプリは、最初の要求の前にこれを説明します。意思決定履歴は現在、デバイス間で同期していません。
+- question: どの言語がサポートされていますか?
+  answer: 英語、ドイツ語、フランス語、イタリア語、日本語、韓国語、ノルウェー語ブークモール。 [設定] で言語を選択するか、iPhone の言語に従います。
+- question: オフラインでも動作しますか?
+  answer: AI ナッジにはインターネット接続が必要です。保存した決定はデバイス上で引き続き利用できます。
+download_modal:
+  title: そろそろ一緒に選ぶ時期が近づいてきました。
+  body: Pickkin は App Store のレビューを準備中です。承認後にここに戻ってダウンロードしてください。
+  close: 分かりました
+examples:
+- id: plans
+  label: 行くか、残るか？
+  dilemma: 疲れていますが、今夜の予定を逃したくないです。
+  nodes:
+    start:
+      eyebrow: 別の角度
+      title: もし今夜の予定がキャンセルになったらどう思いますか?
+      body: 質問を少し変えるだけで反応が明確になる場合があります。
+      actions:
+      - label: 安心した
+        next: rest
+      - label: がっかりした
+        next: visit
+    rest:
+      eyebrow: 今夜の私の選択
+      title: 滞在して充電してください。
+      body: あなたは疲れていて、キャンセルされた計画は安心感を感じるでしょう。
+      pick: 滞在して充電してください。
+      actions:
+      - label: これで行きましょう
+        next: done
+      - label: 完全ではありません
+        next: pushback
+    pushback:
+      eyebrow: もう少し明確にしましょう
+      title: 今でも何に惹かれますか？
+      body: あなたが諦めたくない部分は、より適切なものを見つけるのに役立ちます。
+      actions:
+      - label: 友達に会って
+        next: visit
+      - label: 充実した夜を過ごす
+        next: intentional
+    visit:
+      eyebrow: 欲しいものを少しだけ
+      title: ちょっと行ってみましょう。
+      body: 友達に会うことは、エネルギーを与える価値があるようです。短時間の出演をして、簡単に退場してください。
+      pick: ちょっと行ってみましょう。
+      actions:
+      - label: これで行きましょう
+        next: done
+      - label: 完全ではありません
+        next: pushback
+    intentional:
+      eyebrow: 良い夜の時間を確保してください
+      title: 滞在を計画的に感じてください。
+      body: お気に入りの映画、美味しいもの、早めの夜。静かな夜も、自分だけのもののように感じられます。
+      pick: 滞在を計画的に感じてください。
+      actions:
+      - label: これで行きましょう
+        next: done
+      - label: 完全ではありません
+        next: pushback
+- id: purchase
+  label: 買うか待つか？
+  dilemma: 私はこの一週間、これらのヘッドフォンを比較してきました。セール中ですが、私のはまだ使えます。
+  nodes:
+    start:
+      eyebrow: 私の最初の選択
+      title: 一日待ってください。
+      body: あなたのヘッドフォンはまだ機能しており、販売は緊急性を増しているようです。明日それらが欲しいかどうかを確認してください。
+      pick: 一日待ってください。
+      actions:
+      - label: それは正しいと感じます
+        next: done
+      - label: まだ誘惑されています
+        next: why
+    why:
+      eyebrow: 便利なちょっとした区別
+      title: 新しいペアは何を変えるでしょうか？
+      body: 使いそうなものと、手放すのが難しいものを分けてみましょう。
+      actions:
+      - label: 毎日の通勤に最適です
+        next: commute
+      - label: ほとんどが良い取引です
+        next: wait
+    commute:
+      eyebrow: 残しておく価値のある理由
+      title: 日々の違いを確認してください。
+      body: 可能であれば試してみてください。通勤時間が大幅に改善され、予算に合えば、それは購入する明確な理由になります。
+      pick: 決める前に試してみてください。
+      actions:
+      - label: これで行きましょう
+        next: done
+      - label: 再考する
+        next: why
+    wait:
+      eyebrow: 私の選択
+      title: この販売は見送りましょう。
+      body: 必要な変更に名前を付けていないので、自分が楽しむとすでに分かっていることに対してお金を払うのです。
+      pick: この販売は見送りましょう。
+      actions:
+      - label: これで行きましょう
+        next: done
+      - label: 再考する
+        next: why
+- id: weekend
+  label: 私の週末は？
+  dilemma: 週末はゆっくり過ごしたいけど、少し違う気分も味わいたい。
+  nodes:
+    start:
+      eyebrow: あなたの二面性
+      title: 今週末はどちらが近いと思いますか。
+      voices:
+      - label: 安らかな側面
+        text: 何も計画せずに起きたい。
+      - label: 好奇心旺盛な一面
+        text: 思い出に残る一日が欲しいです。
+      actions:
+      - label: ゆっくりとした朝
+        next: slow
+      - label: 何か違う
+        next: outing
+    slow:
+      eyebrow: 少し余地を残してください
+      title: 朝は開けておきましょう。
+      body: 一日をゆっくり始めましょう。後で出かけたくなったら、近くで簡単なものを一つ選びましょう。
+      pick: 朝は開けておきましょう。
+      actions:
+      - label: これで行きましょう
+        next: done
+      - label: 完全ではありません
+        next: start
+    outing:
+      eyebrow: ひとつの小さな冒険
+      title: 簡単な外出を 1 つ選んでください。
+      body: 新しいカフェ、少し歩いて違う場所、ちょっとした展示会。残りの日は自由に過ごしてください。
+      pick: 簡単な外出を 1 つ選んでください。
+      actions:
+      - label: これで行きましょう
+        next: done
+      - label: 完全ではありません
+        next: start
+ui:
+  back_to_pickkin: "← Pickkin ホーム"
+  pickkin_is_being_prepared_for_app_store_review_downloads_will_ope: Pickkin は App
+    Store のレビューを準備中です。承認後、ダウンロードがここで開きます。サポートが必要な場合は、電子メールで問い合わせてください
+  see_how_it_feels: どのように感じられるか見てみましょう
+  for_iphone: iPhone用
+  7_languages: 7 言語
+  free_to_start: 無料で始められる
+  a_little_preview: ちょっとしたプレビュー
+  choose_a_sample_dilemma: ジレンマのサンプルを選択してください
+  a_sample_dilemma_your_own_starts_in_the_app: ジレンマのサンプル。あなた自身のものはアプリから始まります。
+  a_little_clarity_can: 少し透明になると、
+  change_your_whole_day: 一日中 変えて
+  sometimes_you_need_a_new_angle_sometimes_you_need_someone_to_make: 時には新しい角度が必要になることもあります。場合によっては、最初の選択をする人が必要になることがあります。
+    Pickkin がそこであなたに会います。
+  from_maybe: "「もしかしたら」から"
+  to_let_s_do_that: "「そうしよう」というものです"
+  try_the_little_preview: ちょっとしたプレビューを試してみる
+  pickkin_s_iphone_screen_presents_two_sides_of_tonight_s_plans_and: Pickkin の iPhone
+    画面には、今夜の計画の 2 つの側面と 2 つの単純な反応が、一度に 1 枚のカードで表示されます。
+  one_little_step_at_a_time: 少しずつ一歩ずつ。
+  an_example_saved_decision_tonight_s_plans_stay_in_and_recharge: '保存された決定の例: 今夜の計画、このまま滞在して充電する。'
+  tonight_s_plans: 今夜の予定
+  stay_in_and_recharge: 滞在して充電してください。
+  decided_a_little_lighter: 決めた。少し軽くなりました。
+  a_choice_you_can_come_back_to: 戻れる選択。
+  settled_saved: 決済され、保存され、
+  and_off_your_mind: そして、あなたの心をオフ。
+  your_decisions_have_a_home_in_my_decisions_keep_your_choice_and_a: あなたの決定は私の決定に家を持っています.
+    あなたの選択とオプションの小さな次のステップを維持し、その後、あなたの一日の残りの部分に戻ります。
+  saved_decisions_stay_on_your_iphone: 保存された決定は iPhone に残ります。
+  a_little_help: ちょっとしたお手伝い。
+  room_for_more: もっと余裕を。
+  start_free_choose_premium_when_you_d_like_more_room_to_decide: 無料で始めましょう。もっと自由に決めたい場合は、Premium
+    をお選びください。
+  nudges_a_week: 週に1回
+  all_three_kinds_of_nudges: ナッジは全3種類。
+  your_reactions_your_saved_decisions: あなたの反応と 救われた決断です
+  pickkin_premium: Pickkin Premium
+  nudges_a_month: 月に1回
+  a_little_more_room_to_work_things_out: もう少し工夫する余地があります。
+  monthly_or_annual_in_the_app: 毎月または毎年、アプリで。
+  a_nudge_counts_when_an_ai_reply_succeeds_subscription_prices_and_: ナッジは、AI の応答が成功したときにカウントされます。サブスクリプション価格と更新の詳細はアプリに表示されます。
+  little_questions: ちょっとした質問。
+  clear_answers: 明確な答え。
+  ask_us_something: 何か質問してください
+  your_next_little_choice: 次の小さな選択は
+  could_feel_a_little_lighter: 少し軽い感じがします
+  say_what_you_re_torn_between_we_ll_take_it_one_nudge_at_a_time: あなたが迷っていることを言ってください。一度に
+    1 つずつ対処していきます。
+  for_the_little_decisions_in_a_full_real_life: 充実した現実生活における小さな決断のために。
+  download_on_the: でダウンロードしてください
+  pickkin_app_icon: Pickkinのアプリアイコン
+  download_pickkin_on_the_app_store: App Store で Pickkin をダウンロード
+  pickkin_home: Pickkin ホーム
+  pickkin_navigation: Pickkinナビゲーション
+  pickkin_information: Pickkin情報
+interaction:
+  pickkin_is_being_prepared_for_app_store_review_please_check_back_: Pickkin は App
+    Store のレビューを準備中です。承認後に再度ご確認ください。
+  that_s_your_pick: それはあなたの選択です。
+  a_little_lighter_already_in_the_app_your_choice_is_saved_in_my_de: もう少し軽くなりました。アプリでは、あなたの選択は「私の決定」に保存されます。
+  try_another_dilemma: 別のジレンマを試してみる
+  this_example_is_complete: この例は完了です。
+structured_features:
+- 状況に応じた意思決定のナッジ
+- 優先順位を明確にする質問
+- 理由付きの提案
+- 選択を前進させる反応
+- ローカルの決定履歴

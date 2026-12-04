@@ -1,2 +1,2 @@
 {% assign app = site.data.yonderkin.app %}
-<a class="{{ include.class | default: 'button' }}" href="{{ app.app_store_url | escape }}" rel="external">Download</a>
+<a class="{{ include.class | default: 'button' }}" href="{{ app.app_store_url | escape }}" rel="external">{{ app_common.ui.download | escape }}</a>

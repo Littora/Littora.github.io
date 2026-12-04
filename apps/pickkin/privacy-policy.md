@@ -1,5 +1,6 @@
 ---
-layout: pickkin
+app_subpage: privacy-policy
+layout: pickkin-document
 lang: en-US
 title: "Pickkin Privacy Policy"
 description: "Privacy information for Pickkin."

@@ -1,10 +1,12 @@
 ---
+app_subpage: terms-of-service
 favicon: /assets/yonderkin/yonderkin-icon-current.png
 apple_touch_icon: /assets/yonderkin/yonderkin-icon-current.png
-layout: yonderkin
+layout: yonderkin-document
 title: "Yonderkin Terms of Service"
 description: "Read Yonderkin’s Terms of Service, including eligibility, subscriptions, AI-generated content, acceptable use, privacy, and App Store terms."
 permalink: /apps/yonderkin/terms-of-service/
+lang: en-US
 ---
 
 # Yonderkin Terms of Service

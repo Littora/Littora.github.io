@@ -1,7 +1,10 @@
 ---
+layout: momentlet-document
+app_subpage: terms-of-service
 title: "Momentlet Terms of Service"
 description: "Terms of Service for the Momentlet iOS app and related image-generation services."
 permalink: /apps/momentlet/terms-of-service/
+lang: en-US
 ---
 
 # Momentlet Terms of Service

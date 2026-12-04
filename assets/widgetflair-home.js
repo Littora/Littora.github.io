@@ -41,7 +41,7 @@
         if (!dialog.open) dialog.showModal();
         document.body.classList.add("wf-modal-open");
       } else {
-        window.alert(document.querySelector("#wf-dialog-body")?.textContent || "WidgetFlair is getting ready for its first App Store release. Please check back when it’s available.");
+        window.alert(document.querySelector("#wf-dialog-body")?.textContent || "WidgetFlair");
       }
     });
   });
@@ -90,7 +90,7 @@
     });
     document.querySelectorAll("[data-wf-live-widget]").forEach((widget) => { widget.dataset.palette = selected.dataset.wfPalette; });
     paletteControls.querySelector("[data-wf-palette-name]").textContent = selected.dataset.wfPaletteLabel;
-    if (announcement) announcement.textContent = `Studio clock preview: ${selected.dataset.wfPaletteLabel} palette.`;
+    if (announcement) announcement.textContent = announcement.dataset.wfPaletteMessage.replace("%color%", selected.dataset.wfPaletteLabel);
   });
   document.querySelector("[data-wf-water-add]")?.addEventListener("click", (event) => {
     const button = event.currentTarget;
@@ -100,8 +100,9 @@
     counter.textContent = String(count);
     widget.querySelector("[data-wf-water-fill]").style.width = `${count / 8 * 100}%`;
     button.disabled = count === 8;
-    widget.querySelector("[data-wf-water-caption]").textContent = count === 8 ? "your daily goal reached" : "glasses today";
-    if (announcement) announcement.textContent = `Water ritual example: ${count} of 8 glasses.${count === 8 ? " Your daily goal is reached." : ""}`;
+    const caption = widget.querySelector("[data-wf-water-caption]");
+    if (count === 8) caption.textContent = caption.dataset.wfGoalCaption;
+    if (announcement) announcement.textContent = announcement.dataset.wfWaterMessage.replace("%count%", count) + (count === 8 ? ` ${caption.dataset.wfGoalCaption}` : "");
   });
   const filters = document.querySelector("[data-wf-filters]");
   const cards = Array.from(document.querySelectorAll("[data-wf-category]"));
@@ -114,6 +115,6 @@
       card.hidden = selected.dataset.wfFilter !== "all" && selected.dataset.wfFilter !== card.dataset.wfCategory;
     });
     const status = document.querySelector("[data-wf-filter-status]");
-    if (status) status.textContent = selected.dataset.wfFilter === "all" ? status.dataset.wfAllStatus : `${selected.textContent.trim()} — selected previews. Discover more in the app.`;
+    if (status) status.textContent = selected.dataset.wfFilter === "all" ? status.dataset.wfAllStatus : status.dataset.wfCategoryStatus.replace("%category%", selected.textContent.trim());
   });
 })();

@@ -1,5 +1,6 @@
 ---
-layout: minglewild
+app_subpage: support
+layout: minglewild-document
 lang: en
 title: "Minglewild Support"
 description: "Get help with Minglewild feeds, follows, AI replies, chats, and subscriptions. Contact Littora support."
@@ -7,15 +8,9 @@ image: /assets/minglewild/minglewild-icon.png
 permalink: /apps/minglewild/support/
 ---
 
-<p class="mw-eyebrow">Minglewild · Support</p>
+{% include app-i18n/locale.html %}
 
-# A little help for your universe.
-
-<p class="mw-document__lead">A question, an idea, or something that isn’t working? We’d love to hear from you.</p>
-
-<p><a class="mw-button mw-button--primary" href="https://discord.gg/PjFsDt6Nzw">Discord support<img class="mw-icon" src="{{ '/assets/minglewild/icons/arrow-up-right.svg' | relative_url }}" width="20" height="20" alt=""></a></p>
-
-Or write to **[littoraart@gmail.com](mailto:littoraart@gmail.com?subject=Minglewild%20Support)**.
+{% include app-support/introduction.html app_id="minglewild" %}
 
 <nav class="mw-help-nav" aria-label="Support topics"><a href="#feed-help">Feed &amp; replies</a><a href="#premium-help">Premium</a><a href="#data-help">Your data</a></nav>
 
@@ -43,7 +38,7 @@ Your posts are part of your personal universe and aren’t shared with other use
 
 Reading existing content, Discover, character profiles, following, character memory and life continuity, and data controls are included on both plans. Premium expands new content and interaction limits and adds premium appearance choices.
 
-{% for benefit in site.data.minglewild.app.premium.benefits %}
+{% for benefit in app_copy.product.premium.benefits %}
 - **{{ benefit.name }}:** {{ benefit.free }} on Free; {{ benefit.premium }} on Premium.{% if benefit.note %} {{ benefit.note }}{% endif %}
 {% endfor %}
 
@@ -51,7 +46,7 @@ Daily limits apply across your personal universe and reset each day. AI-generate
 
 ### What does Premium cost?
 
-The current US reference prices are **{{ site.data.minglewild.app.premium.monthly_price }} per month** or **{{ site.data.minglewild.app.premium.yearly_price }} per year**. Regional prices and the full purchase terms are shown in the app. Subscriptions renew automatically unless canceled.
+The current US reference prices are **{{ app_copy.product.premium.monthly_price }} per month** or **{{ app_copy.product.premium.yearly_price }} per year**. Regional prices and the full purchase terms are shown in the app. Subscriptions renew automatically unless canceled.
 
 ### Restore or manage a subscription
 
@@ -67,13 +62,4 @@ Posts, threads, and chats are stored locally on your device. They don’t curren
 
 Open **Profile → Activity and Data** in the app. You can export your activity or use the deletion options there. These controls are available on the free plan, too. Keep an export before removing the app if you want a copy of your local history.
 
-## Help us understand what happened
-
-Include your iPhone model, iOS version, Minglewild version, and a short description of the issue. A screenshot can help; please leave out private conversations and security credentials.
-
-## Keep exploring
-
-- [Minglewild home]({{ '/apps/minglewild/' | relative_url }})
-- [What’s New]({{ '/apps/minglewild/whats-new/' | relative_url }})
-- [Privacy Policy]({{ '/apps/minglewild/privacy-policy/' | relative_url }})
-- [Terms of Service]({{ '/apps/minglewild/terms-of-service/' | relative_url }})
+{% include app-support/information.html app_id="minglewild" %}

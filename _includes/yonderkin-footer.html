@@ -3,14 +3,17 @@
   <div class="shell yonderkin-footer__grid">
     <div>
       <a class="site-brand site-brand--footer" href="https://littora.art/"><span class="site-brand__name">{% include littora-logo.html color="white" weight="regular" %}</span></a>
-      <p>Thoughtful software for inner and shared worlds.</p>
+      <p>{{ app_copy.ui.thoughtful_software_for_inner_and_shared_worlds | escape }}</p>
     </div>
-    <nav aria-label="Yonderkin legal and support links">
-      <a href="{{ '/apps/yonderkin/support/' | relative_url }}">Support</a>
-      <a href="{{ '/apps/yonderkin/privacy-policy/' | relative_url }}">Privacy</a>
-      <a href="{{ '/apps/yonderkin/terms-of-service/' | relative_url }}">Terms</a>
-      <a href="{{ '/apps/yonderkin/whats-new/' | relative_url }}">What’s new</a>
+    <nav aria-label="{{ app_copy.ui.yonderkin_legal_and_support_links | escape }}">
+      <a href="{{ app_root | append: 'support/' | relative_url }}">{{ app_common.ui.support | escape }}</a>
+      <a href="{{ app_root | append: 'privacy-policy/' | relative_url }}">{{ app_copy.ui.privacy | escape }}</a>
+      <a href="{{ app_root | append: 'terms-of-service/' | relative_url }}">{{ app_copy.ui.terms | escape }}</a>
+      <a href="{{ app_root | append: 'whats-new/' | relative_url }}">{{ app_copy.ui.what_s_new | escape }}</a>
     </nav>
   </div>
+  {% if page.yonderkin_home %}
+    <div class="shell app-language-slot">{% include app-i18n/language-menu.html app_id="yonderkin" footer=true dark=true %}</div>
+  {% endif %}
 </footer>
 

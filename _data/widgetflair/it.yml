@@ -1,0 +1,280 @@
+common:
+  skip: Vai al contenuto
+  home: Home di WidgetFlair
+  download: Scarica
+  download_for: Scarica per
+  app_store: Scarica WidgetFlair sull’App Store
+  download_label: Scarica WidgetFlair per iPhone
+  free: Gratis
+  premium: Premium
+  icon_alt: Icona dell’app WidgetFlair
+nav:
+  menu: Menu
+  primary: Navigazione principale
+  widgets: Widget
+  explore: Esplora i widget
+  language: Lingua
+footer:
+  label: Informazioni su WidgetFlair
+  support: Assistenza
+  whats_new: Novità
+  privacy: Informativa sulla privacy
+  terms: Termini di servizio
+hero:
+  title: Un tocco di stile.
+  second_line: Ogni giorno.
+  body: 'Splendidi widget offline per il tuo iPhone. Orologi soleggiati, un giardino
+    tascabile, uno scaffale di lettura e piccoli rituali quotidiani: uno schermo che
+    ti somiglia.'
+  secondary: Trova il tuo stile
+  notes:
+  - Design gratuiti per iniziare
+  - Funziona offline
+  - Senza account
+preview:
+  label: Anteprime interattive dei design di WidgetFlair
+  clock_label: 'Anteprima Orologio Studio: le 10:08 di lunedì 5 ottobre'
+  quote_label: 'Anteprima Pensiero del giorno: Lascia spazio alla meraviglia'
+  note_label: 'Anteprima Piccola nota: Fai spazio a un po’ di gioia'
+  try_color: Prova un colore
+  choose_palette: Scegli una palette per Orologio Studio
+  palette_label: Palette %color%
+  note: Anteprime illustrative. I tuoi design, i tuoi dettagli.
+  palette_message: 'Anteprima Orologio Studio: palette %color%.'
+  water_message: 'Esempio Rituale dell’acqua: %count% bicchieri su 8.'
+  water_label: Esempio interattivo Rituale dell’acqua
+  date: LUN 5 OTT
+  quote: Lascia spazio alla meraviglia.
+  reminder: Un piccolo promemoria
+  note_text: Fai spazio a un po’ di gioia.
+  water_add: Registra un bicchiere in questo esempio
+  water_goal: Hai raggiunto l’obiettivo giornaliero.
+  water_caption: bicchieri oggi
+palettes:
+  butter: Burro
+  cream: Crema
+  lavender: Lavanda
+  clay: Argilla
+  forest: Foresta
+  midnight: Mezzanotte
+  sky: Cielo
+  peach: Pesca
+  rose: Rosa
+proof:
+  label: WidgetFlair in breve
+  items:
+  - title: Una collezione
+    body: in crescita
+  - title: La tua
+    body: palette
+  - title: Design per Home
+    body: e schermata di blocco
+  - title: Widget
+    body: offline
+gallery:
+  title: Un piccolo spazio. Tante possibilità.
+  body: Un momento preferito, la tua prossima avventura, un piccolo compagno. Ecco
+    alcuni preferiti da una collezione che continuerà ad arricchirsi di design e idee.
+    Scoprila tutta nell’app.
+  status: Una selezione di preferiti. Scopri di più nell’app.
+  filter_label: Filtra la collezione di widget
+  category_status: "%category% — anteprime selezionate. Scopri di più nell’app."
+  image_alt: "%name% — design di esempio realizzato da WidgetFlair"
+  footnote: Design di esempio dell’app, mostrati in inglese con attività e contenuti
+    dimostrativi. Personalizzali nei formati piccolo, medio o grande; i design compatibili
+    si adattano anche alla schermata di blocco.
+  filters:
+  - id: all
+    label: Tutte le anteprime
+  - id: clocks
+    label: Orologi
+  - id: dates
+    label: Date
+  - id: productivity
+    label: Produttività
+  - id: wellbeing
+    label: Benessere
+  - id: playful
+    label: Gioco
+  - id: inspiration
+    label: Ispirazione
+  - id: progress
+    label: Progressi
+templates:
+  studioClock:
+    name: Orologio Studio
+    description: Un quadrante senza tempo, una palette fresca.
+  digitalClock:
+    name: Digitale delicato
+    description: L’ora, con splendida semplicità.
+  horizonClock:
+    name: Ora dorata
+    description: La tua ora sopra un paesaggio di carta baciato dal sole.
+  windowClock:
+    name: Ore alla finestra
+    description: L’ora in una finestra illustrata e soleggiata.
+  worldClock:
+    name: Tra i fusi orari
+    description: Resta vicino a chi ami, ovunque sia.
+  calendar:
+    name: Calendario
+    description: Il tuo mese a colpo d’occhio.
+  countdown:
+    name: Qualcosa da aspettare
+    description: Tieni vicino il tuo prossimo bel momento.
+  travelTicket:
+    name: Prossima fermata
+    description: La tua prossima avventura su un biglietto tutto tuo.
+  note:
+    name: Piccola nota
+    description: Le parole che vuoi tenere in vista.
+  checklist:
+    name: Piccole vittorie
+    description: Qualche priorità. Un po’ più di chiarezza.
+  readingShelf:
+    name: Scaffale di lettura
+    description: Un segnalibro per seguire i tuoi progressi.
+  hydration:
+    name: Rituale dell’acqua
+    description: Piccoli sorsi. Un ritmo quotidiano.
+  gratitudeJar:
+    name: Barattolo della gratitudine
+    description: Conserva ogni giorno un piccolo momento felice.
+  pocketGarden:
+    name: Giardino tascabile
+    description: Una piccola abitudine. Un giardino che cresce con te.
+  moodBloom:
+    name: Fiore dell’umore
+    description: Dai un colore a oggi. Tieni vicina una settimana di emozioni.
+  pixelPet:
+    name: Compagno tascabile
+    description: Un piccolo amico in pixel che rispecchia il tuo umore di oggi.
+  decisionPebble:
+    name: Una piccola avventura
+    description: Le tue possibilità, con una scelta giocosa.
+  fortuneCookie:
+    name: Un piccolo messaggio di fortuna
+    description: Apri un piccolo pensiero gentile per oggi.
+  quote:
+    name: Pensiero del giorno
+    description: Un pensiero tranquillo per ogni giorno.
+  photo:
+    name: Cornice fotografica
+    description: Una foto del cuore, sempre vicina.
+  paperVoyage:
+    name: Viaggio di carta
+    description: Una piccola fuga dipinta, con parole che viaggiano con te.
+  dayProgress:
+    name: Un po’ di più oggi
+    description: Fai spazio a ciò che conta.
+  yearProgress:
+    name: L’anno in punti
+    description: Guarda l’anno prendere forma.
+  waffleDay:
+    name: Giornata waffle
+    description: Ventiquattro quadratini. Una vista golosa della tua giornata.
+offline:
+  title: Belli da vedere.
+  second_line: Pronti ovunque.
+  body: Nel tragitto del mattino. Sopra le nuvole. Dove non c’è campo. I tuoi widget
+    sono pronti a seguire la tua giornata.
+  items:
+  - Crea, personalizza e usa i widget offline
+  - I design salvati e i contenuti personali restano sul dispositivo
+  - Niente account, pubblicità o analisi d’uso dell’app
+  note: Acquisti e ripristini si collegano ad Apple. Le foto solo su iCloud potrebbero
+    dover essere scaricate prima.
+how:
+  title: Pochi tocchi. Uno schermo tuo.
+  steps:
+  - number: '01'
+    title: Trova il tuo preferito
+    body: Esplora i design per categoria o parti da una selezione curata. Visualizza
+      ogni design gratis.
+  - number: '02'
+    title: Aggiungi il tuo stile
+    body: Scegli palette e dimensione. Aggiungi parole, una foto, una data o un obiettivo,
+      poi salva.
+  - number: '03'
+    title: Fallo sentire a casa
+    body: Aggiungi WidgetFlair dalla galleria widget del dispositivo, poi seleziona
+      il design salvato in Modifica widget.
+  compatibility: Design per Home e schermata di blocco compatibile
+  guide: Leggi la guida alla configurazione
+premium:
+  title: Inizia gratis.
+  second_line: Di più con Premium.
+  body: I preferiti quotidiani per iniziare. Un mondo di design in crescita da fare
+    tuo.
+  free:
+    title: I tuoi essenziali quotidiani.
+    headline: I preferiti di ogni giorno.
+    emphasis: Gratis, per te.
+    items:
+    - Orologi, calendario, note, piccoli rituali e altro
+    - Tutte le palette di colori
+    - Anteprima gratuita dell’intera collezione
+    - Formati piccolo, medio e grande
+    - Uso offline e libreria personale
+  paid:
+    title: Un tocco di personalità in più.
+    headline: L’intera collezione.
+    emphasis: Più modi per essere te.
+    items:
+    - Tutto della collezione gratuita
+    - Orologi illustrati, scaffali di lettura, giardini e design giocosi
+    - Nuovi design Premium aggiunti durante l’abbonamento attivo
+    - I design salvati funzionano offline e restano modificabili dopo la fine di Premium
+  note: Abbonamento mensile o annuale. I prezzi attuali sono indicati nell’app.
+faq_heading:
+  title: I piccoli
+  second_line: dettagli.
+  help: Serve una mano?
+  link: Siamo qui per aiutarti.
+faq:
+- question: WidgetFlair funziona offline?
+  answer: Sì. Esplorare, modificare, salvare e usare i widget funziona offline. L’acquisto
+    o il ripristino di Premium usa l’App Store di Apple e richiede Internet. Una foto
+    solo su iCloud potrebbe dover essere scaricata prima dell’uso offline.
+- question: Cosa è incluso gratis?
+  answer: Inizia con Orologio Studio, Digitale delicato, Calendario, Piccola nota,
+    Piccole vittorie, Rituale dell’acqua, Barattolo della gratitudine, Compagno tascabile,
+    Pensiero del giorno e Un po’ di più oggi. Sono disponibili tutte le palette e
+    le dimensioni per la Home, con anteprima gratuita dell’intera collezione.
+- question: Cosa sblocca Premium?
+  answer: Crea e personalizza ogni design della collezione, inclusi orologi illustrati,
+    progressi di lettura, scelte giocose, fiori dell’umore e giardini delle abitudini.
+    Include anche i nuovi design Premium aggiunti durante l’abbonamento attivo. Continueremo
+    ad ampliare la collezione senza promettere un calendario fisso.
+- question: Come aggiungo un widget alla Home?
+  answer: Salva prima il design in WidgetFlair. Tieni premuta la Home, tocca Modifica
+    → Aggiungi widget (o +) e scegli WidgetFlair. Poi tieni premuto il widget aggiunto,
+    tocca Modifica widget e scegli il design salvato. Il salvataggio nell’app non
+    aggiunge automaticamente il widget.
+- question: Posso usare i widget nella schermata di blocco?
+  answer: I design compatibili supportano formati in linea, circolari e rettangolari.
+    I formati disponibili dipendono dal design e dal dispositivo; la guida nell’app
+    indica quelli compatibili.
+- question: Posso interagire con i widget?
+  answer: I design compatibili permettono di registrare acqua, spuntare una priorità,
+    segnare un’abitudine, avviare un timer di concentrazione, registrare l’umore,
+    girare una pagina o scegliere una piccola avventura. Alcuni contenuti, come le
+    note di gratitudine, si modificano nell’app. iOS controlla i tempi di aggiornamento.
+- question: Cosa succede se interrompo Premium?
+  answer: I design salvati restano nella libreria, funzionano offline e rimangono
+    modificabili. Per creare nuovi design Premium serve un abbonamento attivo.
+- question: Quali dispositivi e lingue sono supportati?
+  answer: WidgetFlair supporta iPhone con iOS 17 o successivo. Scegli inglese, tedesco,
+    francese, italiano, giapponese, coreano o norvegese bokmål in I miei widget →
+    Impostazioni → Lingua dell’app, oppure segui la lingua del sistema.
+closing:
+  title: Uno schermo
+  second_line: che ti somiglia.
+  body: Un po’ utile. Un po’ bello. Un tocco di stile.
+download_modal:
+  title: Quasi sulla tua Home.
+  body: WidgetFlair si prepara al primo lancio sull’App Store. Il download sarà disponibile
+    qui non appena l’app uscirà. Torna presto.
+  close: Ho capito
+  dismiss: Chiudi il messaggio di download
+  contact: Domande? Scrivici

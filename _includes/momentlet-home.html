@@ -1,4 +1,5 @@
-{% assign copy = site.data.momentlet.en %}
+{% include app-i18n/locale.html %}
+{% assign copy = app_copy %}
 {% assign app = site.data.momentlet.app %}
 <main id="main-content" class="momentlet-main">
   <section class="momentlet-hero" aria-labelledby="momentlet-hero-title">
@@ -13,19 +14,19 @@
         <p class="momentlet-hero__note">{{ copy.hero.note }}</p>
       </div>
 
-      <div class="momentlet-hero__visual reveal" aria-label="Illustrative Momentlet creation preview">
+      <div class="momentlet-hero__visual reveal" aria-label="{{ app_copy.ui.illustrative_momentlet_creation_preview | escape }}">
         <div class="momentlet-composer">
           <div class="momentlet-composer__topline">
             <span class="momentlet-composer__brand"><img src="{{ '/assets/momentlet/momentlet-icon.png' | relative_url }}" width="30" height="30" alt="">Momentlet</span>
           </div>
-          <p class="momentlet-composer__question">What would you like to keep?</p>
+          <p class="momentlet-composer__question">{{ app_copy.ui.what_would_you_like_to_keep | escape }}</p>
           <p class="momentlet-composer__answer">{{ copy.hero.preview_description }}</p>
-          <div class="momentlet-composer__styles" aria-label="Selected visual feeling">
-            <span data-active>Natural</span><span>Cinematic</span><span>Editorial</span>
+          <div class="momentlet-composer__styles" aria-label="{{ app_copy.ui.selected_visual_feeling | escape }}">
+            <span data-active>{{ app_copy.ui.natural | escape }}</span><span>{{ app_copy.ui.cinematic | escape }}</span><span>{{ app_copy.ui.editorial | escape }}</span>
           </div>
           <figure class="momentlet-composer__result">
-            <img src="{{ '/assets/momentlet/moment-natural.jpg' | relative_url }}" alt="A quiet coastal table with two cups after rain at sunset" width="1200" height="900">
-            <figcaption><span>{{ copy.hero.preview_label }}</span><span>Today</span></figcaption>
+            <img src="{{ '/assets/momentlet/moment-natural.jpg' | relative_url }}" alt="{{ app_copy.ui.a_quiet_coastal_table_with_two_cups_after_rain_at_sunset | escape }}" width="1200" height="900">
+            <figcaption><span>{{ copy.hero.preview_label }}</span><span>{{ app_copy.ui.today | escape }}</span></figcaption>
           </figure>
         </div>
       </div>
@@ -40,7 +41,7 @@
       </div>
       <div class="momentlet-keepsake reveal">
         <figure>
-          <img src="{{ '/assets/momentlet/moment-keepsake.jpg' | relative_url }}" alt="A finished Momentlet keepsake showing two cups beside the sea after rain" loading="lazy" width="1448" height="1086">
+          <img src="{{ '/assets/momentlet/moment-keepsake.jpg' | relative_url }}" alt="{{ app_copy.ui.a_finished_momentlet_keepsake_showing_two_cups_beside_the_sea_aft | escape }}" loading="lazy" width="1448" height="1086">
           <figcaption>
             <strong>{{ copy.opening.artwork_title }}</strong>
             <small>{{ copy.opening.artwork_note }}</small>
@@ -92,15 +93,15 @@
   <section class="momentlet-library" id="library" aria-labelledby="momentlet-library-title">
     <div class="momentlet-shell momentlet-library__grid">
       <div class="momentlet-library__visual reveal">
-        <div class="momentlet-phone" aria-label="Illustrative Moment library preview">
-          <div class="momentlet-phone__bar"><span>Moments</span><span>•••</span></div>
+        <div class="momentlet-phone" aria-label="{{ app_copy.ui.illustrative_moment_library_preview | escape }}">
+          <div class="momentlet-phone__bar"><span>{{ app_copy.ui.moments | escape }}</span><span>•••</span></div>
           <div class="momentlet-phone__grid">
             <figure class="momentlet-phone__feature">
               <img src="{{ '/assets/momentlet/moment-natural.jpg' | relative_url }}" alt="" loading="lazy">
-              <figcaption>Natural · Today</figcaption>
+              <figcaption>{{ app_copy.ui.natural_today | escape }}</figcaption>
             </figure>
-            <figure><img src="{{ '/assets/momentlet/moment-watercolor.jpg' | relative_url }}" alt="" loading="lazy"><figcaption>Watercolor</figcaption></figure>
-            <figure><img src="{{ '/assets/momentlet/moment-keepsake.jpg' | relative_url }}" alt="" loading="lazy"><figcaption>Favorite</figcaption></figure>
+            <figure><img src="{{ '/assets/momentlet/moment-watercolor.jpg' | relative_url }}" alt="" loading="lazy"><figcaption>{{ app_copy.ui.watercolor | escape }}</figcaption></figure>
+            <figure><img src="{{ '/assets/momentlet/moment-keepsake.jpg' | relative_url }}" alt="" loading="lazy"><figcaption>{{ app_common.ui.favorite | escape }}</figcaption></figure>
           </div>
         </div>
       </div>
@@ -123,7 +124,7 @@
       <div class="momentlet-offer">
         <article class="momentlet-plan momentlet-plan--free">
           <div class="momentlet-plan__topline">
-            <span class="momentlet-plan__label">Free</span>
+            <span class="momentlet-plan__label">{{ app_common.ui.free | escape }}</span>
             <strong class="momentlet-plan__detail">{{ copy.premium.free_badge }}</strong>
           </div>
           <h3>{{ copy.premium.free_title }}</h3>
@@ -178,7 +179,7 @@
 
   <section class="momentlet-closing" aria-labelledby="momentlet-closing-title">
     <div class="momentlet-shell momentlet-closing__panel reveal">
-      <img src="{{ '/assets/momentlet/momentlet-icon.png' | relative_url }}" width="92" height="92" alt="Momentlet app icon" loading="lazy">
+      <img src="{{ '/assets/momentlet/momentlet-icon.png' | relative_url }}" width="92" height="92" alt="{{ app_copy.ui.momentlet_app_icon | escape }}" loading="lazy">
       <h2 id="momentlet-closing-title">{{ copy.closing.title }}</h2>
       <p>{{ copy.closing.body }}</p>
       <div class="momentlet-actions">

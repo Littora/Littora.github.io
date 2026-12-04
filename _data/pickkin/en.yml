@@ -1,149 +1,282 @@
 hero:
   title: One less thing on your mind.
-  body: Say what you’re torn between. Get a thoughtful nudge, react, and find a choice that feels right for today.
+  body: Say what you’re torn between. Get a thoughtful nudge, react, and find a choice
+    that feels right for today.
 features:
-  - number: "01"
-    title: A question that changes the angle.
-    body: Sometimes, one unexpected question helps you notice what another list of pros and cons couldn’t.
-  - number: "02"
-    title: A pick you can push back on.
-    body: Pickkin takes a side and tells you why. Your reaction helps make the next nudge more useful.
-  - number: "03"
-    title: Two wants, put into words.
-    body: When two things pull you in different directions, see the tug-of-war in two short lines. Then choose what matters today.
+- number: '01'
+  title: A question that changes the angle.
+  body: Sometimes, one unexpected question helps you notice what another list of pros
+    and cons couldn’t.
+- number: '02'
+  title: A pick you can push back on.
+  body: Pickkin takes a side and tells you why. Your reaction helps make the next
+    nudge more useful.
+- number: '03'
+  title: Two wants, put into words.
+  body: When two things pull you in different directions, see the tug-of-war in two
+    short lines. Then choose what matters today.
 steps:
-  - number: "1"
-    title: Say your little dilemma.
-    body: A sentence is enough. Plans, little purchases, a free afternoon—start wherever you’re stuck.
-  - number: "2"
-    title: See how the nudge feels.
-    body: Tap a reaction, push back, or add a little detail. Each step helps bring the choice into focus.
-  - number: "3"
-    title: Make a pick. Get on with your day.
-    body: Accept the suggestion or choose your own. Pickkin wraps up when you’ve decided.
+- number: '1'
+  title: Say your little dilemma.
+  body: A sentence is enough. Plans, little purchases, a free afternoon—start wherever
+    you’re stuck.
+- number: '2'
+  title: See how the nudge feels.
+  body: Tap a reaction, push back, or add a little detail. Each step helps bring the
+    choice into focus.
+- number: '3'
+  title: Make a pick. Get on with your day.
+  body: Accept the suggestion or choose your own. Pickkin wraps up when you’ve decided.
 faq:
-  - question: What kinds of decisions can I bring?
-    answer: Everyday plans, little purchases, things to do, and small preferences. Bring consequential decisions to the people and professionals best placed to help.
-  - question: How is a nudge chosen?
-    answer: Pickkin uses what you share to choose a helpful next step—a clarifying question, a suggestion with a reason, or two short lines that describe the pull you’re feeling. You don’t have to choose a mode.
-  - question: What if I don’t like its suggestion?
-    answer: Push back. Pickkin uses your reaction to clarify what matters or which condition is missing. A recommendation is a starting point, and the final choice is yours.
-  - question: Can I start for free?
-    answer: Yes. Start with %free_nudges% successful AI nudges per week. Pickkin Premium gives you %premium_nudges% per month, with monthly and annual subscriptions available in the app. Current prices and renewal details are shown before you subscribe.
-  - question: Where do my decisions go?
-    answer: Your saved decisions stay on your iPhone. When you ask for an AI nudge, your dilemma and relevant context are sent to our AI service and its providers. The app explains this before your first request. Decision history does not currently sync between devices.
-  - question: Which languages are supported?
-    answer: English, German, French, Italian, Japanese, Korean, and Norwegian Bokmål. Choose a language in Settings or follow your iPhone’s language.
-  - question: Does it work offline?
-    answer: An internet connection is needed for AI nudges. Your saved decisions remain available on your device.
+- question: What kinds of decisions can I bring?
+  answer: Everyday plans, little purchases, things to do, and small preferences. Bring
+    consequential decisions to the people and professionals best placed to help.
+- question: How is a nudge chosen?
+  answer: Pickkin uses what you share to choose a helpful next step—a clarifying question,
+    a suggestion with a reason, or two short lines that describe the pull you’re feeling.
+    You don’t have to choose a mode.
+- question: What if I don’t like its suggestion?
+  answer: Push back. Pickkin uses your reaction to clarify what matters or which condition
+    is missing. A recommendation is a starting point, and the final choice is yours.
+- question: Can I start for free?
+  answer: Yes. Start with %free_nudges% successful AI nudges per week. Pickkin Premium
+    gives you %premium_nudges% per month, with monthly and annual subscriptions available
+    in the app. Current prices and renewal details are shown before you subscribe.
+- question: Where do my decisions go?
+  answer: Your saved decisions stay on your iPhone. When you ask for an AI nudge,
+    your dilemma and relevant context are sent to our AI service and its providers.
+    The app explains this before your first request. Decision history does not currently
+    sync between devices.
+- question: Which languages are supported?
+  answer: English, German, French, Italian, Japanese, Korean, and Norwegian Bokmål.
+    Choose a language in Settings or follow your iPhone’s language.
+- question: Does it work offline?
+  answer: An internet connection is needed for AI nudges. Your saved decisions remain
+    available on your device.
 download_modal:
   title: Almost time to pick together.
-  body: Pickkin is being prepared for App Store review. Check back here to download it after approval.
+  body: Pickkin is being prepared for App Store review. Check back here to download
+    it after approval.
   close: Got it
 examples:
-  - id: plans
-    label: Go or stay?
-    dilemma: I’m tired, but I don’t want to miss tonight’s plans.
-    nodes:
-      start:
-        eyebrow: A different angle
-        title: If tonight’s plans were canceled, how would you feel?
-        body: Sometimes, a little change in the question makes your reaction clearer.
-        actions:
-          - {label: Relieved, next: rest}
-          - {label: Disappointed, next: visit}
-      rest:
-        eyebrow: My pick for tonight
-        title: Stay in and recharge.
-        body: You’re tired, and a canceled plan would feel like a relief. Rest gets my vote tonight.
-        pick: Stay in and recharge.
-        actions:
-          - {label: Go with this, next: done}
-          - {label: Not quite, next: pushback}
-      pushback:
-        eyebrow: Let’s get a little clearer
-        title: What are you still drawn to?
-        body: The part you’re reluctant to give up can help us find a better fit.
-        actions:
-          - {label: Seeing my friends, next: visit}
-          - {label: Having a full evening, next: intentional}
-      visit:
-        eyebrow: A little of what you want
-        title: Go for a little while.
-        body: Seeing your friends seems worth some energy. Make a short appearance and give yourself an easy exit.
-        pick: Go for a little while.
-        actions:
-          - {label: Go with this, next: done}
-          - {label: Not quite, next: pushback}
-      intentional:
-        eyebrow: Make room for a good evening
-        title: Make staying in feel like a plan.
-        body: A favorite film, something good to eat, an early night. A quiet evening can still feel like yours.
-        pick: Make staying in feel like a plan.
-        actions:
-          - {label: Go with this, next: done}
-          - {label: Not quite, next: pushback}
-  - id: purchase
-    label: Buy or wait?
-    dilemma: I’ve compared these headphones all week. They’re on sale, but mine still work.
-    nodes:
-      start:
-        eyebrow: My first pick
-        title: Give it a day.
-        body: Your headphones still work, and the sale seems to be adding urgency. See whether you want them as much tomorrow.
-        pick: Give it a day.
-        actions:
-          - {label: That feels right, next: done}
-          - {label: Still tempted, next: why}
-      why:
-        eyebrow: A useful little distinction
-        title: What would the new pair change?
-        body: Let’s separate what you’d use from what feels hard to pass up.
-        actions:
-          - {label: Better for my daily commute, next: commute}
-          - {label: Mostly a good deal, next: wait}
-      commute:
-        eyebrow: A reason worth keeping
-        title: Check the everyday difference.
-        body: Try them if you can. If they noticeably improve your commute and fit your budget, that’s a clearer reason to buy.
-        pick: Try them before deciding.
-        actions:
-          - {label: Go with this, next: done}
-          - {label: Reconsider, next: why}
-      wait:
-        eyebrow: My pick
-        title: Let this sale pass.
-        body: You haven’t named a change you need. Keep the money for something you already know you’ll enjoy.
-        pick: Let this sale pass.
-        actions:
-          - {label: Go with this, next: done}
-          - {label: Reconsider, next: why}
-  - id: weekend
-    label: My weekend?
-    dilemma: I want a restful weekend, but I also want it to feel a little different.
-    nodes:
-      start:
-        eyebrow: Two sides of you
-        title: Which feels closer to this weekend?
-        voices:
-          - {label: The restful side, text: I want to wake up without a plan.}
-          - {label: The curious side, text: I want a day I’ll remember.}
-        actions:
-          - {label: A slow morning, next: slow}
-          - {label: Something different, next: outing}
-      slow:
-        eyebrow: Leave a little room
-        title: Keep the morning open.
-        body: Let the day start slowly. If you feel like going out later, choose one easy thing nearby.
-        pick: Keep the morning open.
-        actions:
-          - {label: Go with this, next: done}
-          - {label: Not quite, next: start}
-      outing:
-        eyebrow: One small adventure
-        title: Pick one easy outing.
-        body: A new café, a short walk somewhere different, a little exhibition. Keep the rest of the day free.
-        pick: Pick one easy outing.
-        actions:
-          - {label: Go with this, next: done}
-          - {label: Not quite, next: start}
+- id: plans
+  label: Go or stay?
+  dilemma: I’m tired, but I don’t want to miss tonight’s plans.
+  nodes:
+    start:
+      eyebrow: A different angle
+      title: If tonight’s plans were canceled, how would you feel?
+      body: Sometimes, a little change in the question makes your reaction clearer.
+      actions:
+      - label: Relieved
+        next: rest
+      - label: Disappointed
+        next: visit
+    rest:
+      eyebrow: My pick for tonight
+      title: Stay in and recharge.
+      body: You’re tired, and a canceled plan would feel like a relief. Rest gets
+        my vote tonight.
+      pick: Stay in and recharge.
+      actions:
+      - label: Go with this
+        next: done
+      - label: Not quite
+        next: pushback
+    pushback:
+      eyebrow: Let’s get a little clearer
+      title: What are you still drawn to?
+      body: The part you’re reluctant to give up can help us find a better fit.
+      actions:
+      - label: Seeing my friends
+        next: visit
+      - label: Having a full evening
+        next: intentional
+    visit:
+      eyebrow: A little of what you want
+      title: Go for a little while.
+      body: Seeing your friends seems worth some energy. Make a short appearance and
+        give yourself an easy exit.
+      pick: Go for a little while.
+      actions:
+      - label: Go with this
+        next: done
+      - label: Not quite
+        next: pushback
+    intentional:
+      eyebrow: Make room for a good evening
+      title: Make staying in feel like a plan.
+      body: A favorite film, something good to eat, an early night. A quiet evening
+        can still feel like yours.
+      pick: Make staying in feel like a plan.
+      actions:
+      - label: Go with this
+        next: done
+      - label: Not quite
+        next: pushback
+- id: purchase
+  label: Buy or wait?
+  dilemma: I’ve compared these headphones all week. They’re on sale, but mine still
+    work.
+  nodes:
+    start:
+      eyebrow: My first pick
+      title: Give it a day.
+      body: Your headphones still work, and the sale seems to be adding urgency. See
+        whether you want them as much tomorrow.
+      pick: Give it a day.
+      actions:
+      - label: That feels right
+        next: done
+      - label: Still tempted
+        next: why
+    why:
+      eyebrow: A useful little distinction
+      title: What would the new pair change?
+      body: Let’s separate what you’d use from what feels hard to pass up.
+      actions:
+      - label: Better for my daily commute
+        next: commute
+      - label: Mostly a good deal
+        next: wait
+    commute:
+      eyebrow: A reason worth keeping
+      title: Check the everyday difference.
+      body: Try them if you can. If they noticeably improve your commute and fit your
+        budget, that’s a clearer reason to buy.
+      pick: Try them before deciding.
+      actions:
+      - label: Go with this
+        next: done
+      - label: Reconsider
+        next: why
+    wait:
+      eyebrow: My pick
+      title: Let this sale pass.
+      body: You haven’t named a change you need. Keep the money for something you
+        already know you’ll enjoy.
+      pick: Let this sale pass.
+      actions:
+      - label: Go with this
+        next: done
+      - label: Reconsider
+        next: why
+- id: weekend
+  label: My weekend?
+  dilemma: I want a restful weekend, but I also want it to feel a little different.
+  nodes:
+    start:
+      eyebrow: Two sides of you
+      title: Which feels closer to this weekend?
+      voices:
+      - label: The restful side
+        text: I want to wake up without a plan.
+      - label: The curious side
+        text: I want a day I’ll remember.
+      actions:
+      - label: A slow morning
+        next: slow
+      - label: Something different
+        next: outing
+    slow:
+      eyebrow: Leave a little room
+      title: Keep the morning open.
+      body: Let the day start slowly. If you feel like going out later, choose one
+        easy thing nearby.
+      pick: Keep the morning open.
+      actions:
+      - label: Go with this
+        next: done
+      - label: Not quite
+        next: start
+    outing:
+      eyebrow: One small adventure
+      title: Pick one easy outing.
+      body: A new café, a short walk somewhere different, a little exhibition. Keep
+        the rest of the day free.
+      pick: Pick one easy outing.
+      actions:
+      - label: Go with this
+        next: done
+      - label: Not quite
+        next: start
+ui:
+  back_to_pickkin: "← Back to Pickkin"
+  pickkin_is_being_prepared_for_app_store_review_downloads_will_ope: Pickkin is being
+    prepared for App Store review. Downloads will open here after approval. For help,
+    email
+  see_how_it_feels: See how it feels
+  for_iphone: For iPhone
+  7_languages: 7 languages
+  free_to_start: Free to start
+  a_little_preview: A little preview
+  choose_a_sample_dilemma: Choose a sample dilemma
+  a_sample_dilemma_your_own_starts_in_the_app: A sample dilemma. Your own starts in
+    the app.
+  a_little_clarity_can: A little clarity can
+  change_your_whole_day: change your whole day.
+  sometimes_you_need_a_new_angle_sometimes_you_need_someone_to_make: Sometimes you
+    need a new angle. Sometimes you need someone to make the first pick. Pickkin meets
+    you there.
+  from_maybe: From “maybe”
+  to_let_s_do_that: to “let’s do that.”
+  try_the_little_preview: Try the little preview
+  pickkin_s_iphone_screen_presents_two_sides_of_tonight_s_plans_and: Pickkin’s iPhone
+    screen presents two sides of tonight’s plans and two simple reactions, one card
+    at a time.
+  one_little_step_at_a_time: One little step at a time.
+  an_example_saved_decision_tonight_s_plans_stay_in_and_recharge: 'An example saved
+    decision: Tonight’s plans, stay in and recharge.'
+  tonight_s_plans: Tonight’s plans
+  stay_in_and_recharge: Stay in and recharge.
+  decided_a_little_lighter: Decided. A little lighter.
+  a_choice_you_can_come_back_to: A choice you can come back to.
+  settled_saved: Settled, saved,
+  and_off_your_mind: and off your mind.
+  your_decisions_have_a_home_in_my_decisions_keep_your_choice_and_a: Your decisions
+    have a home in My decisions. Keep your choice and an optional small next step,
+    then get back to the rest of your day.
+  saved_decisions_stay_on_your_iphone: Saved decisions stay on your iPhone.
+  a_little_help: A little help.
+  room_for_more: Room for more.
+  start_free_choose_premium_when_you_d_like_more_room_to_decide: Start free. Choose
+    Premium when you’d like more room to decide.
+  nudges_a_week: nudges a week
+  all_three_kinds_of_nudges: All three kinds of nudges.
+  your_reactions_your_saved_decisions: Your reactions. Your saved decisions.
+  pickkin_premium: Pickkin Premium
+  nudges_a_month: nudges a month
+  a_little_more_room_to_work_things_out: A little more room to work things out.
+  monthly_or_annual_in_the_app: Monthly or annual, in the app.
+  a_nudge_counts_when_an_ai_reply_succeeds_subscription_prices_and_: A nudge counts
+    when an AI reply succeeds. Subscription prices and renewal details are shown in
+    the app.
+  little_questions: Little questions.
+  clear_answers: Clear answers.
+  ask_us_something: Ask us something
+  your_next_little_choice: Your next little choice
+  could_feel_a_little_lighter: could feel a little lighter.
+  say_what_you_re_torn_between_we_ll_take_it_one_nudge_at_a_time: Say what you’re
+    torn between. We’ll take it one nudge at a time.
+  for_the_little_decisions_in_a_full_real_life: For the little decisions in a full,
+    real life.
+  download_on_the: Download on the
+  pickkin_app_icon: Pickkin app icon
+  download_pickkin_on_the_app_store: Download Pickkin on the App Store
+  pickkin_home: Pickkin home
+  pickkin_navigation: Pickkin navigation
+  pickkin_information: Pickkin information
+interaction:
+  pickkin_is_being_prepared_for_app_store_review_please_check_back_: Pickkin is being
+    prepared for App Store review. Please check back after approval.
+  that_s_your_pick: That’s your pick.
+  a_little_lighter_already_in_the_app_your_choice_is_saved_in_my_de: A little lighter
+    already. In the app, your choice is saved in My decisions.
+  try_another_dilemma: Try another dilemma
+  this_example_is_complete: This example is complete.
+structured_features:
+- Contextual decision nudges
+- Questions that clarify priorities
+- Suggestions with reasons
+- Reactions that move the choice forward
+- Local decision history

@@ -19,6 +19,7 @@ plugins:
 
 # Jekyll 3 replaces its default exclusions when this list is set.
 exclude:
+  - AGENTS.md
   - Gemfile
   - Gemfile.lock
   - node_modules
@@ -34,6 +35,26 @@ exclude:
   - assets/minglewild-home.js
 
 defaults:
+  - scope:
+      path: "apps/became"
+      type: "pages"
+    values:
+      app_id: became
+  - scope:
+      path: "apps/framila"
+      type: "pages"
+    values:
+      app_id: framila
+  - scope:
+      path: "apps/minglewild"
+      type: "pages"
+    values:
+      app_id: minglewild
+  - scope:
+      path: "apps/pickkin"
+      type: "pages"
+    values:
+      app_id: pickkin
   - scope:
       path: ""
       type: "pages"
@@ -58,6 +79,7 @@ defaults:
       path: "apps/yonderkin"
       type: "pages"
     values:
+      app_id: yonderkin
       layout: yonderkin
       lang: en-US
       yonderkin_page: true
@@ -72,6 +94,7 @@ defaults:
       path: "apps/momentlet"
       type: "pages"
     values:
+      app_id: momentlet
       layout: momentlet
       lang: en-US
       momentlet_page: true
@@ -86,6 +109,7 @@ defaults:
       path: "apps/cuddavi"
       type: "pages"
     values:
+      app_id: cuddavi
       layout: cuddavi
       lang: en-US
       cuddavi_page: true

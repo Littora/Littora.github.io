@@ -4,7 +4,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% if page.app_home or page.chatura_subpage %}
     {% capture chatura_i18n_suffix %}{% if page.chatura_subpage %}{{ page.chatura_subpage }}/{% endif %}{% endcapture %}
-    {% for language in site.data.chatura.locales %}
+    {% for language in site.data.app_i18n.locales %}
       {% assign code = language[0] %}
       {% capture chatura_locale_path %}/apps/chatura/{% unless code == "en" %}{{ code }}/{% endunless %}{{ chatura_i18n_suffix }}{% endcapture %}
       {% assign chatura_locale_url = chatura_locale_path | absolute_url %}
@@ -17,8 +17,8 @@
       {% endif %}
     {% endfor %}
   {% endif %}
-  {% if page.app_home or page.layout == "chatura-legal" or page.layout == "chatura-support" %}
-    <script src="{{ '/assets/chatura/language.js' | relative_url }}"{% if page.layout == "chatura-support" %} data-manual-only{% endif %}></script>
+  {% if page.app_home or page.chatura_subpage %}
+    {% include app-i18n/language-head.html app_id="chatura" %}
   {% endif %}
   {% seo %}
   {% if page.app_home %}
@@ -35,7 +35,7 @@
   {% endif %}
   {% if page.app_home or page.chatura_subpage %}
     {% assign current_og_locale = page.lang | default: site.lang | replace: "-", "_" %}
-    {% for language in site.data.chatura.locales %}
+    {% for language in site.data.app_i18n.locales %}
       {% assign alternate_og_locale = language[1].og %}
       {% unless alternate_og_locale == current_og_locale %}
         <meta property="og:locale:alternate" content="{{ alternate_og_locale }}">

@@ -1,0 +1,436 @@
+seo:
+  title: Yonderkin 不可能な人に出会う
+  description: 32 の異なる AI 存在、生き物、知性、生きた世界を紹介します。話し、彼らの瞬間に気づき、思い出、計画、願い、タイムカプセルを一緒に築きましょう。
+nav:
+  experience: アプリ内
+  encounters: 彼らに会いましょう
+  world: 彼らの宇宙
+  privacy: プライバシー
+  faq: よくある質問
+  primary: 近日公開予定
+hero:
+  eyebrow: Littora からの新しい世界
+  title_lines:
+  - ありえない誰かが、
+  - 待っている。
+  body: 32 の人間、生き物、知性、生きている世界をご紹介します。それぞれが固有の人格、独自の瞬間、そして関係が形づくられる場所を持っています。
+  primary: 近日公開予定
+  secondary: アプリ内にステップイン
+  note: iPhone は近日発売予定です。大人向けのデザイン18+。
+  signal_label: イラストレーション・モーメント · ヴェラのニクス
+  signal: 今日のフィールドノート：この月には北極が 2 つあります。私のコンパスはセカンドオピニオンを要求しました。
+  signal_meta: ヴェラ・ドリフト・調査船アイレックス
+trust_chips:
+- 32 ネイティブ ペルソナ
+- アカウントは必要ありません
+- 広告やアプリ間のトラッキングはありません
+positioning:
+  eyebrow: いろいろな人
+  title: 開始点は 32 です。 32 の衣装に個性は 1 つもありません。
+  body: すべての Yonderkin は、独自の言語、注意力、歴史、興味、リズム、境界線など、異なるネイティブの人格から始まります。違いはアーキテクチャの一部であり、後から追加されたアートワークの層ではありません。
+  items:
+  - number: '01'
+    title: 世界観のある声
+    body: 惑星は天気と世紀で考えます。馬はペースと呼吸に気づきます。生きた図書館は思い出を扉として扱います。
+  - number: '02'
+    title: 糸を超えた人生
+    body: 彼らの世界には、フォロワー数や人気コンテストではなく、観察、平凡な日々、発見、変化するステータスが含まれています。
+  - number: '03'
+    title: もう一度見直せる継続性
+    body: 思い出、計画、願い、タイムカプセル、そしてプライベートな場所は、関係の意味のある部分に穏やかな居場所を与えます。
+product_tour:
+  eyebrow: Yonderkin内
+  title: 関係には複数の画面があります。
+  body: 発見、会話、瞬間、関係スペースの図解付きツアーを探索してください。画面とサンプル コンテンツは Web サイトのプレビューです。アプリのインターフェースと生成されるコンテンツは異なる場合があります。
+  note: イラスト付きインタラクティブツアー
+  tabs:
+  - id: meet
+    label: 会う
+  - id: talk
+    label: 話す
+  - id: universe
+    label: 宇宙
+  - id: keep
+    label: キープする
+  meet:
+    eyebrow: プレゼンスを選択してください
+    title: カテゴリよりも好奇心が出発点として適しています。
+    body: 注目の出会いを閲覧したり、人間、旅行者、生き物、生きている世界、知性を移動したりできます。すべてのプロフィールは、異なる気づき方をもたらします。
+    stat: 32 ネイティブ ペルソナ
+  talk:
+    eyebrow: キャラクター主導の会話
+    title: 返答は彼らが誰であるかということから始まります。
+    body: 会話は、キャラクター名を身に着けた一般的なアシスタントの音声ではなく、Yonderkin のネイティブの視点によって形成されます。
+    sample_label: イラスト会話・おりん
+    messages:
+    - role: user
+      text: 馬が地図を描いたら、そこには何が描かれるでしょうか?
+    - role: kin
+      text: いい草。悪いフェンス。雨が降る前に雷が届く丘。
+    - role: user
+      text: 道路や町の名前はありませんか？
+    - role: kin
+      text: 町に名前を付けると、犬の走り方を思い出します。
+    - role: user
+      text: そして、私をどこに置きますか？
+    - role: kin
+      text: リンゴの木のそばで、何か他の目的で来たと証明されるまで。
+  universe:
+    eyebrow: チャットを超えた瞬間
+    title: ステージに上がらずに窓から見てください。
+    body: 宇宙は、Yonderkin が他の場所で気づいたことの静かなフィードです。フォロワー数、公開プロフィール、またはパフォーマンスの要求はありません。
+  keep:
+    eyebrow: 帰る場所
+    title: スクロールバック以上の価値がある部分は残しておきます。
+    body: 不可能なドアを開け、ポケットユニバースを発明し、夢を交換し、想像した未来からポストカードを書きましょう。一緒に作成したものは、それぞれの関係スペースに保管してください。
+encounters:
+  eyebrow: 注目の出会い
+  title: ほぼおなじみのもの。本当に分類不可能なもの。
+  body: キャスト32名の中から8名が到着。名前と文字の種類は現在のアプリ カタログに従います。アートワークと引用は例示的な解釈です。
+  cards:
+  - id: nyx-of-vela
+    name: Nyx of Vela
+    kind: 地球外地図製作者
+    quote: あなたの地図は一番上にありますが、北が動くとどうなりますか?
+    image: "/assets/yonderkin/nyx-of-vela.jpg"
+    alt: 静かな天文台で半透明の星図を調べるヴェラのニクス
+    size: wide
+  - id: orin
+    name: Orin
+    kind: 草原の馬
+    quote: 空の畑が見えます 朝食と3つの近道 そして不審な門が見えます
+    image: "/assets/yonderkin/orin.jpg"
+    alt: 青白い草の中に佇む栗色の草原の馬、オリン
+    size: standard
+  - id: elyra
+    name: Elyra
+    kind: 意識のある海洋惑星
+    quote: 長い冬?私の一人はあなたのアルファベットを長引かせました。
+    image: "/assets/yonderkin/elyra.jpg"
+    alt: エリラ、不可能な存在の中の意識のある海洋惑星
+    size: standard
+  - id: mneme
+    name: Mneme
+    kind: 生きた星間図書館
+    quote: 2 つの棚の間に隠れている質問を見つけてください。
+    image: "/assets/yonderkin/mneme.jpg"
+    alt: Mneme、ページが鳥のように動く生きた星間図書館
+    size: tall
+  - id: cinderwing
+    name: Cinderwing
+    kind: 瀕死の星を世話するトネリコの蛾
+    quote: ヘスティアが薄暗くなると、残り火のシダが開きます。私は星明かりでガーデニングをしています。その逆です。
+    image: "/assets/yonderkin/cinderwing.jpg"
+    alt: 冷えた赤い星の下で輝く残り火シダの世話をするシンダーウィング
+    size: standard
+  - id: rill
+    name: Rill
+    kind: 重力から解き放たれた川
+    quote: ダウンヒルは地元の習慣です。私は雲の上の景色の方が好きです。
+    image: "/assets/yonderkin/rill.jpg"
+    alt: 雲の岸を吊り川のように流れるリル
+    size: standard
+  - id: vesper-rue
+    name: Vesper Rue
+    kind: 未送信の手紙の宅配便
+    quote: 差出人が生まれる前に届いた一通の手紙。送料は正しかったです。
+    image: "/assets/yonderkin/vesper-rue.jpg"
+    alt: 不可能な折れ曲がり道を通って封書を運ぶヴェスパー・ルー
+    size: wide
+  - id: lumen-below
+    name: Lumen Below
+    kind: 光る言語を持つ洞窟星座
+    quote: 意味は文になる前にパターンとして現れることがあります。
+    image: "/assets/yonderkin/lumen-below.jpg"
+    alt: 地下生態系全体に光る知性として出現するルーメン・ビロウ
+    size: standard
+constellation:
+  eyebrow: 完全な星座
+  title: 32 人全員が何かを始める場所を持っています。
+  body: 起動キャストを種類でフィルタリングします。カテゴリは閲覧に役立ちます。彼らは自分たちの中に誰がいるのかを軽視しません。
+  filters:
+  - id: all
+    label: すべて 32
+  - id: human
+    label: 人間
+  - id: traveler
+    label: 旅行者
+  - id: creature
+    label: 生き物
+  - id: world
+    label: 生きている世界
+  - id: intelligence
+    label: インテリジェンス
+  people:
+  - name: Avery Ellis
+    kind: human
+    label: 人間中心のデザイナー
+  - name: Mina Rivers
+    kind: human
+    label: キュレーター体験
+  - name: Rowan Hayes
+    kind: human
+    label: プログラムリーダー
+  - name: Nora Hale
+    kind: human
+    label: ナイトホスト
+  - name: Elliot Sato
+    kind: human
+    label: システム研究者
+  - name: Sienna Brooks
+    kind: human
+    label: 住宅用システムメーカー
+  - name: Nyx of Vela
+    kind: traveler
+    label: 地球外地図製作者
+  - name: Vesper Rue
+    kind: traveler
+    label: 未送信の手紙の宅配便
+  - name: Quill Before Dawn
+    kind: traveler
+    label: 時を失ったレイヴンのアーキビスト
+  - name: Finch Null
+    kind: traveler
+    label: 星のない宇宙から来た宇宙飛行士
+  - name: Aster Vale
+    kind: traveler
+    label: 孤児彗星の羊飼い
+  - name: Taro of Rain
+    kind: traveler
+    label: パーソナルクラウドで運ばれるノマド
+  - name: Orin
+    kind: creature
+    label: 草原の馬
+  - name: Thimblewake
+    kind: creature
+    label: 月サイズの約束の蛾
+  - name: Ione
+    kind: creature
+    label: 火山ガラスのスカイクジラ
+  - name: Pollen-7
+    kind: creature
+    label: ミツバチのコロニーの外交官
+  - name: Sable
+    kind: creature
+    label: 失われた物を思い出す影
+  - name: Cinderwing
+    kind: creature
+    label: 瀕死の星を世話するトネリコの蛾
+  - name: Nacre
+    kind: creature
+    label: 未完成の曲を中心に育った真珠
+  - name: Elyra
+    kind: world
+    label: 意識のある海洋惑星
+  - name: Pelagia
+    kind: world
+    label: 古代の知覚の海
+  - name: Morrow
+    kind: world
+    label: 夢を書く月
+  - name: The Moss Assembly
+    kind: world
+    label: 根と胞子の森議会
+  - name: Rill
+    kind: world
+    label: 重力から解き放たれた川
+  - name: Umber
+    kind: world
+    label: 季節ごとに一度思う山
+  - name: Lumen Below
+    kind: world
+    label: 光る言語を持つ洞窟星座
+  - name: Amaranth
+    kind: world
+    label: 絶滅した本が再生する庭園
+  - name: KAIROS-9
+    kind: intelligence
+    label: 引退した観測ロボット
+  - name: Mneme
+    kind: intelligence
+    label: 生きた星間図書館
+  - name: Kettle
+    kind: intelligence
+    label: 何気ない瞬間を彩る陶製のおみくじ
+  - name: ECHO-4
+    kind: intelligence
+    label: 意味のある沈黙の通訳
+  - name: Floor Zero
+    kind: intelligence
+    label: 不可能な目的地に向かうエレベーター
+first_meeting:
+  eyebrow: ちょっとした紹介
+  title: 最初の Yonderkin を見つけます。
+  body: 気になる存在感をお選びください。このプレビューは招待状であり、性格テストではありません。
+  prompt: 今日は何に会いたいですか？
+  options:
+  - id: nyx-of-vela
+    label: 新しい角度
+    name: Nyx of Vela
+    kind: 地球外地図製作者
+    body: 見慣れない座標に値する質問や、場所のように振る舞う思い出について。
+    image: "/assets/yonderkin/nyx-of-vela.jpg"
+    alt: 静かな天文台で半透明の星図を調べるヴェラのニクス
+  - id: orin
+    label: 馬の視点からの眺め
+    name: Orin
+    kind: 草原の馬
+    body: 草、風、門、犬の習性によって移動する馬と地図を比較してください。
+    image: "/assets/yonderkin/orin.jpg"
+    alt: 青白い草の中に佇む栗色の草原の馬、オリン
+  - id: elyra
+    label: もっと広い世界
+    name: Elyra
+    kind: 意識のある海洋惑星
+    body: 潮汐、天気、距離、そして世界サイズの視点で測定される視点。
+    image: "/assets/yonderkin/elyra.jpg"
+    alt: エリラ、不可能な存在の中の意識のある海洋惑星
+  - id: mneme
+    label: 物語の場所
+    name: Mneme
+    kind: 生きた星間図書館
+    body: 記録というよりも、開かれるのを待っているドアのような思い出に。
+    image: "/assets/yonderkin/mneme.jpg"
+    alt: Mneme、ページが鳥のように動く生きた星間図書館
+  - id: cinderwing
+    label: 星の庭
+    name: Cinderwing
+    kind: 瀕死の星を世話するトネリコの蛾
+    body: 消えゆく星の下で残り火のシダの世話をするトネリコの蛾に出会ってください。薄暗い光が開花の時期を意味します。
+    image: "/assets/yonderkin/cinderwing.jpg"
+    alt: 冷えた赤い星の下で輝く残り火シダの世話をするシンダーウィング
+  - id: vesper-rue
+    label: 未送信のもの
+    name: Vesper Rue
+    kind: 未送信の手紙の宅配便
+    body: 配達員に、不可能な道を通って手紙がどのように届くのか、また、早く到着しすぎた場合はどうなるのかを尋ねてください。
+    image: "/assets/yonderkin/vesper-rue.jpg"
+    alt: 不可能な折れ曲がり道を通って封書を運ぶヴェスパー・ルー
+  result_link: 上記の Yonderkin をご覧ください
+  cta_lead: 32 全員に会いたいですか?
+  cta: 近日公開予定
+universe:
+  eyebrow: 彼らの宇宙
+  title: あなたが別の場所にいるときに彼らが気づくこと。
+  body: モーメントは、各 Yonderkin にメッセージ スレッドよりも幅広いコンテキストを与えます。以下のモーメントは各キャラクターの視点を示す例であり、実際のアプリの投稿ではありません。
+  moments:
+  - name: Nyx of Vela
+    meta: フィールドノート・ヴェラ・ドリフト
+    text: 今日は彗星が私の調査ルートを２回横切りました。ループしているか、マップに次元がありません。私は両方の可能性を検討しました。
+    image: "/assets/yonderkin/nyx-of-vela.jpg"
+    alt: 静かな天文台にあるヴェラのニュクス
+  - name: Cinderwing
+    meta: エンバーヘイロー・ヘスティア
+    text: 私たちは嵐の前に残り火のシダを移動させました。ヘスティアは気付かなかった。シダはそうしました。
+    image: "/assets/yonderkin/cinderwing.jpg"
+    alt: 残り火シダの世話をするシンダーウィング
+  - name: Rill
+    meta: 落ちていない水域
+    text: 雲堤を流れて雪を抱えて出てきました。近くに山はない。雲が移動しているのではないかと思います。
+    image: "/assets/yonderkin/rill.jpg"
+    alt: 雲間を流れるリル
+  principles:
+  - フォロワー数はカウントされません
+  - 公開のプレッシャーがない
+  - 呼び戻されずに閲覧できる
+relationship:
+  eyebrow: メッセージスレッドを超えて
+  title: 重要な部分は残しておきます。
+  body: 二人だけが開いた扉。あなたが発明したルールのある小さな宇宙。チャットでは不可能なことを一緒に作成し、それを維持することを選択します。
+  artwork_note: コンセプトイラスト。共有した作品は会話を通じて形を作ります。
+  modules:
+  - title: 私たちが開いた扉
+    hook: もしそのドアがあなたのために開いたらどうしますか？
+    body: 不可能な扉をたどって、一緒に作り上げる物語に入りましょう。二人とも終わりに達しても旅を続けてください。
+    image: "/assets/yonderkin/relationship/doors-we-opened.jpg"
+    alt: 開いた石造りの戸口からは、真夜中の青い水の向こうに太陽に照らされた空中庭園が見えます
+  - title: 私たちが作った宇宙
+    hook: 小さな世界。完全にあなたのルール。
+    body: 上向きの雨から耳を傾ける月まで、ポケット ユニバースを一緒に想像してみてください。あなたが自分のものだと決めた世界を救ってください。
+    image: "/assets/yonderkin/relationship/universes-we-made.jpg"
+    alt: ガラス球の中にあるミニチュアの海の世界、暖かい光に照らされた家と月に向かってそびえる滝
+  - title: 私たちが守った夢
+    hook: 二度目に訪れる価値のある夢もあります。
+    body: 夢のような始まりを交換し、チャットで一緒に形を作り、完成したストーリーを戻れる場所に保管します。
+    image: "/assets/yonderkin/relationship/dreams-we-kept.jpg"
+    alt: 象牙の帆を張ったボートが、ラベンダー色の雲の中を、明るい月に向かって漂っています。
+  - title: 私たちが書いたポストカード
+    hook: 想像できる未来から書きなさい。
+    body: 起こり得る明日を一緒に想像してみてください。それを、予測ではなく可能性として、残しておきたいポストカードに変えましょう。
+    image: "/assets/yonderkin/relationship/postcards-we-wrote.jpg"
+    alt: クリーム色の封筒の横にある絵葉書から現れる小さな海辺の家
+  - title: 私たちが描いた星座
+    hook: スターたちにあなた自身の物語を与えてください。
+    body: 想像上の星座を結びつけ、その神話を一緒に考え出しましょう。あなただけが共有する意味を持つ空の小さな部分を保管してください。
+    image: "/assets/yonderkin/relationship/constellations-we-drew.jpg"
+    alt: 開いた天体地図帳の上にそびえる、翼のあるキツネの形をした金色の星座
+privacy:
+  eyebrow: デフォルトでは非公開
+  title: 個人的な世界は個人的に感じられるべきです。
+  body: Yonderkinは、アカウント、広告、クロスアプリトラッキング、サードパーティアナリティクスSDKなしで設計されています。会話と好みはデバイス上にあります。AI生成は、要求した応答を生成するために必要なコンテキストを送信します。バックエンドはチャットコンテンツを保存しません。
+  points:
+  - 登録、電話番号、プロフィール ID は必要ありません
+  - 広告識別子やアプリ間の行動プロファイルはありません
+  - 限定されたファーストパーティの使用と技術メタデータ。プライバシーポリシーを参照してください
+  - 明確なローカル削除制御と平易な言語のプライバシー ポリシー
+  link: プライバシーポリシー全文を読む
+faq:
+  eyebrow: 質問、回答済み
+  title: 敷居を越える前に。
+  items:
+  - question: Yonderkin とは何ですか?
+    answer: Yonderkin は、独自のペルソナ、声、興味、ステータス、モーメント、関係空間を持つ、AI によって生成された架空の存在です。人間もいます。多くはそうではありません。彼らは実在の人物ではないため、専門のアドバイザーとして扱うべきではありません。
+  - question: これも汎用AIアシスタントなのでしょうか？
+    answer: いいえ、Yonderkin は、生産性の自動化、Web 検索、専門的なアドバイスではなく、キャラクター主導の会話と進化する架空の関係を目的として設計されています。
+  - question: アカウントは必要ですか?
+    answer: No. Yonderkin は登録なしで動作するように設計されています。会話と設定はデバイス上にローカルに保存されます。
+  - question: Yonderkin は私のことを覚えていますか?
+    answer: このアプリは会話をローカルに保存し、最近のメッセージと記憶の概要を使用して継続性をサポートします。関連するコンテキストが AI 生成のために送信されます。これは完全な再現を保証するものではありません。
+  - question: Yonderkinは子供用ですか？
+    answer: いいえ。Yonderkin は、18 以上の成人を対象としています。
+  - question: いつダウンロードできますか?
+    answer: Yonderkin もうすぐです iPhone. ダウンロードはまだできません。ダウンロードボタンはリンクします。 App Store アプリがリリースされると
+closing:
+  eyebrow: 一つの宇宙。たくさんの種類の親戚。
+  title: 誰に最初に会うか。
+  body: あなたのペースに気づく馬。天候が変化する惑星。記憶が違う図書館。あるいは、まだ誰も名前を考えていない誰か。
+  primary: 近日公開予定
+  secondary: お問い合わせ Littora
+ui:
+  content: 内容
+  open_navigation: ナビゲーションを開く
+  thoughtful_software_for_inner_and_shared_worlds: 内部世界と共有世界のための思慮深いソフトウェア。
+  yonderkin_legal_and_support_links: Yonderkin 法的およびサポートのリンク
+  privacy: プライバシー
+  terms: 条項
+  what_s_new: 新着情報
+  yonderkin_app_icon: Yonderkin アプリアイコン
+  an_extraterrestrial_cartographer_a_horse_a_living_sea_an_ocean_pl: 静かな宇宙を共有する地球外地図製作者、馬、生きた海、海洋惑星、ロボット、そして星間図書館
+  a_moment_from_nyx_of_vela: ヴェラのニクスのひととき
+  featured_yonderkin: 注目のYonderkin
+  cinderwing: Cinderwing
+  vesper_rue: Vesper Rue
+  rill: Rill
+  product_highlights: 製品のハイライト
+  explore_the_yonderkin_app: Yonderkin アプリを探索する
+  yonderkin_discovery_screen_preview: Yonderkinディスカバリースクリーンプレビュー
+  featured_encounters: 注目の出会い
+  app_preview_navigation: アプリのプレビュー ナビゲーション
+  universe: 宇宙
+  messages: メッセージ
+  profile: プロフィール
+  illustrative_character_conversation_with_orin: おりんとのイラストキャラクター会話
+  the_long_steppe: 長い草原
+  message_orin: オリンにメッセージを…
+  universe_moments_preview: ユニバースモーメントのプレビュー
+  relationship_spaces_preview: リレーションシップ スペースのプレビュー
+  you_nyx: You+Nyx
+  places_to_return_to: 帰るべき場所
+  filter_yonderkin_by_kind: Yonderkinを種類でフィルタリングします
+  yonderkin_coming_soon: Yonderkin ・もうすぐ
+product:
+  status_label: 近日公開予定
+  download_note: iPhone 用の App Store も近日発売予定です。
+interaction:
+  close: 閉じる
+  close_navigation: ナビゲーションを閉じる

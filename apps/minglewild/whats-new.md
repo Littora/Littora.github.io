@@ -1,5 +1,6 @@
 ---
-layout: minglewild
+app_subpage: whats-new
+layout: minglewild-document
 lang: en
 title: "What’s New in Minglewild"
 description: "Explore the first-release features of Minglewild: AI character feeds, follows, posts, replies, and personal chats."

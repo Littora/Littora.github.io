@@ -1,0 +1,186 @@
+seo:
+  title: Cuddavi — 당신과 함께 성장하는 작은 삶
+  description: 개성이 있고 요구사항이 변화하며 대화가 가능하고 추억을 공유하는 AI 애완동물을 입양하세요. 한 명의 동반자를 돌보거나
+    온 우주를 환영하십시오.
+nav:
+  life: 함께하는 삶
+  companions: 동반자
+  care: 케어의 작동 방식
+  faq: FAQ
+  download: 다운로드
+hero:
+  eyebrow: 자신만의 삶을 사는 AI 애완동물
+  title: 당신과 함께 성장하는 작은 삶.
+  body: 자신만의 성격을 지닌 AI 애완동물을 입양하세요. 그들이 필요한 것을 돌보고, 무엇이든 이야기하고, 여러분 사이의 역사를 지켜보세요.
+  primary: App Store에서 다운로드
+  secondary: 그들이 어떻게 사는지 보세요
+  note: 친절한 디자인 · 사적인 대화
+proof:
+- title: 뚜렷한 개성
+  body: 두 명의 동반자가 동일하게 시작하지 않습니다.
+- title: 변화가 필요하다
+  body: 그들은 먹고, 쉬고, 놀고, 반응합니다.
+- title: 당신이 공유하는 추억
+  body: 대화와 순간은 함께 유지됩니다.
+bond:
+  eyebrow: 좀 더 깊어진 일상
+  title: 먹은 것 이상. 알려진.
+  body: 각 Cuddavi 동반자는 고유한 성격, 변화하는 요구 사항 및 진화하는 유대감을 가지고 있습니다. 함께 관심을 갖고, 이야기하고,
+    기억할수록 관계는 더욱 당신의 것이 됩니다.
+  modules:
+  - title: 순간을 배려하라
+    body: 충만함, 에너지, 기쁨을 주목하세요. 먹이를 주고, 놀고, 쉴 공간을 마련해 주세요. 작은 응답을 통해 이 동반자에게 무엇이 적절하다고
+      느끼는지 알 수 있습니다.
+  - title: 무엇이든 이야기하세요
+    body: 대화는 동반자의 성격, 현재 상태, 최근 공유한 순간을 활용합니다.
+  - title: 공유한 내용 유지
+    body: 의미 있는 세부 사항을 공유 메모리로 저장하면 선택한 부분이 향후 대화에 반영될 수 있습니다.
+companions:
+  eyebrow: 새로운 관점이 기다리고 있습니다
+  title: 예상치 못한 사람을 만나세요.
+  body: 조용한 달부터 별의 바다까지, 모든 동반자는 세상을 인식하는 다른 방식으로 도착합니다.
+  items:
+  - name: Moonling
+    origin: 조용한 달에서
+    personality: 온화하고 관찰력이 뛰어나며 편안할 때는 장난을 좋아합니다.
+    image: "/assets/cuddavi/moonling.png"
+  - name: Cloudfox
+    origin: 구름정원에서
+    personality: 호기심이 많고, 재치 있고, 다정합니다.
+    image: "/assets/cuddavi/cloudfox.jpg"
+  - name: Mossling
+    origin: 고대 숲에서
+    personality: 참을성 있고, 근거가 있으며, 조용하고 유머러스합니다.
+    image: "/assets/cuddavi/mossling.jpg"
+  - name: Starwhale
+    origin: 별의 바다에서
+    personality: 몽환적이고 현명하며 이야기에 매료됩니다.
+    image: "/assets/cuddavi/starwhale.jpg"
+  - name: Embercub
+    origin: 따뜻한 작은 태양으로부터
+    personality: 용감하고 활력이 넘치며 충성스럽습니다.
+    image: "/assets/cuddavi/embercub.jpg"
+  - name: Orbit Owl
+    origin: 먼 궤도에서
+    personality: 사려 깊고, 기발하며, 질문을 좋아합니다.
+    image: "/assets/cuddavi/orbitowl.jpg"
+care:
+  eyebrow: 압박감 없는 케어
+  title: 다시 돌아갈 수 있는 리듬.
+  body: Cuddavi는 애정을 요구로 바꾸지 않고도 관심을 보상합니다. 시간이 지남에 따라 요구 사항이 변하고, 좋아하는 활동은 종에 따라
+    다르며, 동반자는 항상 있는 곳에서 만날 수 있습니다.
+  steps:
+  - number: '01'
+    title: 공지사항
+    body: 충만함, 에너지, 기쁨, 기분이 어떻게 변했는지 살펴보세요.
+  - number: '02'
+    title: 응답하다
+    body: 필요가 균형을 이룰 때 좋아하는 활동을 통해 함께 먹이고 놀고 휴식을 취하세요.
+  - number: '03'
+    title: 익숙해지세요
+    body: 배려와 대화는 모든 동반자와 별도의 유대감을 형성합니다.
+continuity:
+  eyebrow: 연속성이 있는 대화
+  title: 그들은 관점을 가져옵니다. 당신은 역사를 가져옵니다.
+  body: 답변은 동반자가 누구인지, 기분이 어떤지, 최근 대화, 유지하기로 선택한 공유 추억에 따라 결정됩니다.
+  points:
+  - 모든 종의 독특한 목소리와 기질
+  - 귀하의 기기에 해당 동반자와의 최근 대화가 보관되어 있습니다.
+  - 필요할 때마다 업데이트할 수 있는 공유 메모리
+premium:
+  eyebrow: Cuddavi Premium
+  title: 하나의 유대가 집 전체가 될 수 있습니다.
+  body: 한 명의 동반자로 시작하십시오. Premium는 컬렉션을 하나로 묶지 않고도 더 많은 가능성을 열어줍니다. 모든 애완동물은 당신과 별개의
+    생활, 기분, 유대감, 대화, 추억을 유지합니다.
+privacy:
+  eyebrow: 명확한 디자인
+  title: 무엇이 머무르고 무엇이 이동하는지 알아보세요.
+  body: 동반자, 대화 기록, 공유 추억은 기기에 저장됩니다. 대화를 하면 메시지와 필요한 동반 컨텍스트가 AI 서비스 및 해당 공급자에게 안전하게
+    전송되어 응답을 생성합니다.
+faq:
+- question: Cuddavi는 게임인가요?
+  answer: Cuddavi에는 배려와 유대 시스템이 있지만 승리보다는 동료애를 중심으로 설계되었습니다. 공개 순위표나 사회적 경쟁은 없습니다.
+- question: 동반자와 함께 무엇을 할 수 있나요?
+  answer: 먹이를 주고, 놀고, 쉬고, 이야기하고, 이름을 지어주고, 공유 추억을 간직할 수 있습니다. 그들의 필요, 기분, 유대감은 시간이
+    지남에 따라 변합니다.
+- question: 한 마리 이상의 애완동물을 입양할 수 있나요?
+  answer: 그렇습니다. 한 명의 동반자로 시작할 수 있으며, Cuddavi Premium를 사용하면 더 많은 애완동물을 환영하고 각 애완동물과
+    별도의 관계를 유지할 수 있습니다.
+- question: 동반자는 모든 것을 기억합니까?
+  answer: 아니요. 선택한 최근 대화와 공유 메모리가 답글을 결정하는 데 도움이 됩니다. Cuddavi는 완벽하거나 무제한의 메모리를 약속하지
+    않습니다.
+- question: 내 애완동물 데이터는 어디에 저장되나요?
+  answer: 동반자, 채팅 기록 및 공유 추억은 iPhone에 로컬로 저장됩니다. AI 대화에는 사용하기 전에 설명한 대로 원격 처리가 필요합니다.
+- question: 지금 앱을 사용할 수 있나요?
+  answer: Cuddavi는 App Store 검토를 준비 중입니다. 릴리스가 출시되는 즉시 다운로드 버튼을 누르면 App Store가 열립니다.
+closing:
+  title: 누구를 먼저 만날 것인가?
+  body: 달빛 관찰자. 구름정원 여우입니다. 작고 따뜻한 태양. 아니면 아직 낯선 사람.
+  primary: App Store에서 다운로드
+download_modal:
+  title: 동반자가 거의 준비되었습니다.
+  body: Cuddavi는 App Store 검토를 준비 중입니다. 이 다운로드는 릴리스가 출시되는 즉시 App Store에서 열립니다.
+  close: 알았어요
+  support: 지원팀에 문의
+ui:
+  cuddavi_legal_and_support_links: Cuddavi 법률 및 지원 링크
+  cuddavi_home: Cuddavi 홈
+  cloudfox_a_curious_blue_cuddavi_companion: 호기심 많은 파란색 Cuddavi 동반자 Cloudfox
+  curious: 호기심 가득
+  today: 오늘도 ♡
+  you_always: "“언제나 나를"
+  believe_in_me: 믿어 주는 너.” ♡
+  what_makes_cuddavi_different: Cuddavi의 차별점
+  different_hearts: 다른 마음.
+  a_brighter_you: 더 빛나는 당신.
+  embercub_cloudfox_moonling_mossling_and_starwhale_gathered_togeth: Embercub, Cloudfox,
+    Moonling, Mossling 및 Starwhale이 모였습니다.
+  every_new_life_opens_a_different_world: 모든 새로운 삶은 다른 세상을 열어줍니다.
+  some_arrive_from_cloud_gardens_others_carry_forests_small_suns_qu: 일부는 구름 정원에서 도착합니다.
+    다른 것들은 숲, 작은 태양, 조용한 달, 별들로 가득한 바다 전체를 가지고 다닙니다.
+  different_worlds: 다른 세계.
+  deeper_bonds: 더 깊은 유대감.
+  different_moments_a_deeper_bond: 다른 순간. 더 깊은 유대감.
+  a_warm_breakfast_bowl_with_berries_and_a_paw_emblem: 딸기와 발 엠블럼이 포함된 따뜻한 아침 식사 그릇
+  a_warmer_morning: 좀 더 따뜻한 아침
+  you_prepare_a_favourite_breakfast: 좋아하는 아침 식사를 준비하고,
+  and_they_greet_the_day_a_little_brighter: 그리고 그들은 조금 더 밝은 하루를 맞이합니다.
+  an_open_journal_with_a_paw_mark_and_a_curious_thought: 발자국과 호기심 많은 생각이 담긴 열린 일기장
+  curious_conversations: 흥미로운 대화
+  you_talk_about_big_questions: 당신은 큰 질문에 대해 이야기
+  and_little_wonders_and_they_remember: 그리고 작은 경이로움, 그리고 그들은 기억합니다
+  what_matters_to_you: 당신에게 중요한 것은 무엇입니까?
+  soft_blue_blankets_under_a_crescent_moon_and_stars: 초승달과 별 아래 부드러운 파란색 담요
+  a_remembered_bedtime_story: 기억에 남는 취침 시간 이야기
+  you_settle_in_and_they_recall: 당신이 자리를 잡으면 그들은 기억해내죠
+  your_favourite_story_just_like_last_time: 지난번과 마찬가지로 당신이 가장 좋아하는 이야기입니다.
+  moonling_embercub_mossling_and_starwhale_together_among_soft_clou: 부드러운 구름 사이에 함께
+    있는 Moonling, Embercub, Mossling, Starwhale
+  different_souls: 다른 영혼.
+  same_kind_of_love: 같은 종류의 사랑. ♡
+  more_companions: 더 많은 동반자
+  to_meet: 만나다… →
+  from_a_quiet_moon: 조용한 달에서
+  moonling: Moonling
+  gentle_observant_playful_when_comfortable: 온화하고 관찰력이 뛰어나며 편안할 때는 장난을 좋아합니다.
+  every_companion_begins_with_a_nature_of_their_own_what_happens_ne: 모든 동반자는 자신만의
+    본성을 가지고 시작됩니다. 다음에 일어날 일은 두 사람 모두의 것입니다.
+  choose_a_companion_to_meet: 만날 동반자를 선택하세요
+  orbit_owl_thoughtful_and_fond_of_questions: 사려 깊고 질문을 좋아하는 Orbit Owl
+  is_a_home_still_a_place_if_we_keep_adding_new_constellations_to_i: '"계속해서 새로운 별자리를
+    추가해도 집은 여전히 장소인가요?"'
+  included: 포함됨
+  begin_with_one_companion: 동반자 한 명과 함께 시작하세요
+  adopt_care_talk_and_keep_a_shared_memory_together: 입양하고, 돌보고, 이야기하고, 공유된 추억을 함께
+    유지하세요.
+  make_room_for_more_lives: 더 많은 삶을 위한 공간을 마련하세요
+  welcome_more_companions_each_with_their_own_needs_bond_conversati: 각자의 요구 사항, 유대감,
+    대화 및 추억을 가진 더 많은 동반자를 환영합니다.
+  before_you_meet: 만나기 전에.
+  cuddavi_app_icon: Cuddavi 앱 아이콘
+  close: 닫기
+interaction:
+  a_happy_little_nibble: 행복한 작은 한 입.
+  that_was_fun: 재미있었어요!
+  a_peaceful_pause: 평화로운 일시 중지.
+  cuddavi_companion: Cuddavi 컴패니언

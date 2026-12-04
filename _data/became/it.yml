@@ -1,0 +1,221 @@
+hero:
+  title: Per i traguardi
+  accent: che ti rendono te.
+  description: Registra risultati significativi, punti di svolta ed eventi di vita.
+    Affina le tue parole con AI opzionale, scegli una bella presentazione e costruisci
+    una collezione a cui vale la pena tornare.
+  note: Nessun account richiesto. La tua collezione rimane sul tuo dispositivo.
+examples:
+  graduation:
+    title: La mia laurea
+    date: Giugno 18, 2026
+    datetime: '2026-06-18'
+    category: Crescita personale
+    image: "/assets/became/became-horizon.svg"
+    description: Tre anni di apprendimento, tarda notte, e lavoro costante. Oggi mi
+      sono laureato, orgoglioso dell'impegno che ci è voluto per arrivare qui.
+  career:
+    title: Un nuovo capitolo della mia carriera
+    date: Aprile 7, 2026
+    datetime: '2026-04-07'
+    category: Carriera
+    image: "/assets/became/became-ascent.svg"
+    description: Ho fatto un passo in un ruolo che avevo lavorato per anni. Una nuova
+      responsabilità, e un significativo riconoscimento di quanto lontano sono arrivato.
+  marathon:
+    title: La mia prima maratona
+    date: Ottobre 20, 2025
+    datetime: '2025-10-20'
+    category: Crescita personale
+    image: "/assets/became/became-horizon.svg"
+    description: Dopo sei mesi di allenamento costante, ho completato la mia prima
+      maratona. Tagliare il traguardo ha segnato un importante risultato personale
+      e il completamento di un obiettivo per il quale avevo lavorato per mesi.
+presentations:
+- id: gallery
+  name: Galleria
+  description: Una copertina ricca di immagini con un titolo sorprendente. Dai al
+    risultato il suo spazio.
+- id: editorial
+  name: Editoriale
+  description: Una data, un titolo e una descrizione considerati. Lascia che siano
+    le tue parole a prendere l'iniziativa.
+- id: postcard
+  name: Cartolina
+  description: Un'immagine splendidamente incorniciata con una didascalia personale.
+    Una pietra miliare che puoi condividere.
+faqs:
+- question: Cosa appartiene a Became?
+  answer: 'Risultati significativi, punti di svolta ed eventi di vita: una laurea,
+    una pietra miliare della carriera, un rapporto, un''esperienza significativa,
+    o una decisione che ha cambiato la vostra direzione. Scegli ciò che merita un
+    record duraturo.'
+- question: Devo usare l'intelligenza artificiale?
+  answer: No. Puoi scrivere, modificare, salvare e scegliere tu stesso una presentazione.
+    Aggiungi la tua foto, mantieni la copertina progettata o scegli l'opzione di raffinatezza
+    e illustrazione AI.
+- question: Posso utilizzare Became offline?
+  answer: La registrazione manuale, la raccolta salvata e le scelte di presentazione
+    funzionano offline. La generazione AI e gli acquisti App Store o il ripristino
+    hanno bisogno di una connessione internet.
+- question: Dove sono i miei registri?
+  answer: I tuoi record e le tue foto rimangono nell'app sul tuo dispositivo e sono
+    inclusi nel suo backup del dispositivo. Puoi anche esportare e importare un backup
+    Became in Impostazioni. Became non richiede un account o fornire la sincronizzazione
+    della raccolta cloud.
+- question: Quali dispositivi e lingue sono supportati?
+  answer: Became è progettato per iPhone con iOS 17 o successivo. L'app supporta inglese,
+    tedesco, francese, italiano, giapponese, coreano e norvegese Bokmål.
+download_modal:
+  title: Became è quasi pronto.
+  body: Became è stato sottoposto alla revisione App Store. Potrai scaricarlo qui
+    dopo l'approvazione. Ti invitiamo a ricontrollare presto.
+  close: Capito.
+ui:
+  became_home: "← Home di Became"
+  became_is_being_submitted_for_app_store_review_downloads_will_ope: Became è stato
+    sottoposto alla revisione App Store. I download verranno aperti qui dopo l'approvazione.
+    Per assistenza, inviare un'e-mail
+  your_personal_milestone_collection: La tua collezione di pietre miliari personali
+  meet_became: Incontra Became
+  illustrative_examples_of_recorded_milestones: Esempi illustrativi di pietre miliari
+    registrate
+  worth: Vale la pena
+  remembering: Me lo ricordo.
+  illustrative_milestone_previews: Anteprima delle tappe illustrative.
+  some_things_deserve: Alcune cose meritano
+  a_lasting_record: un record duraturo.
+  personal_growth: Crescita personale
+  career: Carriera
+  relationships: Relazioni
+  experiences: Esperienze
+  life_events: Eventi di vita
+  from_a_few_words_to_a_lasting_record: Da poche parole a un record duraturo
+  simple_to_record: Semplice da registrare.
+  meaningful_to_return_to: Significativo da cui tornare.
+  bring_the_significance_became_helps_you_give_it_shape: Porta il significato. Became
+    ti aiuta a dargli forma.
+  example_event_notes: Note sugli eventi di esempio
+  event_notes: NOTE DELL'EVENTO
+  finished_my_first_marathon: Ho finito la mia prima maratona.
+  six_months_of_training: Sei mesi di addestramento.
+  proud_i_kept_going: Sono fiero di aver continuato.
+  oct_20_2025: Ott 20, 2025
+  start_in_your_own_words: Inizia con le tue parole.
+  describe_the_event_choose_a_date_and_add_a_category_a_few_details: Descrivi l'evento,
+    scegli una data e aggiungi una categoria. Bastano pochi dettagli per iniziare.
+  optional_ai_refinement: Rifinizione dell'intelligenza artificiale facoltativa
+  after_six_months_of_consistent_training_i_completed_my_first_mara: Dopo sei mesi
+    di addestramento costante, ho completato la mia prima maratona...
+  illustrative_refinement_always_editable: Rifinitura illustrativa · Sempre modificabile
+  give_the_details_their_due: Dai ai dettagli ciò che è loro dovuto.
+  refine_your_description_and_create_an_illustration_with_ai_or_kee: Raffina la tua
+    descrizione e crea un'illustrazione con l'AI, o conserva le tue parole e foto.
+    Decidi tu.
+  my_first_marathon: La mia prima maratona
+  milestone_saved: Milestone salvato
+  make_it_yours_keep_it: Fallo tuo, tienilo.
+  choose_a_presentation_review_the_title_and_description_and_save_b: Scegli una presentazione,
+    rivedi il titolo e la descrizione e salva. Bellissimi dischi, con te al controllo.
+  a_milestone_deserves_a_considered_design: Una pietra miliare merita un design ponderato
+  the_same_achievement: Lo stesso risultato.
+  your_way_to_keep_it: Il tuo modo di tenerlo.
+  image_led_editorial_or_beautifully_framed_three_presentations_to_: Image-led, editoriale,
+    o splendidamente incorniciato. Tre presentazioni per abbinare il significato della
+    vostra pietra miliare.
+  choose_a_milestone_presentation: Scegli una presentazione fondamentale
+  all_three_styles_are_included_change_the_presentation_whenever_yo: Tutti e tre gli
+    stili sono inclusi. Cambia la presentazione quando vuoi.
+  interactive_illustration_of_the_app_s_card_styles: Illustrazione interattiva degli
+    stili della scheda app.
+  illustrative_collection_preview: Anteprima della collezione illustrativa
+  my_milestones: Le mie tappe
+  your_progress_preserved: IL SUO PROGRESSO, PREFERITO
+  jun: JUN
+  my_graduation: La mia laurea
+  apr: APR
+  a_new_chapter_in_my_career: Un nuovo capitolo della mia carriera
+  on_this_day: In questo giorno
+  a_milestone_worth_revisiting: Una pietra miliare che vale la pena rivedere.
+  illustrative_collection_and_anniversary_preview: Collezione illustrativa e anteprima
+    anniversario.
+  keep_the_perspective_you_ve_earned: Mantieni la prospettiva che hai guadagnato
+  look_back: Guardati indietro.
+  see_how_far_you_ve_come: Vedere quanto lontano si arriva.
+  a_collection_of_significant_events_easy_to_browse_and_beautiful_t: Una raccolta
+    di eventi significativi, facili da sfogliare e belli da rivisitare.
+  find_what_matters: Trova ciò che conta.
+  search_your_records_browse_by_category_or_return_to_your_favorite: Cerca i tuoi
+    record, naviga per categoria o torna ai tuoi preferiti.
+  let_anniversaries_bring_you_back: Lascia che gli anniversari ti riportino indietro.
+  revisit_a_milestone_on_the_date_it_happened: Rivisitare una pietra miliare sulla
+    data in cui è successo.
+  share_what_you_choose: Condividi quello che vuoi.
+  share_the_description_or_a_beautifully_rendered_milestone_card: Condividi la descrizione
+    o una scheda di pietra miliare splendidamente resa.
+  personal_by_design: Personal by design
+  your_records_your_device: I tuoi registri, il tuo dispositivo.
+  no_account_or_social_feed_your_milestones_and_photos_stay_in_your: Nessun account
+    o feed sociale. Le tue pietre miliari e le tue foto rimangono nella tua collezione
+    locale, con l'esportazione e l'importazione di backup quando ne hai bisogno.
+  ai_is_your_choice_generation_sends_your_description_and_selected_: L'intelligenza
+    artificiale è una tua scelta. Generation invia la tua descrizione e lo stile selezionato
+    al servizio AI dopo il consenso. Le tue foto importate non vengono mai caricate.
+  begin_freely_create_more_with_premium: Inizia liberamente. Crea di più con Premium.
+  room_for_every_milestone: C'è spazio per ogni pietra miliare.
+  start_with_your_first: Inizia con il tuo primo
+  finished_milestones_premium_gives_you_unlimited_milestones_with_f: Premium ti offre
+    pietre miliari illimitate, con il supporto completo per la scrittura, le foto
+    e le presentazioni di lancio.
+  became_free: Became · Gratuito
+  a_thoughtful_place_to_begin: Un posto premuroso per iniziare.
+  finished_milestones_in_total: pietre miliari finite, in totale
+  full_manual_writing_and_your_own_photos_for_the_first: Scrittura manuale completa
+    e foto personali per il primo
+  milestones: tappe
+  all_launch_presentations_for_the_first: Tutte le presentazioni di lancio per la
+    prima
+  ai_text_generations_or_refinements_one_time_gift: 'Generazioni o perfezionamenti
+    del testo AI: regalo una tantum'
+  ai_illustrations_one_time_gift: 'Illustrazioni AI: regalo unico'
+  always_revisit_edit_use_basic_sharing_and_export_existing_milesto: Rivisita, modifica,
+    utilizza la condivisione di base ed esporta sempre i traguardi esistenti
+  became_premium: Became Premium
+  more_possibilities_for_what_s_next: Più possibilità per ciò che si avvicina.
+  unlimited_finished_milestones: Milestone finito illimitate
+  full_support_for_manual_writing_and_your_own_photos: Supporto completo per la scrittura
+    manuale e le tue foto
+  all_launch_presentations: Tutte le presentazioni di lancio
+  ai_text_generations_or_refinements_each_month: Generazioni o perfezionamenti del
+    testo AI ogni mese
+  ai_illustrations_each_month: Illustrazioni AI ogni mese
+  monthly_or_yearly_subscription_in_the_app: Abbonamento mensile o annuale nell'app
+  free_milestone_and_ai_allowances_are_one_time_totals_text_and_ill: I traguardi gratuiti
+    e le quote AI sono totali una tantum. Le franchigie per testo e illustrazioni
+    sono separate. Le richieste AI fallite non contano. Le indennità AI mensili non
+    utilizzate non vengono trasferite. I prezzi e i termini dell'abbonamento sono
+    visualizzati nell'app.
+  a_few_things_to_know: Alcune cose da sapere
+  made_clear: Sono stato chiaro.
+  you_made_it_happen: L'hai fatto accadere tu.
+  make_a_record_of_it: Fanne un resoconto.
+  start_your_collection_of_milestones_with_became: Inizia la tua collezione di pietre
+    miliari con Became.
+  download_became_on_the_app_store: Scarica Became su App Store
+  download_became_for_iphone: Scarica Became per iPhone
+  how_it_works: Come funziona
+  designs: Disegni
+  explore_became: Esplora Became
+  became_information: Informazioni Became
+  a_milestone_recorded: Una pietra miliare, registrata.
+interaction:
+  became_is_being_submitted_for_app_store_review_please_check_back_: Became è stato
+    sottoposto alla revisione App Store. Ti invitiamo a ricontrollare presto.
+structured_features:
+- Rilevante registrazione delle tappe
+- Opzionale AI testo raffinatezza e illustrazioni
+- Presentazioni in gallerie, editoriali e cartoline
+- Raccolta locale, ricerca e preferiti
+- Riemersione dell'anniversario
+- Condivisione di immagini e testi
+- Esportazione e importazione del backup

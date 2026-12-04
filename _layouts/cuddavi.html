@@ -1,18 +1,11 @@
+{% include app-i18n/locale.html %}
 <!DOCTYPE html>
 <html lang="{{ page.lang | default: site.lang | default: 'en' }}">
-  {% include head.html %}
-  <body class="cuddavi-site{% unless page.cuddavi_home %} cuddavi-site--document{% endunless %}">
-    <a class="cuddavi-skip-link" href="#main-content">Skip to content</a>
+  {% include app-i18n/shared-head.html %}
+  <body class="app-localized cuddavi-site{% unless page.cuddavi_home %} cuddavi-site--document{% endunless %}">
+    <a class="cuddavi-skip-link" href="#main-content">{{ app_common.ui.skip_to_content | escape }}</a>
     {% include cuddavi-header.html %}
-    {% if page.cuddavi_home %}
-      {{ content }}
-    {% else %}
-      <main id="main-content" class="cuddavi-document">
-        <article class="cuddavi-document__paper">
-          {{ content }}
-        </article>
-      </main>
-    {% endif %}
+    {{ content }}
     {% include cuddavi-footer.html %}
   </body>
 </html>

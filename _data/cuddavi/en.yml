@@ -1,127 +1,205 @@
 seo:
-  title: "Cuddavi — a little life that grows with you"
-  description: "Adopt an AI pet with a personality, changing needs, conversations, and shared memories. Care for one companion or welcome a whole universe."
-
+  title: Cuddavi — a little life that grows with you
+  description: Adopt an AI pet with a personality, changing needs, conversations,
+    and shared memories. Care for one companion or welcome a whole universe.
 nav:
-  life: "Life together"
-  companions: "Companions"
-  care: "How care works"
-  faq: "FAQ"
-  download: "Download"
-
+  life: Life together
+  companions: Companions
+  care: How care works
+  faq: FAQ
+  download: Download
 hero:
-  eyebrow: "AI pets with a life of their own"
-  title: "A little life that grows with you."
-  body: "Adopt an AI pet with a nature of their own. Care for what they need, talk about anything, and watch a history form between you."
-  primary: "Download on the App Store"
-  secondary: "See how they live"
-  note: "Kind by design · Private conversations"
-
+  eyebrow: AI pets with a life of their own
+  title: A little life that grows with you.
+  body: Adopt an AI pet with a nature of their own. Care for what they need, talk
+    about anything, and watch a history form between you.
+  primary: Download on the App Store
+  secondary: See how they live
+  note: Kind by design · Private conversations
 proof:
-  - title: "Distinct personalities"
-    body: "No two companions begin the same."
-  - title: "Needs that change"
-    body: "They eat, rest, play, and respond."
-  - title: "Memories you share"
-    body: "Conversations and moments stay together."
-
+- title: Distinct personalities
+  body: No two companions begin the same.
+- title: Needs that change
+  body: They eat, rest, play, and respond.
+- title: Memories you share
+  body: Conversations and moments stay together.
 bond:
-  eyebrow: "A deeper kind of everyday"
-  title: "More than fed. Known."
-  body: "Each Cuddavi companion has their own personality, changing needs, and an evolving bond. The more you care, talk, and remember together, the more the relationship becomes yours."
+  eyebrow: A deeper kind of everyday
+  title: More than fed. Known.
+  body: Each Cuddavi companion has their own personality, changing needs, and an evolving
+    bond. The more you care, talk, and remember together, the more the relationship
+    becomes yours.
   modules:
-    - title: "Care for the moment"
-      body: "Notice fullness, energy, and joy. Feed, play, or make room to rest—small responses help you learn what feels right for this companion."
-    - title: "Talk about anything"
-      body: "Conversations draw on a companion’s personality, current state, and the recent moments you have shared."
-    - title: "Keep what you share"
-      body: "Save a meaningful detail as a shared memory, so the parts you choose can carry into conversations to come."
-
+  - title: Care for the moment
+    body: Notice fullness, energy, and joy. Feed, play, or make room to rest—small
+      responses help you learn what feels right for this companion.
+  - title: Talk about anything
+    body: Conversations draw on a companion’s personality, current state, and the
+      recent moments you have shared.
+  - title: Keep what you share
+    body: Save a meaningful detail as a shared memory, so the parts you choose can
+      carry into conversations to come.
 companions:
-  eyebrow: "New perspectives await"
-  title: "Meet someone unexpected."
-  body: "From a quiet moon to an ocean of stars, every companion arrives with a different way of noticing the world."
+  eyebrow: New perspectives await
+  title: Meet someone unexpected.
+  body: From a quiet moon to an ocean of stars, every companion arrives with a different
+    way of noticing the world.
   items:
-    - name: "Moonling"
-      origin: "From a quiet moon"
-      personality: "Gentle, observant, playful when comfortable."
-      image: "/assets/cuddavi/moonling.png"
-    - name: "Cloudfox"
-      origin: "From the cloud gardens"
-      personality: "Curious, witty, and affectionate."
-      image: "/assets/cuddavi/cloudfox.jpg"
-    - name: "Mossling"
-      origin: "From an ancient forest"
-      personality: "Patient, grounded, and quietly humorous."
-      image: "/assets/cuddavi/mossling.jpg"
-    - name: "Starwhale"
-      origin: "From the ocean of stars"
-      personality: "Dreamy, wise, and fascinated by stories."
-      image: "/assets/cuddavi/starwhale.jpg"
-    - name: "Embercub"
-      origin: "From a warm little sun"
-      personality: "Brave, energetic, and loyal."
-      image: "/assets/cuddavi/embercub.jpg"
-    - name: "Orbit Owl"
-      origin: "From a distant orbit"
-      personality: "Thoughtful, quirky, and fond of questions."
-      image: "/assets/cuddavi/orbitowl.jpg"
-
+  - name: Moonling
+    origin: From a quiet moon
+    personality: Gentle, observant, playful when comfortable.
+    image: "/assets/cuddavi/moonling.png"
+  - name: Cloudfox
+    origin: From the cloud gardens
+    personality: Curious, witty, and affectionate.
+    image: "/assets/cuddavi/cloudfox.jpg"
+  - name: Mossling
+    origin: From an ancient forest
+    personality: Patient, grounded, and quietly humorous.
+    image: "/assets/cuddavi/mossling.jpg"
+  - name: Starwhale
+    origin: From the ocean of stars
+    personality: Dreamy, wise, and fascinated by stories.
+    image: "/assets/cuddavi/starwhale.jpg"
+  - name: Embercub
+    origin: From a warm little sun
+    personality: Brave, energetic, and loyal.
+    image: "/assets/cuddavi/embercub.jpg"
+  - name: Orbit Owl
+    origin: From a distant orbit
+    personality: Thoughtful, quirky, and fond of questions.
+    image: "/assets/cuddavi/orbitowl.jpg"
 care:
-  eyebrow: "Care without pressure"
-  title: "A rhythm you can return to."
-  body: "Cuddavi rewards attention without turning affection into a demand. Needs change with time, favorite activities differ by species, and a companion can always be met where they are."
+  eyebrow: Care without pressure
+  title: A rhythm you can return to.
+  body: Cuddavi rewards attention without turning affection into a demand. Needs change
+    with time, favorite activities differ by species, and a companion can always be
+    met where they are.
   steps:
-    - number: "01"
-      title: "Notice"
-      body: "See how fullness, energy, joy, and mood have changed."
-    - number: "02"
-      title: "Respond"
-      body: "Feed, play, or rest together—with a favorite action when needs are balanced."
-    - number: "03"
-      title: "Grow familiar"
-      body: "Care and conversation build a separate bond with every companion."
-
+  - number: '01'
+    title: Notice
+    body: See how fullness, energy, joy, and mood have changed.
+  - number: '02'
+    title: Respond
+    body: Feed, play, or rest together—with a favorite action when needs are balanced.
+  - number: '03'
+    title: Grow familiar
+    body: Care and conversation build a separate bond with every companion.
 continuity:
-  eyebrow: "Conversation with continuity"
-  title: "They bring a point of view. You bring the history."
-  body: "A reply is shaped by who your companion is, how they are feeling, recent conversation, and the shared memory you choose to keep."
+  eyebrow: Conversation with continuity
+  title: They bring a point of view. You bring the history.
+  body: A reply is shaped by who your companion is, how they are feeling, recent conversation,
+    and the shared memory you choose to keep.
   points:
-    - "A distinct voice and temperament for every species"
-    - "Recent conversations kept with that companion on your device"
-    - "A shared memory you can update whenever it matters"
-
+  - A distinct voice and temperament for every species
+  - Recent conversations kept with that companion on your device
+  - A shared memory you can update whenever it matters
 premium:
-  eyebrow: "Cuddavi Premium"
-  title: "One bond can become a whole home."
-  body: "Begin with one companion. Premium opens the door to more—without flattening them into a collection. Every pet keeps a separate life, mood, bond, conversation, and memory with you."
-
+  eyebrow: Cuddavi Premium
+  title: One bond can become a whole home.
+  body: Begin with one companion. Premium opens the door to more—without flattening
+    them into a collection. Every pet keeps a separate life, mood, bond, conversation,
+    and memory with you.
 privacy:
-  eyebrow: "Clear by design"
-  title: "Know what stays and what travels."
-  body: "Your companions, conversation history, and shared memories are stored on your device. When you talk, the message and necessary companion context are sent securely to the AI service and its providers to create a reply."
-
+  eyebrow: Clear by design
+  title: Know what stays and what travels.
+  body: Your companions, conversation history, and shared memories are stored on your
+    device. When you talk, the message and necessary companion context are sent securely
+    to the AI service and its providers to create a reply.
 faq:
-  - question: "Is Cuddavi a game?"
-    answer: "Cuddavi has care and bond systems, but it is designed around companionship rather than winning. There are no public leaderboards or social competition."
-  - question: "What can I do with a companion?"
-    answer: "You can feed, play, rest, talk, give them a name, and keep a shared memory. Their needs, mood, and bond change over time."
-  - question: "Can I adopt more than one pet?"
-    answer: "Yes. You can begin with one companion, while Cuddavi Premium lets you welcome more pets and keep a separate relationship with each one."
-  - question: "Does a companion remember everything?"
-    answer: "No. Recent conversation and a shared memory you choose help shape replies. Cuddavi does not promise perfect or unlimited memory."
-  - question: "Where is my pet data stored?"
-    answer: "Companions, chat history, and shared memories are stored locally on your iPhone. AI conversations require remote processing, as explained before you use them."
-  - question: "Is the app available now?"
-    answer: "Cuddavi is being prepared for App Store review. The download buttons will open the App Store as soon as the release is available."
-
+- question: Is Cuddavi a game?
+  answer: Cuddavi has care and bond systems, but it is designed around companionship
+    rather than winning. There are no public leaderboards or social competition.
+- question: What can I do with a companion?
+  answer: You can feed, play, rest, talk, give them a name, and keep a shared memory.
+    Their needs, mood, and bond change over time.
+- question: Can I adopt more than one pet?
+  answer: Yes. You can begin with one companion, while Cuddavi Premium lets you welcome
+    more pets and keep a separate relationship with each one.
+- question: Does a companion remember everything?
+  answer: No. Recent conversation and a shared memory you choose help shape replies.
+    Cuddavi does not promise perfect or unlimited memory.
+- question: Where is my pet data stored?
+  answer: Companions, chat history, and shared memories are stored locally on your
+    iPhone. AI conversations require remote processing, as explained before you use
+    them.
+- question: Is the app available now?
+  answer: Cuddavi is being prepared for App Store review. The download buttons will
+    open the App Store as soon as the release is available.
 closing:
-  title: "Who will you meet first?"
-  body: "A moonlit observer. A cloud-garden fox. A tiny warm sun. Or someone stranger still."
-  primary: "Download on the App Store"
-
+  title: Who will you meet first?
+  body: A moonlit observer. A cloud-garden fox. A tiny warm sun. Or someone stranger
+    still.
+  primary: Download on the App Store
 download_modal:
-  title: "Your companion is almost ready."
-  body: "Cuddavi is being prepared for App Store review. This download will open on the App Store as soon as the release is available."
-  close: "Got it"
-  support: "Contact support"
+  title: Your companion is almost ready.
+  body: Cuddavi is being prepared for App Store review. This download will open on
+    the App Store as soon as the release is available.
+  close: Got it
+  support: Contact support
+ui:
+  cuddavi_legal_and_support_links: Cuddavi legal and support links
+  cuddavi_home: Cuddavi home
+  cloudfox_a_curious_blue_cuddavi_companion: Cloudfox, a curious blue Cuddavi companion
+  curious: Curious
+  today: today ♡
+  you_always: "“You always"
+  believe_in_me: believe in me.” ♡
+  what_makes_cuddavi_different: What makes Cuddavi different
+  different_hearts: Different hearts.
+  a_brighter_you: A brighter you.
+  embercub_cloudfox_moonling_mossling_and_starwhale_gathered_togeth: Embercub, Cloudfox,
+    Moonling, Mossling, and Starwhale gathered together
+  every_new_life_opens_a_different_world: Every new life opens a different world.
+  some_arrive_from_cloud_gardens_others_carry_forests_small_suns_qu: Some arrive from
+    cloud gardens. Others carry forests, small suns, quiet moons, or whole oceans
+    of stars with them.
+  different_worlds: Different worlds.
+  deeper_bonds: Deeper bonds.
+  different_moments_a_deeper_bond: Different moments. A deeper bond.
+  a_warm_breakfast_bowl_with_berries_and_a_paw_emblem: A warm breakfast bowl with
+    berries and a paw emblem
+  a_warmer_morning: A warmer morning
+  you_prepare_a_favourite_breakfast: You prepare a favourite breakfast,
+  and_they_greet_the_day_a_little_brighter: and they greet the day a little brighter.
+  an_open_journal_with_a_paw_mark_and_a_curious_thought: An open journal with a paw
+    mark and a curious thought
+  curious_conversations: Curious conversations
+  you_talk_about_big_questions: You talk about big questions
+  and_little_wonders_and_they_remember: and little wonders, and they remember
+  what_matters_to_you: what matters to you.
+  soft_blue_blankets_under_a_crescent_moon_and_stars: Soft blue blankets under a crescent
+    moon and stars
+  a_remembered_bedtime_story: A remembered bedtime story
+  you_settle_in_and_they_recall: You settle in, and they recall
+  your_favourite_story_just_like_last_time: your favourite story, just like last time.
+  moonling_embercub_mossling_and_starwhale_together_among_soft_clou: Moonling, Embercub,
+    Mossling, and Starwhale together among soft clouds
+  different_souls: Different souls.
+  same_kind_of_love: Same kind of love. ♡
+  more_companions: More companions
+  to_meet: to meet… →
+  from_a_quiet_moon: From a quiet moon
+  moonling: Moonling
+  gentle_observant_playful_when_comfortable: Gentle, observant, playful when comfortable.
+  every_companion_begins_with_a_nature_of_their_own_what_happens_ne: Every companion
+    begins with a nature of their own. What happens next belongs to both of you.
+  choose_a_companion_to_meet: Choose a companion to meet
+  orbit_owl_thoughtful_and_fond_of_questions: Orbit Owl, thoughtful and fond of questions
+  is_a_home_still_a_place_if_we_keep_adding_new_constellations_to_i: "“Is a home still
+    a place if we keep adding new constellations to it?”"
+  included: Included
+  begin_with_one_companion: Begin with one companion
+  adopt_care_talk_and_keep_a_shared_memory_together: Adopt, care, talk, and keep a
+    shared memory together.
+  make_room_for_more_lives: Make room for more lives
+  welcome_more_companions_each_with_their_own_needs_bond_conversati: Welcome more
+    companions, each with their own needs, bond, conversations, and memories.
+  before_you_meet: Before you meet.
+  cuddavi_app_icon: Cuddavi app icon
+  close: Close
+interaction:
+  a_happy_little_nibble: A happy little nibble.
+  that_was_fun: That was fun!
+  a_peaceful_pause: A peaceful pause.
+  cuddavi_companion: Cuddavi companion

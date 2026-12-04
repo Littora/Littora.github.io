@@ -1,5 +1,6 @@
 ---
-layout: minglewild
+app_subpage: terms-of-service
+layout: minglewild-document
 lang: en
 title: "Minglewild Terms of Service"
 description: "The home of Minglewild’s terms of service. Contact Littora with questions."
@@ -13,7 +14,7 @@ sitemap: false
 
 These Terms of Service ("**Terms**") govern your use of the Minglewild iOS app and related services (the "**Service**"). "Minglewild," "we," "us," or "our" refers to the operator of the Service. If you do not agree, do not use the Service.
 
-Our [Privacy Policy](https://littora.art/apps/minglewild/privacy-policy/) explains data handling. Agreeing to these Terms is not a substitute for any separate consent required by law.
+Our [Privacy Policy]({{ '/apps/minglewild/privacy-policy/' | relative_url }}) explains data handling. Agreeing to these Terms is not a substitute for any separate consent required by law.
 
 ---
 

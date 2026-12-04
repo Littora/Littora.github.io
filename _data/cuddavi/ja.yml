@@ -1,0 +1,171 @@
+seo:
+  title: Cuddavi — あなたとともに成長する小さな命
+  description: 個性、変化するニーズ、会話、共有思い出を持つ AI ペットを迎え入れましょう。一人の仲間を大切にすることも、宇宙全体を歓迎することもできます。
+nav:
+  life: 一緒に暮らす
+  companions: 仲間たち
+  care: ケアの仕組み
+  faq: よくある質問
+  download: ダウンロード
+hero:
+  eyebrow: 独自の命を持つ AI ペット
+  title: あなたとともに成長する小さな命。
+  body: 独自の性質を持つ AI ペットを迎え入れましょう。彼らが必要としているものに気を配り、何でも話し、あなたとの間に歴史が形成されるのを見てください。
+  primary: App Store でダウンロード
+  secondary: 彼らがどのように暮らしているかを見てください
+  note: 親切な設計 · プライベートな会話
+proof:
+- title: 独特の個性
+  body: 二人の仲間が同じように始まることはありません。
+- title: 変化するニーズ
+  body: 彼らは食べ、休み、遊び、そして反応します。
+- title: あなたが共有する思い出
+  body: 会話と瞬間が一緒に残ります。
+bond:
+  eyebrow: より深い日常
+  title: 餌以上です。既知です。
+  body: Cuddavi のコンパニオンはそれぞれ独自の個性、変化するニーズ、そして進化する絆を持っています。一緒に気にかけ、話し、思い出すればするほど、その関係はより自分のものになります。
+  modules:
+  - title: とりあえず気を付けて
+    body: 充実感、エネルギー、喜びに気づきましょう。餌をやる、遊ぶ、休む場所を作るなど、小さな反応は、この仲間にとって何が適切であるかを知るのに役立ちます。
+  - title: 何でも話してください
+    body: 会話は、相手の性格、現在の状態、最近共有した瞬間などに基づいて行われます。
+  - title: 共有したものはそのままにしておく
+    body: 意味のある詳細を共有メモリとして保存すると、選択した部分を今後の会話に持ち込むことができます。
+companions:
+  eyebrow: 新しい視点が待っています
+  title: 思いがけない人に出会う。
+  body: 静かな月から星の海まで、すべての仲間が異なる方法で世界に気づきます。
+  items:
+  - name: Moonling
+    origin: 静かな月から
+    personality: 優しく、観察力があり、快適なときは遊び心があります。
+    image: "/assets/cuddavi/moonling.png"
+  - name: Cloudfox
+    origin: 雲の庭から
+    personality: 好奇心が強く、機知に富み、愛情深い。
+    image: "/assets/cuddavi/cloudfox.jpg"
+  - name: Mossling
+    origin: 古代の森から
+    personality: 忍耐強く、地に足が着いていて、静かにユーモラス。
+    image: "/assets/cuddavi/mossling.jpg"
+  - name: Starwhale
+    origin: 星の海から
+    personality: 夢見がちで、賢くて、物語に魅了されます。
+    image: "/assets/cuddavi/starwhale.jpg"
+  - name: Embercub
+    origin: 暖かい小さな太陽から
+    personality: 勇敢で、精力的で、忠実です。
+    image: "/assets/cuddavi/embercub.jpg"
+  - name: Orbit Owl
+    origin: 遠い軌道から
+    personality: 思慮深く、風変わりで、質問が好きです。
+    image: "/assets/cuddavi/orbitowl.jpg"
+care:
+  eyebrow: プレッシャーをかけないケア
+  title: 戻れるリズム。
+  body: Cuddavi は、愛情を要求に変えることなく、注意に報います。ニーズは時間とともに変化し、好きなアクティビティは種によって異なります。そして、仲間はいつでもどこでも会えます。
+  steps:
+  - number: '01'
+    title: お知らせ
+    body: 満腹感、エネルギー、喜び、気分がどのように変化したかを確認してください。
+  - number: '02'
+    title: 応答する
+    body: 一緒に食事をしたり、遊んだり、休憩したり、ニーズのバランスが取れたときに好きな行動をとったりしましょう。
+  - number: '03'
+    title: 親しみやすくなる
+    body: 思いやりと会話は、すべての仲間との個別の絆を築きます。
+continuity:
+  eyebrow: 継続性のある会話
+  title: 彼らは視点をもたらします。あなたは歴史をもたらします。
+  body: 返信は、相手が誰であるか、相手の気分、最近の会話、保存することを選択した共有の記憶によって決まります。
+  points:
+  - 種族ごとに異なる声と気質
+  - そのコンパニオンとの最近の会話がデバイスに保存されています
+  - 必要なときにいつでも更新できる共有メモリ
+premium:
+  eyebrow: Cuddavi Premium
+  title: ひとつの絆が家全体になることもあります。
+  body: 同行者1名から始めます。 Premium は、コレクションをフラット化することなく、さらに多くのことへの扉を開きます。すべてのペットは、あなたとの個別の生活、気分、絆、会話、思い出を保持します。
+privacy:
+  eyebrow: 設計上明確
+  title: 何が残り、何が旅立つのかを知りましょう。
+  body: 相手、会話履歴、共有メモリはデバイスに保存され、会話を行うと、メッセージと必要なコンパニオンコンテキストがAIサービスとそのプロバイダに安全に送信され、応答を作成します。
+faq:
+- question: Cuddavi はゲームですか?
+  answer: Cuddavi にはケアと絆のシステムがありますが、勝利よりも仲間関係を中心に設計されています。公開リーダーボードや社会的競争はありません。
+- question: 同行者と一緒に何ができるでしょうか？
+  answer: 食事をしたり、遊んだり、休んだり、話したり、名前をつけたり、記憶を共有したりすることができます。
+- question: 複数のペットを引き取ることはできますか?
+  answer: はい、あなたは1つの仲間から始めることができますが、Cuddavi Premiumはあなたがより多くのペットを歓迎し、それぞれと別々の関係を保つことができます。
+- question: 仲間はすべてを覚えていますか？
+  answer: いいえ。最近の会話とあなたが選択した共有記憶は、返信を形作るのに役立ちます。 Cuddavi は、完璧なメモリまたは無制限のメモリを保証するものではありません。
+- question: ペットのデータが保存されている場所は?
+  answer: 仲間、チャット履歴、共有思い出は、iPhone にローカルに保存されます。 AI を使用する前に説明したように、AI の会話にはリモート処理が必要です。
+- question: アプリは現在利用可能ですか?
+  answer: Cuddavi は App Store のレビューを準備中です。リリースが利用可能になるとすぐに、ダウンロード ボタンを押すと App Store
+    が開きます。
+closing:
+  title: 誰に最初に会うか。
+  body: 月明かりの観察者。雲庭のキツネ。小さな暖かい太陽。あるいはまだ見知らぬ誰か。
+  primary: App Store でダウンロード
+download_modal:
+  title: あなたの仲間はほとんど準備ができています。
+  body: Cuddavi は App Store のレビューを準備中です。このダウンロードは、リリースが利用可能になり次第、App Store で開かれます。
+  close: 分かりました
+  support: サポートに連絡する
+ui:
+  cuddavi_legal_and_support_links: Cuddavi 法的リンクとサポート リンク
+  cuddavi_home: Cuddavi ホーム
+  cloudfox_a_curious_blue_cuddavi_companion: Cloudfox、好奇心旺盛な青い Cuddavi の仲間
+  curious: 好奇心いっぱい
+  today: 今日も ♡
+  you_always: "「いつも私を"
+  believe_in_me: 信じてくれるね。」♡
+  what_makes_cuddavi_different: Cuddavi の違い
+  different_hearts: さまざまな心。
+  a_brighter_you: より明るいあなたへ。
+  embercub_cloudfox_moonling_mossling_and_starwhale_gathered_togeth: エンバーカブ、クラウドフォックス、ムーンリング、モスリング、スターホエールが集結
+  every_new_life_opens_a_different_world: 新しい人生が始まるたびに、異なる世界が開かれます。
+  some_arrive_from_cloud_gardens_others_carry_forests_small_suns_qu: クラウドガーデンから到着する人もいます。森、小さな太陽、静かな月、あるいは星の海全体を運ぶ人もいます。
+  different_worlds: 異なる世界。
+  deeper_bonds: より深い絆。
+  different_moments_a_deeper_bond: さまざまな瞬間。より深い絆。
+  a_warm_breakfast_bowl_with_berries_and_a_paw_emblem: ベリーと肉球のエンブレムが入った温かい朝食ボウル
+  a_warmer_morning: 暖かい朝
+  you_prepare_a_favourite_breakfast: お気に入りの朝食を用意して
+  and_they_greet_the_day_a_little_brighter: 少し明るい日を迎えます
+  an_open_journal_with_a_paw_mark_and_a_curious_thought: 足跡と好奇心旺盛な思考を記した開いた日記帳
+  curious_conversations: 興味深い会話
+  you_talk_about_big_questions: 大きな質問です
+  and_little_wonders_and_they_remember: 小さな驚きを思い出します
+  what_matters_to_you: 何が問題なの?
+  soft_blue_blankets_under_a_crescent_moon_and_stars: 三日月と星の下で柔らかな青い毛布
+  a_remembered_bedtime_story: 思い出に残る就寝前の話
+  you_settle_in_and_they_recall: 彼らが思い出すのは
+  your_favourite_story_just_like_last_time: 前回と同じように 君の好きな話だ
+  moonling_embercub_mossling_and_starwhale_together_among_soft_clou: 柔らかい雲の中で一緒に暮らすムーンリング、エンバーカブ、モスリング、スタークジラ
+  different_souls: さまざまな魂。
+  same_kind_of_love: 同じ種類の愛。 ♡
+  more_companions: 仲間が増える
+  to_meet: 会って...>
+  from_a_quiet_moon: 静かな月から
+  moonling: Moonling
+  gentle_observant_playful_when_comfortable: 優しく、観察力があり、快適なときは遊び心があります。
+  every_companion_begins_with_a_nature_of_their_own_what_happens_ne: すべての仲間は、それぞれの性質から始まります。次に何が起こるかは、あなた方二人の責任です。
+  choose_a_companion_to_meet: 会う仲間を選ぶ
+  orbit_owl_thoughtful_and_fond_of_questions: Orbit Owl、思慮深く質問が好き
+  is_a_home_still_a_place_if_we_keep_adding_new_constellations_to_i: "「新しい星座を追加し続ければ、家はまだあるのでしょうか」。"
+  included: 付属
+  begin_with_one_companion: 仲間1人から始める
+  adopt_care_talk_and_keep_a_shared_memory_together: 共有の思い出を受け入れ、世話し、話し、一緒に保ちましょう。
+  make_room_for_more_lives: より多くの命のためのスペースを確保する
+  welcome_more_companions_each_with_their_own_needs_bond_conversati: それぞれが独自のニーズ、絆、会話、思い出を持った、より多くの仲間を歓迎します。
+  before_you_meet: 会う前に。
+  cuddavi_app_icon: Cuddavi アプリアイコン
+  close: 閉じる
+interaction:
+  a_happy_little_nibble: 幸せなちょっとしたおつまみ。
+  that_was_fun: 楽しかったです！
+  a_peaceful_pause: 穏やかな休憩。
+  cuddavi_companion: Cuddavi コンパニオン

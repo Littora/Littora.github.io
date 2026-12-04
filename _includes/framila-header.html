@@ -4,10 +4,10 @@
     <div class="fm-brand">
       <a class="fm-maker" href="{{ '/' | relative_url }}">{% include littora-logo.html color="pine" %}</a>
       <span class="fm-brand__divider" aria-hidden="true"></span>
-      <a class="fm-brand__app" href="{{ app.site_path | relative_url }}"><img src="{{ app.web_icon | relative_url }}" width="40" height="40" alt=""><span>Framila</span></a>
+      <a class="fm-brand__app" href="{{ app_root | relative_url }}"><img src="{{ app.web_icon | relative_url }}" width="40" height="40" alt=""><span>Framila</span></a>
     </div>
-    <nav class="fm-nav" aria-label="Primary">
-      <a class="fm-nav__frames" href="{% if page.framila_home %}#frames{% else %}{{ app.site_path | relative_url }}#frames{% endif %}">The frames</a>
+    <nav class="fm-nav" aria-label="{{ app_common.ui.primary | escape }}">
+      <a class="fm-nav__frames" href="{% if page.framila_home %}#frames{% else %}{{ app_root | relative_url }}#frames{% endif %}">{{ app_copy.ui.the_frames | escape }}</a>
       {% include framila-download-button.html compact=true %}
     </nav>
   </div>

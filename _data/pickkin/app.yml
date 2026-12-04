@@ -1,4 +1,6 @@
 name: Pickkin
+discord_url: "https://discord.gg/fqMEskwgnx"
+has_chat: true
 developer: Littora
 bundle_id: art.littora.pickkin
 site_path: /apps/pickkin/

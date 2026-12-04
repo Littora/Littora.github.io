@@ -2,13 +2,16 @@
   <div class="momentlet-shell momentlet-footer__grid">
     <div class="momentlet-footer__brand">
       <a href="{{ '/' | relative_url }}">{% include littora-logo.html color="ultramarine" weight="regular" %}</a>
-      <p>Where feeling is held, explored, and brought into form.</p>
+      <p>{{ app_copy.ui.where_feeling_is_held_explored_and_brought_into_form | escape }}</p>
     </div>
-    <nav aria-label="Momentlet legal and support links">
-      <a href="{{ '/apps/momentlet/support/' | relative_url }}">Support</a>
-      <a href="{{ '/apps/momentlet/privacy-policy/' | relative_url }}">Privacy Policy</a>
-      <a href="{{ '/apps/momentlet/terms-of-service/' | relative_url }}">Terms of Service</a>
-      <a href="{{ '/apps/momentlet/whats-new/' | relative_url }}">What’s New</a>
+    <nav aria-label="{{ app_copy.ui.momentlet_legal_and_support_links | escape }}">
+      <a href="{{ app_root | append: 'support/' | relative_url }}">{{ app_common.ui.support | escape }}</a>
+      <a href="{{ app_root | append: 'privacy-policy/' | relative_url }}">{{ app_common.ui.privacy_policy | escape }}</a>
+      <a href="{{ app_root | append: 'terms-of-service/' | relative_url }}">{{ app_common.ui.terms_of_service | escape }}</a>
+      <a href="{{ app_root | append: 'whats-new/' | relative_url }}">{{ app_common.ui.what_s_new | escape }}</a>
     </nav>
   </div>
+  {% if page.momentlet_home %}
+    <div class="momentlet-shell app-language-slot">{% include app-i18n/language-menu.html app_id="momentlet" footer=true dark=true %}</div>
+  {% endif %}
 </footer>

@@ -1,0 +1,5 @@
+<link rel="stylesheet" href="{{ '/assets/app-language.css' | relative_url }}">
+<script src="{{ '/assets/app-language.js' | relative_url }}" data-app="{{ include.app_id }}"{% if page.app_subpage or page.widgetflair_subpage or page.chatura_subpage %} data-manual-only{% endif %}></script>
+{% if page.app_subpage == 'support' or page.widgetflair_subpage == 'support' %}
+<link rel="stylesheet" href="{{ '/assets/app-support.css?v=20261203-2' | relative_url }}">
+{% endif %}

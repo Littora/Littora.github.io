@@ -1,5 +1,6 @@
 ---
-layout: framila
+app_subpage: privacy-policy
+layout: framila-document
 lang: en-US
 title: "Framila Privacy Policy"
 description: "The official privacy-policy page for Framila."

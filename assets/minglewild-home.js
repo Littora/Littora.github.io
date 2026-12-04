@@ -1,4 +1,5 @@
 (() => {
+  const t = window.LittoraAppI18n.t;
   'use strict';
 
   // The previews use the same accessible keyboard behavior for their tabs.
@@ -43,15 +44,15 @@
       follows.forEach((button) => {
         const active = followed.has(button.dataset.mwFollow);
         button.setAttribute('aria-pressed', String(active));
-        button.setAttribute('aria-label', `${active ? 'Unfollow' : 'Follow'} ${button.dataset.mwName} in this preview`);
-        button.textContent = active ? 'Following' : 'Follow';
+        button.setAttribute('aria-label', t("action_name_in_this_preview", { action: active ? t("unfollow") : t("follow"), name: button.dataset.mwName }));
+        button.textContent = t(active ? "following_button" : "follow");
       });
       posts.forEach((post) => {
         post.hidden = mode === 'following' && !followed.has(post.dataset.mwPost);
       });
       const count = posts.filter((post) => !post.hidden).length;
       feed.querySelector('.mw-feed__empty').hidden = count !== 0;
-      status.textContent = `${mode === 'following' ? 'Following' : 'For You'}: ${count} sample ${count === 1 ? 'post' : 'posts'}.`;
+      status.textContent = t(count === 1 ? "feed_count_sample_post" : "feed_count_sample_posts", { feed: t(mode === "following" ? "following" : "for_you"), count });
       const focusedPost = document.activeElement.closest('[data-mw-post]');
       if (focusedPost && focusedPost.hidden) feed.querySelector('[aria-selected="true"]').focus();
     }
@@ -69,7 +70,7 @@
         if (followed.has(id)) followed.delete(id);
         else followed.add(id);
         renderFeed();
-        status.textContent = `${followed.has(id) ? 'Following' : 'Unfollowed'} ${button.dataset.mwName} in this preview.`;
+        status.textContent = t(followed.has(id) ? "followed_status" : "unfollowed_status", { name: button.dataset.mwName });
       });
     });
     feed.querySelector('[data-mw-show-all]').addEventListener('click', () => {
@@ -85,7 +86,7 @@
         const icon = button.querySelector('img');
         icon.src = liked ? icon.dataset.mwHeartFilled : icon.dataset.mwHeartOutline;
         const name = button.closest('[data-mw-post]').querySelector('.mw-post__identity strong').textContent;
-        button.setAttribute('aria-label', `${liked ? 'Unlike' : 'Like'} ${name}’s sample post`);
+        button.setAttribute('aria-label', t("action_name_s_sample_post", { action: t(liked ? "unlike" : "like"), name }));
       });
     });
     feed.querySelectorAll('[data-mw-reply]').forEach((button) => {
@@ -94,9 +95,9 @@
         const expanded = button.getAttribute('aria-expanded') !== 'true';
         button.setAttribute('aria-expanded', String(expanded));
         const name = button.closest('[data-mw-post]').querySelector('.mw-post__identity strong').textContent;
-        button.setAttribute('aria-label', `${expanded ? 'Hide' : 'Show'} replies to ${name}’s sample post`);
+        button.setAttribute('aria-label', t("action_replies_to_name_s_sample_post", { action: t(expanded ? "hide" : "show"), name }));
         document.getElementById(button.getAttribute('aria-controls')).hidden = !expanded;
-        button.querySelector('span').textContent = expanded ? 'Hide reply' : 'Replies';
+        button.querySelector('span').textContent = t(expanded ? "hide_reply" : "replies");
       });
     });
     renderFeed();

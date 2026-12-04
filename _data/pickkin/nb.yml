@@ -1,0 +1,285 @@
+hero:
+  title: Én ting mindre å gruble på.
+  body: Si hva du er dratt mellom. Få et gjennomtenkt dytt, reager og finn et valg
+    som føles riktig for i dag.
+features:
+- number: '01'
+  title: Et spørsmål som endrer vinklingen.
+  body: Noen ganger hjelper et uventet spørsmål deg å legge merke til hva en annen
+    liste over fordeler og ulemper ikke kunne.
+- number: '02'
+  title: En hakke du kan presse tilbake på.
+  body: Pickkin tar en side og forteller deg hvorfor. Reaksjonen din bidrar til å
+    gjøre neste dytt mer nyttig.
+- number: '03'
+  title: To ønsker, satt ord på.
+  body: Når to ting trekker deg i forskjellige retninger, se dragkampen i to korte
+    linjer. Velg deretter det som betyr noe i dag.
+steps:
+- number: '1'
+  title: Si ditt lille dilemma.
+  body: En setning er nok. Planer, små kjøp, en ledig ettermiddag – start uansett
+    hvor du står fast.
+- number: '2'
+  title: Se hvordan dyttet føles.
+  body: Trykk på en reaksjon, skyv tilbake eller legg til en liten detalj. Hvert trinn
+    bidrar til å bringe valget i fokus.
+- number: '3'
+  title: Gjør et valg. Fortsett med dagen.
+  body: Godta forslaget eller velg ditt eget. Pickkin avsluttes når du har bestemt
+    deg.
+faq:
+- question: Hva slags beslutninger kan jeg ta?
+  answer: Daglige planer, små kjøp, ting å gjøre og små preferanser. Gi konsekvensbeslutninger
+    til folk og fagfolk som er best egnet til å hjelpe.
+- question: Hvordan velges en nudge?
+  answer: Pickkin bruker det du deler for å velge et nyttig neste trinn – et oppklarende
+    spørsmål, et forslag med en grunn eller to korte linjer som beskriver draget du
+    føler. Du trenger ikke velge en modus.
+- question: Hva om jeg ikke liker forslaget?
+  answer: Skyv tilbake. Pickkin bruker reaksjonen din til å avklare hva som betyr
+    noe eller hvilken tilstand som mangler. En anbefaling er et utgangspunkt, og det
+    endelige valget er ditt.
+- question: Kan jeg starte gratis?
+  answer: Ja. Start med %free_nudges% vellykkede AI-dytt per uke. Pickkin Premium
+    gir deg %premium_nudges% per måned, med månedlige og årlige abonnementer tilgjengelig
+    i appen. Gjeldende priser og fornyelsesdetaljer vises før du abonnerer.
+- question: Hvor går avgjørelsene mine?
+  answer: Dine lagrede avgjørelser forblir på din iPhone. Når du ber om et AI-nudge,
+    sendes ditt dilemma og relevante kontekst til vår AI-tjeneste og dens leverandører.
+    Appen forklarer dette før din første forespørsel. Beslutningshistorikk synkroniseres
+    for øyeblikket ikke mellom enheter.
+- question: Hvilke språk støttes?
+  answer: Engelsk, tysk, fransk, italiensk, japansk, koreansk og norsk bokmål. Velg
+    et språk i Innstillinger eller følg språket til iPhone.
+- question: Fungerer det offline?
+  answer: En internettforbindelse er nødvendig for AI-nudges. Dine lagrede avgjørelser
+    forblir tilgjengelige på enheten din.
+download_modal:
+  title: Nesten på tide å plukke sammen.
+  body: Pickkin forberedes for App Store-gjennomgang. Kom tilbake her for å laste
+    den ned etter godkjenning.
+  close: Skjønner det
+examples:
+- id: plans
+  label: Gå eller bli?
+  dilemma: Jeg er sliten, men jeg vil ikke gå glipp av kveldens planer.
+  nodes:
+    start:
+      eyebrow: En annen vinkel
+      title: Hvis kveldens planer ble kansellert, hvordan ville du ha det?
+      body: Noen ganger gjør en liten endring i spørsmålet reaksjonen din klarere.
+      actions:
+      - label: Lettet
+        next: rest
+      - label: Skuffet
+        next: visit
+    rest:
+      eyebrow: Mitt valg for i kveld
+      title: Bli inne og lad opp.
+      body: Du er sliten, og en kansellert plan vil føles som en lettelse. Resten
+        får min stemme i kveld.
+      pick: Bli inne og lad opp.
+      actions:
+      - label: Gå med dette
+        next: done
+      - label: Ikke helt
+        next: pushback
+    pushback:
+      eyebrow: La oss bli litt klarere
+      title: Hva er du fortsatt tiltrukket av?
+      body: Den delen du er motvillig til å gi opp kan hjelpe oss med å finne en bedre
+        passform.
+      actions:
+      - label: Å se vennene mine
+        next: visit
+      - label: Har en hel kveld
+        next: intentional
+    visit:
+      eyebrow: Litt av det du vil ha
+      title: Gå en liten stund.
+      body: Å se vennene dine virker verdt litt energi. Gjør en kort opptreden og
+        gi deg selv en enkel utgang.
+      pick: Gå en liten stund.
+      actions:
+      - label: Gå med dette
+        next: done
+      - label: Ikke helt
+        next: pushback
+    intentional:
+      eyebrow: Gjør plass til en god kveld
+      title: Få oppholdet til å føles som en plan.
+      body: En favorittfilm, noe godt å spise, en tidlig kveld. En rolig kveld kan
+        fortsatt føles som din.
+      pick: Få oppholdet til å føles som en plan.
+      actions:
+      - label: Gå med dette
+        next: done
+      - label: Ikke helt
+        next: pushback
+- id: purchase
+  label: Kjøpe eller vente?
+  dilemma: Jeg har sammenlignet disse hodetelefonene hele uken. De er på salg, men
+    mine fungerer fortsatt.
+  nodes:
+    start:
+      eyebrow: Mitt første valg
+      title: Gi det en dag.
+      body: Hodetelefonene dine fungerer fortsatt, og det ser ut til at salget haster.
+        Se om du vil ha dem like mye i morgen.
+      pick: Gi det en dag.
+      actions:
+      - label: Det føles riktig
+        next: done
+      - label: Fortsatt fristet
+        next: why
+    why:
+      eyebrow: En nyttig liten forskjell
+      title: Hva ville det nye paret endre?
+      body: La oss skille det du vil bruke fra det som føles vanskelig å gå glipp
+        av.
+      actions:
+      - label: Bedre for min daglige pendling
+        next: commute
+      - label: Stort sett en god deal
+        next: wait
+    commute:
+      eyebrow: En grunn verdt å beholde
+      title: Sjekk hverdagsforskjellen.
+      body: Prøv dem hvis du kan. Hvis de merkbart forbedrer pendlingen din og passer
+        budsjettet ditt, er det en klarere grunn til å kjøpe.
+      pick: Prøv dem før du bestemmer deg.
+      actions:
+      - label: Gå med dette
+        next: done
+      - label: revurdere
+        next: why
+    wait:
+      eyebrow: Mitt valg
+      title: La dette salget passere.
+      body: Du har ikke navngitt en endring du trenger. Behold pengene til noe du
+        allerede vet at du vil like.
+      pick: La dette salget passere.
+      actions:
+      - label: Gå med dette
+        next: done
+      - label: revurdere
+        next: why
+- id: weekend
+  label: Min helg?
+  dilemma: Jeg vil ha en avslappende helg, men jeg vil også at den skal føles litt
+    annerledes.
+  nodes:
+    start:
+      eyebrow: To sider av deg
+      title: Hva føles nærmere denne helgen?
+      voices:
+      - label: Den avslappende siden
+        text: Jeg vil våkne uten en plan.
+      - label: Den nysgjerrige siden
+        text: Jeg vil ha en dag jeg vil huske.
+      actions:
+      - label: En treg morgen
+        next: slow
+      - label: Noe annerledes
+        next: outing
+    slow:
+      eyebrow: La det være litt plass
+      title: Hold morgenen åpen.
+      body: La dagen starte sakte. Hvis du har lyst til å gå ut senere, velg en enkel
+        ting i nærheten.
+      pick: Hold morgenen åpen.
+      actions:
+      - label: Gå med dette
+        next: done
+      - label: Ikke helt
+        next: start
+    outing:
+      eyebrow: Et lite eventyr
+      title: Velg en enkel tur.
+      body: En ny kafé, en kort spasertur et annet sted, en liten utstilling. Hold
+        resten av dagen fri.
+      pick: Velg en enkel tur.
+      actions:
+      - label: Gå med dette
+        next: done
+      - label: Ikke helt
+        next: start
+ui:
+  back_to_pickkin: "← Pickkin-forsiden"
+  pickkin_is_being_prepared_for_app_store_review_downloads_will_ope: Pickkin forberedes
+    for App Store-gjennomgang. Nedlastinger åpnes her etter godkjenning. Send e-post
+    for hjelp
+  see_how_it_feels: Se hvordan det føles
+  for_iphone: For iPhone
+  7_languages: 7 språk
+  free_to_start: Gratis å starte
+  a_little_preview: En liten forhåndsvisning
+  choose_a_sample_dilemma: Velg et eksempeldilemma
+  a_sample_dilemma_your_own_starts_in_the_app: Et eksempel på dilemma. Din egen starter
+    i appen.
+  a_little_clarity_can: Litt klarhet kan
+  change_your_whole_day: endre hele dagen.
+  sometimes_you_need_a_new_angle_sometimes_you_need_someone_to_make: Noen ganger trenger
+    du en ny vinkel. Noen ganger trenger du noen til å gjøre det første valget. Pickkin
+    møter deg der.
+  from_maybe: Fra "kanskje"
+  to_let_s_do_that: å «la oss gjøre det».
+  try_the_little_preview: Prøv den lille forhåndsvisningen
+  pickkin_s_iphone_screen_presents_two_sides_of_tonight_s_plans_and: Pickkins iPhone-skjerm
+    presenterer to sider av kveldens planer og to enkle reaksjoner, ett kort om gangen.
+  one_little_step_at_a_time: Ett lite skritt av gangen.
+  an_example_saved_decision_tonight_s_plans_stay_in_and_recharge: 'Et eksempel på
+    en avgjørelse: Kveldens planer, hold deg inne og lad opp.'
+  tonight_s_plans: Kveldens planer
+  stay_in_and_recharge: Bli inne og lad opp.
+  decided_a_little_lighter: Bestemte seg. Litt lettere.
+  a_choice_you_can_come_back_to: Et valg du kan komme tilbake til.
+  settled_saved: Avgjort, reddet,
+  and_off_your_mind: og av tankene dine.
+  your_decisions_have_a_home_in_my_decisions_keep_your_choice_and_a: Dine avgjørelser
+    har et hjem i Mine beslutninger. Behold valget ditt og et valgfritt lite neste
+    trinn, og kom så tilbake til resten av dagen.
+  saved_decisions_stay_on_your_iphone: Lagrede avgjørelser forblir på din iPhone.
+  a_little_help: Litt hjelp.
+  room_for_more: Plass til flere.
+  start_free_choose_premium_when_you_d_like_more_room_to_decide: Start gratis. Velg
+    Premium når du vil ha mer plass til å bestemme.
+  nudges_a_week: dytter i uken
+  all_three_kinds_of_nudges: Alle tre typer dytt.
+  your_reactions_your_saved_decisions: Dine reaksjoner. Dine lagrede avgjørelser.
+  pickkin_premium: Pickkin Premium
+  nudges_a_month: dytter i måneden
+  a_little_more_room_to_work_things_out: Litt mer plass til å finne ut av ting.
+  monthly_or_annual_in_the_app: Månedlig eller årlig, i appen.
+  a_nudge_counts_when_an_ai_reply_succeeds_subscription_prices_and_: Et dytt teller
+    når et AI-svar lykkes. Abonnementspriser og fornyelsesdetaljer vises i appen.
+  little_questions: Små spørsmål.
+  clear_answers: Klare svar.
+  ask_us_something: Spør oss om noe
+  your_next_little_choice: Ditt neste lille valg
+  could_feel_a_little_lighter: kunne føles litt lettere.
+  say_what_you_re_torn_between_we_ll_take_it_one_nudge_at_a_time: Si hva du er dratt
+    mellom. Vi tar ett dytt om gangen.
+  for_the_little_decisions_in_a_full_real_life: For de små avgjørelsene i et fullt,
+    virkelig liv.
+  download_on_the: Last ned på
+  pickkin_app_icon: Pickkin-appikon
+  download_pickkin_on_the_app_store: Last ned Pickkin på App Store
+  pickkin_home: Pickkin-forsiden
+  pickkin_navigation: Pickkin navigasjon
+  pickkin_information: Pickkin informasjon
+interaction:
+  pickkin_is_being_prepared_for_app_store_review_please_check_back_: Pickkin forberedes
+    for App Store-gjennomgang. Kom tilbake etter godkjenning.
+  that_s_your_pick: Det er ditt valg.
+  a_little_lighter_already_in_the_app_your_choice_is_saved_in_my_de: Litt lettere
+    allerede. I appen lagres valget ditt i Mine beslutninger.
+  try_another_dilemma: Prøv et annet dilemma
+  this_example_is_complete: Dette eksemplet er komplett.
+structured_features:
+- Kontekstuelle beslutningsdytter
+- Spørsmål som avklarer prioriteringer
+- Forslag med begrunnelse
+- Reaksjoner som flytter valget fremover
+- Lokal beslutningshistorie

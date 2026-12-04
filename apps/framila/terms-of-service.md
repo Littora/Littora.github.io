@@ -1,5 +1,6 @@
 ---
-layout: framila
+app_subpage: terms-of-service
+layout: framila-document
 lang: en-US
 title: "Framila Terms of Service"
 description: "The official terms-of-service page for Framila."
@@ -17,7 +18,7 @@ image:
 
 These Terms of Service ("**Terms**") govern your use of the Framila iOS application (the "**Service**"). "**We**," "**us**" and "**our**" refer to the operator of Framila.
 
-By downloading or using the Service, you agree to these Terms. If you do not agree, do not use the Service. Our [Privacy Policy](https://littora.art/apps/framila/privacy-policy/) explains how information is handled.
+By downloading or using the Service, you agree to these Terms. If you do not agree, do not use the Service. Our [Privacy Policy]({{ '/apps/framila/privacy-policy/' | relative_url }}) explains how information is handled.
 
 ## 1) Eligibility
 

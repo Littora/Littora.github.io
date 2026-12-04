@@ -4,6 +4,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fffbf4">
   {% seo %}
+  {% for language in site.data.app_i18n.locales %}
+    {% assign code = language[0] %}
+    {% capture locale_path %}{{ app.site_path }}{% unless code == 'en' %}{{ code }}/{% endunless %}{{ wf_suffix }}{% endcapture %}
+    <link rel="alternate" hreflang="{{ code }}" href="{{ locale_path | absolute_url }}">
+    {% for alternate in language[1].alternates %}<link rel="alternate" hreflang="{{ alternate }}" href="{{ locale_path | absolute_url }}">{% endfor %}
+    {% if code == 'en' %}<link rel="alternate" hreflang="x-default" href="{{ locale_path | absolute_url }}">{% endif %}
+    {% unless code == wf_locale %}<meta property="og:locale:alternate" content="{{ language[1].og }}">{% endunless %}
+  {% endfor %}
+  {% include app-i18n/language-head.html app_id="widgetflair" %}
   {% if page.noindex %}<meta name="robots" content="noindex, follow">{% endif %}
   <link rel="icon" type="image/png" href="{{ '/assets/widgetflair/widgetflair-favicon.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/widgetflair/widgetflair-touch-icon.png' | relative_url }}">

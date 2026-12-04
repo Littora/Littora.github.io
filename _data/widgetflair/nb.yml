@@ -1,0 +1,279 @@
+common:
+  skip: Hopp til innhold
+  home: WidgetFlair-forsiden
+  download: Last ned
+  download_for: Last ned for
+  app_store: Last ned WidgetFlair fra App Store
+  download_label: Last ned WidgetFlair for iPhone
+  free: Gratis
+  premium: Premium
+  icon_alt: WidgetFlair-appikon
+nav:
+  menu: Meny
+  primary: Hovednavigasjon
+  widgets: Widgeter
+  explore: Utforsk widgeter
+  language: Språk
+footer:
+  label: Informasjon om WidgetFlair
+  support: Brukerstøtte
+  whats_new: Nyheter
+  privacy: Personvernerklæring
+  terms: Bruksvilkår
+hero:
+  title: Litt særpreg.
+  second_line: Hver dag.
+  body: 'Vakre widgeter for iPhone som fungerer uten nett. Fra solfylte klokker til
+    en lommehage, en bokhylle og små hverdagsritualer: gjør skjermen til din egen.'
+  secondary: Finn ditt særpreg
+  notes:
+  - Gratis design å starte med
+  - Fungerer uten nett
+  - Ingen konto
+preview:
+  label: Interaktive forhåndsvisninger av WidgetFlair-design
+  clock_label: Forhåndsvisning av Studioklokke som viser 10:08 mandag 5. oktober
+  quote_label: 'Forhåndsvisning av Dagens tanke: Gi litt rom for undring'
+  note_label: 'Forhåndsvisning av Liten lapp: Gi plass til litt glede'
+  try_color: Prøv en farge
+  choose_palette: Velg en palett for Studioklokke
+  palette_label: Paletten %color%
+  note: Illustrative forhåndsvisninger. Dine design, dine detaljer.
+  palette_message: 'Forhåndsvisning av Studioklokke: paletten %color%.'
+  water_message: 'Eksempel på Vannritual: %count% av 8 glass.'
+  water_label: Interaktivt eksempel på Vannritual
+  date: MAN. 5. OKT.
+  quote: Gi litt rom for undring.
+  reminder: En liten påminnelse
+  note_text: Gi plass til litt glede.
+  water_add: Registrer et glass i dette eksempelet
+  water_goal: Dagsmålet ditt er nådd.
+  water_caption: glass i dag
+palettes:
+  butter: Smør
+  cream: Krem
+  lavender: Lavendel
+  clay: Leire
+  forest: Skog
+  midnight: Midnatt
+  sky: Himmel
+  peach: Fersken
+  rose: Rose
+proof:
+  label: WidgetFlair i korte trekk
+  items:
+  - title: En samling
+    body: som vokser
+  - title: Din egen
+    body: palett
+  - title: Design for Hjem-
+    body: og låst skjerm
+  - title: Widgeter
+    body: uten nett
+gallery:
+  title: Liten plass. Så mange muligheter.
+  body: Et favorittøyeblikk, ditt neste eventyr, en liten venn. Her er noen favoritter
+    fra en samling vi fortsetter å utvide med nye design og ideer. Utforsk hele samlingen
+    i appen.
+  status: Utvalgte favoritter. Oppdag mer i appen.
+  filter_label: Filtrer widgetsamlingen
+  category_status: "%category% — utvalgte forhåndsvisninger. Oppdag mer i appen."
+  image_alt: "%name% — eksempeldesign gjengitt av WidgetFlair"
+  footnote: Eksempeldesign fra appen, vist på engelsk med eksempelaktivitet og -innhold.
+    Tilpass dem i liten, mellomstor eller stor størrelse; kompatible design passer
+    også på låst skjerm.
+  filters:
+  - id: all
+    label: Alle forhåndsvisninger
+  - id: clocks
+    label: Klokker
+  - id: dates
+    label: Datoer
+  - id: productivity
+    label: Produktivitet
+  - id: wellbeing
+    label: Velvære
+  - id: playful
+    label: Lek
+  - id: inspiration
+    label: Inspirasjon
+  - id: progress
+    label: Fremdrift
+templates:
+  studioClock:
+    name: Studioklokke
+    description: En tidløs urskive, en frisk palett.
+  digitalClock:
+    name: Myk digitalklokke
+    description: Klokken, vakkert og enkelt.
+  horizonClock:
+    name: Den gylne timen
+    description: Tiden din over et solfylt landskap i papirklipp.
+  windowClock:
+    name: Vindustimer
+    description: Klokken i et solfylt, illustrert vindu.
+  worldClock:
+    name: På tvers av tidssoner
+    description: Hold dine nær, uansett hvor de er.
+  calendar:
+    name: Kalenderflis
+    description: Måneden din med et blikk.
+  countdown:
+    name: Noe å glede seg til
+    description: Hold det neste fine øyeblikket nært.
+  travelTicket:
+    name: Neste stopp
+    description: Ditt neste eventyr på en helt personlig billett.
+  note:
+    name: Liten lapp
+    description: Ord du vil ha i sikte.
+  checklist:
+    name: Små seire
+    description: Noen prioriteringer. Litt mer klarhet.
+  readingShelf:
+    name: Bokhylle
+    description: Et bokmerke som holder lesefremdriften nær.
+  hydration:
+    name: Vannritual
+    description: Små slurker. En daglig rytme.
+  gratitudeJar:
+    name: Takknemlighetskrukke
+    description: Ta vare på et lite, godt øyeblikk hver dag.
+  pocketGarden:
+    name: Lommehage
+    description: En liten vane. En hage som vokser med deg.
+  moodBloom:
+    name: Humørblomst
+    description: Gi dagen en farge. Hold en uke med følelser nær.
+  pixelPet:
+    name: Lommevenn
+    description: En liten pikselvenn som speiler humøret ditt i dag.
+  decisionPebble:
+    name: Et lite eventyr
+    description: Dine muligheter, med et lekent lite valg.
+  fortuneCookie:
+    name: En liten lykkekake
+    description: Åpne en liten, vennlig tanke for dagen.
+  quote:
+    name: Dagens tanke
+    description: En rolig tanke for hver dag.
+  photo:
+    name: Fotoramme
+    description: Et favorittbilde, alltid i nærheten.
+  paperVoyage:
+    name: Papirreise
+    description: En liten malt utflukt, med ord som følger deg.
+  dayProgress:
+    name: Litt mer i dag
+    description: Gi plass til det som betyr noe.
+  yearProgress:
+    name: Året i prikker
+    description: Se året ta form.
+  waffleDay:
+    name: Vaffeldag
+    description: Tjuefire små ruter. En smakfull oversikt over dagen.
+offline:
+  title: Ser nydelig ut.
+  second_line: Virker overalt.
+  body: På vei til jobb. Over skyene. Et sted uten dekning. Widgetene dine er klare
+    når dagen er det.
+  items:
+  - Lag, tilpass og bruk widgeter uten nett
+  - Lagrede design og personlig innhold blir på enheten din
+  - Ingen konto, ingen reklame, ingen bruksanalyse i appen
+  note: Kjøp og gjenoppretting kobler til Apple. Bilder som bare ligger i iCloud,
+    må kanskje lastes ned først.
+how:
+  title: Noen få trykk. En skjerm som er din.
+  steps:
+  - number: '01'
+    title: Finn din favoritt
+    body: Utforsk design etter kategori, eller start med et utvalgt sett. Forhåndsvis
+      alle design gratis.
+  - number: '02'
+    title: Gi det ditt særpreg
+    body: Velg palett og størrelse. Legg til ord, et bilde, en dato eller et personlig
+      mål, og lagre designet.
+  - number: '03'
+    title: Finn en plass til det
+    body: Legg til WidgetFlair via enhetens widgetgalleri, og velg det lagrede designet
+      i Rediger widget.
+  compatibility: Design for Hjem-skjerm og kompatibel låst skjerm
+  guide: Se oppsettveiledningen
+premium:
+  title: Start gratis.
+  second_line: Mer med Premium.
+  body: Hverdagsfavoritter å starte med. En voksende verden av design du kan gjøre
+    til dine.
+  free:
+    title: Dine hverdagsfavoritter.
+    headline: Favoritter hver dag.
+    emphasis: Gratis for deg.
+    items:
+    - Klokker, kalender, notater, små ritualer og mer
+    - Alle fargepaletter
+    - Forhåndsvis hele samlingen gratis
+    - Liten, mellomstor og stor størrelse
+    - Bruk uten nett og ditt eget lagrede bibliotek
+  paid:
+    title: Litt mer personlighet.
+    headline: Hele samlingen.
+    emphasis: Flere måter å gjøre den til din.
+    items:
+    - Alt i gratissamlingen
+    - Illustrerte klokker, bokhyller, hager og lekne design
+    - Nye Premium-design lagt til mens abonnementet er aktivt
+    - Lagrede design virker uten nett og kan fortsatt redigeres etter at Premium avsluttes
+  note: Måneds- eller årsabonnement. Gjeldende priser vises i appen.
+faq_heading:
+  title: De små
+  second_line: detaljene.
+  help: Trenger du hjelp?
+  link: Vi er her for deg.
+faq:
+- question: Fungerer WidgetFlair uten nett?
+  answer: Ja. Du kan utforske, redigere, lagre og bruke widgetene uten nett. Kjøp
+    og gjenoppretting av Premium bruker Apples App Store og krever internett. Et bilde
+    som bare finnes i iCloud, må kanskje lastes ned før bruk uten nett.
+- question: Hva er inkludert gratis?
+  answer: Start med Studioklokke, Myk digitalklokke, Kalenderflis, Liten lapp, Små
+    seire, Vannritual, Takknemlighetskrukke, Lommevenn, Dagens tanke og Litt mer i
+    dag. Alle paletter og størrelser for Hjem-skjermen er tilgjengelige, og du kan
+    forhåndsvise hele samlingen gratis.
+- question: Hva låser Premium opp?
+  answer: Lag og tilpass alle design i samlingen, inkludert illustrerte klokker, lesefremdrift,
+    lekne valg, humørblomster og vanehager. Premium inkluderer også nye Premium-design
+    som legges til mens abonnementet er aktivt. Vi utvider samlingen uten å love en
+    fast utgivelsesplan.
+- question: Hvordan legger jeg en widget på Hjem-skjermen?
+  answer: Lagre først designet i WidgetFlair. Trykk og hold på Hjem-skjermen, trykk
+    Rediger → Legg til widget (eller +), og velg WidgetFlair. Trykk og hold på den
+    nye widgeten, trykk Rediger widget, og velg det lagrede designet. Lagring i appen
+    legger ikke automatisk til en widget.
+- question: Kan jeg bruke widgeter på låst skjerm?
+  answer: Kompatible design støtter innebygde, runde og rektangulære formater på låst
+    skjerm. Tilgjengelige formater avhenger av designet og enheten. Oppsettveiledningen
+    i appen viser kompatible design.
+- question: Kan jeg samhandle med widgetene?
+  answer: Kompatible design lar deg registrere vann, krysse av en prioritet, markere
+    en vane, starte en fokustidtaker, registrere humør, bla en leseside eller velge
+    et lite eventyr. Noen oppføringer, som takknemlighetsnotater, redigeres i appen.
+    iOS bestemmer når widgetene oppdateres.
+- question: Hva skjer hvis jeg avslutter Premium?
+  answer: Lagrede design blir i biblioteket, virker uten nett og kan fortsatt redigeres.
+    Du trenger et aktivt Premium-abonnement for å lage nye Premium-design.
+- question: Hvilke enheter og språk støttes?
+  answer: WidgetFlair støtter iPhone med iOS 17 eller nyere. Velg engelsk, tysk, fransk,
+    italiensk, japansk, koreansk eller norsk bokmål i Mine widgeter → Innstillinger
+    → Appspråk, eller følg systemspråket.
+closing:
+  title: Gjør skjermen
+  second_line: til din egen.
+  body: Litt nyttig. Litt vakkert. Litt særpreg.
+download_modal:
+  title: Snart på Hjem-skjermen din.
+  body: WidgetFlair gjør seg klar for sin første lansering i App Store. Nedlasting
+    blir tilgjengelig her når appen er ute. Kom gjerne tilbake snart.
+  close: Skjønner
+  dismiss: Lukk nedlastingsmeldingen
+  contact: Spørsmål? Send oss en e-post

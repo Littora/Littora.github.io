@@ -1,0 +1,274 @@
+hero:
+  eyebrow: Un piccolo studio per foto significative
+  title: Certi momenti
+  second_line: meritano una cornice.
+  body: Trasforma una foto che ami in un ricordo splendidamente incorniciato. Aggiungi
+    una storia sul retro. Tienila vicina, stampala, o darla a qualcuno che era lì.
+  secondary: Esplora le cornici
+story:
+  title: La foto ha un momento.
+  second_line: Tieni tu la storia.
+  body: Un posto. Una data. Le parole che non vuoi dimenticare. Dai un retro alla
+    tua fotografia e mantieni la parte anteriore meravigliosamente semplice.
+  quote: L'hai chiamato un pomeriggio normale. Penso che mi ricorderò per sempre.
+  place: Domenica, con te
+  date: Maggio 2024
+faq:
+- question: Framila funziona offline?
+  answer: Sì. Creare, modificare, salvare ed esportare sul dispositivo, senza un account.
+    Le foto memorizzate solo in iCloud devono essere scaricate per prime. Acquistare
+    o ripristinare Premium si collega a Apple.
+- question: Cosa posso fare gratis?
+  answer: Inizia con Galleria, Keepsake e Ritratto. Personalizza il tappetino, i colori,
+    il ritaglio, la didascalia e la data; aggiungi una storia e una vera scrittura
+    sul retro. Salva il tuo lavoro e esporta PNG senza fili a 1,600 pixel o a due
+    pagine A4 PDF.
+- question: Cosa aggiunge Premium?
+  answer: Ereditario, Noir, e fotogrammi in lino, due foto Poi & now composizioni,
+    e PNG esporta a 3,200 pixel di larghezza. Abbonamenti mensili e annuali sono disponibili
+    nell'app, dove è possibile vedere i prezzi correnti. I lavori salvati Premium
+    rimangono modificabili ed esportabili al termine dell'abbonamento; i nuovi progetti
+    Premium richiedono un accesso attivo.
+- question: Posso usare la mia calligrafia?
+  answer: Sì. Scrivi o disegna sul retro con il dito. I tuoi tratti diventano parte
+    del ricordo e della sua esportazione.
+- question: Posso stampare o condividere entrambi i lati?
+  answer: Esporta la parte anteriore, quella posteriore o entrambe come PNG separati.
+    Per la stampa, esporta un A4 PDF di due pagine con un lato su ogni pagina, quindi
+    utilizza il foglio di condivisione del sistema. La nitidezza della stampa dipende
+    dalla foto originale e dal ritaglio. Framila non fornisce frame fisici o un servizio
+    di consegna della stampa.
+- question: Dove sono memorizzate le mie foto e i miei ricordi?
+  answer: La libreria rimane sul dispositivo. Framila non ha alcun account, annunci,
+    analisi delle app o archivio cloud degli sviluppatori. La foto originale rimane
+    invariata. I backup dei dispositivi seguono le impostazioni iOS; l'eliminazione
+    di Framila può rimuovere la libreria locale, quindi esportare lavori importanti
+    in File per la custodia.
+- question: Quali dispositivi e lingue sono supportati?
+  answer: Framila supporta iPhone con iOS 17 o successivo. L'app segue la lingua del
+    tuo sistema e supporta inglese, tedesco, francese, italiano, giapponese, coreano
+    e norvegese Bokmål.
+ui:
+  framila_home: Home di Framila
+  download_framila_on_the_app_store: Scarica Framila su App Store
+  a_little_care_for_what_matters: Un po' di attenzione per ciò che conta.
+  framila_information: Informazioni Framila
+  three_free_frames_to_begin_no_account_needed: Tre fotogrammi gratuiti per iniziare.
+    Nessun account necessario.
+  a_memory_in_your_words: UN RICORDO, NELLE TUE PAROLE
+  an_ordinary: Un ordinario
+  afternoon: Pomeriggio.
+  a_memory: Un ricordo
+  forever: per sempre.
+  a_photograph: Una fotografia.
+  a_little_more_meaning: Un po' più di significato.
+  illustrative_keepsake_sample_photograph_story: Fotografia di esempio e storia
+  explore_what_makes_a_framila_keepsake: Scopri cosa rende un ricordo Framila
+  a_frame_that_feels_right: Un telaio che sembra giusto.
+  thoughtful_proportions_quiet_materials: Proporzioni premurose, materiali silenziosi.
+  your_story_on_the_back: La tua storia, sul retro.
+  personal_words_real_handwriting: Parole personali, vera calligrafia.
+  made_to_leave_the_screen: E' stato fatto per lasciare lo schermo.
+  share_or_print_no_watermark: Condividere o stampare. Nessuna filigrana.
+  preview_a_free_frame_style: Anteprima di uno stile cornice libero
+  choose_a_sample_photograph: Scegli una fotografia di esempio
+  milo_at_home_march_2024: Milo, a casa · Marzo 2024
+  illustrative_photos_frames_make_either_your_own: Foto e cornici illustrative · rendono
+    le tue
+  01_give_it_a_frame: 01 / Dategli una cornice
+  less_decoration: Meno decorazioni.
+  more_photograph: Altra fotografia.
+  considered_proportions_quiet_materials_room_to_breathe_start_with: Proporzioni considerate.
+    Materiali silenziosi. Spazio per respirare. Inizia con una composizione completa,
+    quindi personalizza ogni dettaglio.
+  portrait_square_or_landscape: Ritratto, quadrato o paesaggio
+  mat_width_muted_palettes_photo_inspired_colors: Larghezza stuoia, tavolozze mutate
+    e colori di ispirazione fotografica
+  keep_the_whole_photo_or_choose_your_crop: Conserva l'intera foto o scegli il tuo
+    ritaglio
+  a_name_a_date_a_little_note_only_if_you_want: Un nome, una data, una piccola nota
+    – solo se vuoi
+  02_keep_the_words_too: 02 / Mantieni anche le parole
+  a_handwriting_only_you_know: Una calligrafia che solo tu conosci.
+  write_with_your_finger_a_signature_a_small_drawing_a_few_imperfec: Scrivi con il
+    dito. Una firma, un piccolo disegno, alcune parole imperfette. A volte, quelle
+    sono la parte migliore.
+  make_something_personal: Fai qualcosa di personale.
+  illustrative_handwritten_signature: Firma illustrativa scritta a mano
+  the_story_behind_the_photo: La storia dietro la foto
+  flip_the_keepsake: Capovolgi il ricordo
+  the_back_illustrative_story_handwriting: Il retro · storia illustrativa & scrittura
+  03_then_now: 03 / Allora e adesso
+  two_photographs: Due fotografie.
+  all_the_years_between: Tutti gli anni in mezzo.
+  the_first_day_of_school_and_graduation_the_day_you_moved_in_and_t: Il primo giorno
+    di scuola e di laurea, il giorno in cui ti sei trasferito e il giorno in cui sei
+    andato via, lo stesso posto, a distanza di anni.
+  bring_two_photos_together_with_one_frame_their_dates_and_a_few_wo: Riunisci due
+    foto con una cornice, le loro date e alcune parole. Lascia che la distanza tra
+    loro racconti la sua storia.
+  the_same_alpine_lake_in_early_summer_with_green_trees_and_a_rowin: Lo stesso lago
+    alpino all'inizio dell'estate, con alberi verdi e una barca a remi
+  june_2018: Giugno 2018
+  the_alpine_lake_in_autumn_with_golden_leaves_and_a_rowing_boat: Il lago alpino in
+    autunno, con foglie dorate e una barca a remi
+  october_2024: Ottobre 2024
+  the_same_lake_a_different_chapter: Lo stesso lago, un altro capitolo.
+  illustrative_two_photo_composition_sample_photos_dates: Composizione illustrativa
+    a due foto · foto campione e date
+  from_your_camera_roll_to_something_more: Dal rullino fotografico a qualcosa di più
+  keep_it_show_it: Tienilo, fallo vedere.
+  give_it_with_love: Datelo con amore.
+  a_finished_keepsake_is_made_to_leave_the_editor_decide_how_you_wa: Un ricordo finito
+    viene fatto per lasciare l'editore. Decidi come vuoi trattenertelo.
+  no_watermark: Nessuna filigrana
+  a_collection_that_stays_close: Una collezione che resta vicina.
+  save_on_your_device_search_your_stories_find_a_favorite_and_retur: Salva sul tuo
+    dispositivo. Cerca le tue storie, trova un preferito e torna ai momenti che contano.
+  a_photo_a_story_or_both: Una foto, una storia o entrambe.
+  share_the_front_the_back_or_both_as_separate_images_no_watermark_: Condividi la
+    parte anteriore, la parte posteriore, o entrambe come immagini separate. Nessuna
+    filigrana ottiene tra la tua foto e il suo significato.
+  something_you_can_hold: Qualcosa che puoi tenere.
+  export_a_two_page_a4_pdf_for_printing_slip_it_into_a_card_put_it_: Esportare un
+    A4 PDF di due pagine per la stampa. Inseriscilo in un biglietto, mettilo sul muro
+    o regalalo a qualcuno che ami.
+  illustration_of_family_pet_and_travel_keepsakes_stored_in_a_local: Illustrazione
+    di ricordi di famiglia, animali domestici e viaggio memorizzati in una raccolta
+    iPhone locale
+  my_memories: I miei ricordi
+  saved_on_this_iphone: Salvato su questo iPhone
+  then_now: Poi & ora
+  two_chapters_together: Due capitoli, insieme
+  your_studio: Il tuo studio
+  even_in_airplane_mode: Anche in modalità aereo.
+  illustrative_local_collection: Raccolta locale illustrativa
+  a_complete_studio_on_your_iphone: Uno studio completo, sul tuo iPhone
+  your_studio_0588a7: Il tuo studio.
+  wherever_you_are: Ovunque tu sia.
+  on_a_long_journey_in_a_quiet_corner_somewhere_with_no_signal_turn: In un lungo viaggio.
+    In un angolo tranquillo. Da qualche parte senza segnale. Trasforma una foto in
+    qualcosa di significativo, dal primo raccolto all'esportazione finale.
+  make_the_whole_keepsake_offline: Rendere tutto il keepake offline.
+  choose_a_frame_write_on_the_back_save_and_export_every_creative_s: Scegli una cornice,
+    scrivi sul retro, salva ed esporta. Ogni passaggio creativo funziona senza Wi-Fi.
+  your_collection_stays_on_your_iphone: La tua collezione rimane sul tuo iPhone.
+  no_account_to_open_no_ads_or_app_analytics_just_your_photos_your_: Nessun account
+    da aprire. Nessun annuncio o analisi delle app. Solo le tue foto, le tue parole,
+    e un luogo per conservarle.
+  download_icloud_only_photos_first_purchases_and_restores_connect_: Scarica prima
+    le foto solo per iCloud. Acquisti e ripristini si collegano a Apple. Esporta ricordi
+    preziosi per tenerli al sicuro.
+  a_few_thoughtful_touches: Alcuni tocchi premurosi
+  one_photo_is_all_it_takes: Una foto è tutto ciò che serve.
+  choose_what_matters: Scegli ciò che conta.
+  a_person_a_place_a_wonderfully_ordinary_afternoon_pick_a_photo_fr: Una persona,
+    un luogo, un pomeriggio meravigliosamente ordinario. Scegli una foto dalla tua
+    libreria.
+  give_it_a_little_care: Dategli un po' di cura.
+  find_its_frame_adjust_the_space_and_colors_add_a_date_a_story_or_: Trova la sua
+    cornice. Regola lo spazio e i colori. Aggiungi una data, una storia o la tua calligrafia.
+  make_it_a_keepsake: Fallo diventare un ricordo.
+  save_it_to_your_collection_export_share_or_print_it_whenever_you_: Salvalo nella
+    tua collezione. Esportalo, condividilo o stampalo quando sei pronto.
+  begin_with_a_photograph: Inizia con una fotografia
+  meaning_comes_free: Il che significa che e' gratis.
+  more_possibilities_with_premium: Più possibilità con Premium.
+  a_beautiful_place_to_start: Un bel posto per iniziare.
+  everything_you_need_for_a_single_photo_keepsake: Tutto ciò di cui hai bisogno per
+    un ricordo di una sola foto.
+  gallery_keepsake_portrait_frames: Cornici per gallerie, ricordi e ritratti
+  colors_mat_width_crop_caption_date: Colori, larghezza del tappetino, ritaglio, didascalia
+    e data
+  a_story_real_handwriting_on_the_back: Una storia e una vera calligrafia sul retro
+  local_collection_search_favorites: Collezione locale, ricerca e preferiti
+  1_600_pixel_png_two_page_a4_pdf_exports: 1,600-pixel PNG e esportazioni di due pagine
+    A4 PDF
+  a_wider_world_of_keepsakes: Un mondo più ampio di ricordi.
+  for_more_ways_to_tell_your_story: Per ulteriori modi per raccontare la tua storia.
+  everything_in_framila: Tutto in Framila
+  heirloom_noir_linen_frames: Cimelio, noir e cornici di lino
+  two_photo_then_now_compositions: Due foto Poi & ora composizioni
+  3_200_pixel_png_exports: 3,200-pixel PNG esportazioni
+  saved_premium_works_stay_editable_after_expiry: I lavori salvati Premium rimangono
+    modificabili dopo la scadenza
+  monthly_or_yearly_current_prices_appear_in_the_app: Mensile o annuale. I prezzi
+    correnti appaiono nell'app.
+  the_useful_details: I dettagli utili
+  a_few_things: Alcune cose
+  you_might_wonder: Potresti chiedertelo.
+  framila_app_icon: Icona dell'app Framila
+  there_s_probably_a_photo_you_re_thinking_of: Ci sono probabilmente una foto a cui
+    si sta pensando.
+  give_it: Datemelo
+  a_place_to_stay: un posto dove stare.
+  make_something_worth_keeping: Crea qualcosa che valga la pena tenere.
+  for_iphone_ios_17_or_later: Per iPhone · iOS 17 o successivo
+  the_frames: I quadri
+  preview_photo: Anteprima %name% foto
+product:
+  styles:
+  - id: gallery
+    name: Galleria
+    premium: false
+    description: Una cornice raffinata e sobria. Spazio generoso in avorio. La fotografia
+      viene prima.
+  - id: keepsake
+    name: Keepsake
+    premium: false
+    description: Carta calda, un morbido bordo in legno, e spazio per una piccola
+      nota significativa.
+  - id: portrait
+    name: Ritratto
+    premium: false
+    description: Un'ambientazione composta e formale per un nome, una data e un traguardo
+      che vale la pena ricordare.
+  - id: heirloom
+    name: Cimelio
+    premium: true
+    description: Il calore tranquillo della noce.
+  - id: noir
+    name: Noir
+    premium: true
+    description: Carbone e un sottile bordo in ottone.
+  - id: linen
+    name: Biancheria
+    premium: true
+    description: Morbidi toni di lino naturale.
+  memories:
+    family:
+      label: Famiglia
+      image: "/assets/framila/memory-family.webp"
+      alt: Una madre e una figlia condividono un pomeriggio tranquillo insieme in
+        un giardino soleggiato
+      caption: Domenica, con te
+      date: Maggio 2024
+      width: 900
+      height: 1125
+    companion:
+      label: Compagno
+      image: "/assets/framila/memory-companion.webp"
+      alt: Un golden retriever che riposa davanti alla porta di una cucina illuminata
+        dal sole
+      caption: Milo, a casa.
+      date: Marzo 2024
+      width: 900
+      height: 1125
+    lake:
+      label: Un posto
+      image: "/assets/framila/memory-autumn.webp"
+      alt: Una barca di legno su un tranquillo lago alpino, con alberi e montagne
+        dorate
+      caption: Una giornata in riva al lago
+      date: Ottobre 2024
+      width: 900
+      height: 1125
+interaction:
+  the_front_illustrative_keepsake: Il fronte · raccoglitore illustrativo
+structured_features:
+- Foto incorniciatura fuori rete
+- Collezioni a sei cornici
+- Storie personali e calligrafia sul retro
+- Due foto Poi & ora composizioni con Premium
+- Libreria locale, ricerca e preferiti
+- Esportazione senza fili PNG e due pagine A4 PDF

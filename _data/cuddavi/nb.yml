@@ -1,0 +1,204 @@
+seo:
+  title: Cuddavi — et lite liv som vokser med deg
+  description: Adopter et AI-kjæledyr med en personlighet, skiftende behov, samtaler
+    og delte minner. Ta vare på en ledsager eller velkommen et helt univers.
+nav:
+  life: Livet sammen
+  companions: Ledsager
+  care: Hvordan omsorg fungerer
+  faq: FAQ
+  download: Last ned
+hero:
+  eyebrow: AI kjæledyr med sitt eget liv
+  title: Et lite liv som vokser med deg.
+  body: Adopter et AI-kjæledyr med en egen natur. Ta vare på det de trenger, snakk
+    om hva som helst og se en historie mellom dere.
+  primary: Last ned på App Store
+  secondary: Se hvordan de lever
+  note: Kind by design · Private samtaler
+proof:
+- title: Distinkte personligheter
+  body: Ingen to følgesvenner begynner likt.
+- title: Trenger den endringen
+  body: De spiser, hviler, leker og reagerer.
+- title: Minner du deler
+  body: Samtaler og øyeblikk forblir sammen.
+bond:
+  eyebrow: En dypere form for hverdag
+  title: Mer enn matet. Kjent.
+  body: Hver Cuddavi-ledsager har sin egen personlighet, skiftende behov og et bånd
+    i utvikling. Jo mer du bryr deg, snakker og husker sammen, jo mer blir forholdet
+    ditt.
+  modules:
+  - title: Ta vare på øyeblikket
+    body: Legg merke til fylde, energi og glede. Mat, lek eller gi plass til å hvile
+      – små svar hjelper deg å lære hva som føles riktig for denne følgesvennen.
+  - title: Snakk om hva som helst
+    body: Samtaler trekker på en ledsagers personlighet, nåværende tilstand og de
+      siste øyeblikkene du har delt.
+  - title: Behold det du deler
+    body: Lagre en meningsfull detalj som et delt minne, slik at delene du velger
+      kan ta med i samtaler som kommer.
+companions:
+  eyebrow: Nye perspektiver venter
+  title: Møt noen uventet.
+  body: Fra en stille måne til et hav av stjerner, hver følgesvenn kommer med en annen
+    måte å legge merke til verden på.
+  items:
+  - name: Moonling
+    origin: Fra en stille måne
+    personality: Mild, observant, leken når det er komfortabelt.
+    image: "/assets/cuddavi/moonling.png"
+  - name: Cloudfox
+    origin: Fra skyhagene
+    personality: Nysgjerrig, vittig og kjærlig.
+    image: "/assets/cuddavi/cloudfox.jpg"
+  - name: Mossling
+    origin: Fra en gammel skog
+    personality: Tålmodig, jordet og stille humoristisk.
+    image: "/assets/cuddavi/mossling.jpg"
+  - name: Starwhale
+    origin: Fra havet av stjerner
+    personality: Drømmende, klok og fascinert av historier.
+    image: "/assets/cuddavi/starwhale.jpg"
+  - name: Embercub
+    origin: Fra en varm liten sol
+    personality: Modig, energisk og lojal.
+    image: "/assets/cuddavi/embercub.jpg"
+  - name: Orbit Owl
+    origin: Fra en fjern bane
+    personality: Gjennomtenkt, sære og glad i spørsmål.
+    image: "/assets/cuddavi/orbitowl.jpg"
+care:
+  eyebrow: Stell uten press
+  title: En rytme du kan vende tilbake til.
+  body: Cuddavi belønner oppmerksomhet uten å gjøre hengivenhet til en etterspørsel.
+    Behovene endrer seg med tiden, favorittaktiviteter varierer fra art til art, og
+    en ledsager kan alltid dekkes der de er.
+  steps:
+  - number: '01'
+    title: Legg merke til
+    body: Se hvordan fylde, energi, glede og humør har endret seg.
+  - number: '02'
+    title: Svar
+    body: Mat, lek eller hvil sammen – med en favoritthandling når behovene er balansert.
+  - number: '03'
+    title: Bli kjent
+    body: Omsorg og samtale bygger et separat bånd med hver følgesvenn.
+continuity:
+  eyebrow: Samtale med kontinuitet
+  title: De kommer med et synspunkt. Du tar med historien.
+  body: Et svar er formet av hvem din følgesvenn er, hvordan de har det, nylig samtale
+    og det delte minnet du velger å beholde.
+  points:
+  - En distinkt stemme og temperament for alle arter
+  - Nylige samtaler holdt med den følgesvennen på enheten din
+  - Et delt minne du kan oppdatere når det betyr noe
+premium:
+  eyebrow: Cuddavi Premium
+  title: Ett bånd kan bli et helt hjem.
+  body: Begynn med en ledsager. Premium åpner døren til flere – uten å flate dem ut
+    til en samling. Hvert kjæledyr har et eget liv, humør, bånd, samtale og minne
+    med deg.
+privacy:
+  eyebrow: Tydelig etter design
+  title: Vet hva som blir og hva som reiser.
+  body: Dine ledsagere, samtalehistorikk og delte minner lagres på enheten din. Når
+    du snakker, sendes meldingen og den nødvendige følgekonteksten sikkert til AI-tjenesten
+    og dens leverandører for å lage et svar.
+faq:
+- question: Er Cuddavi et spill?
+  answer: Cuddavi har omsorgs- og bindingssystemer, men den er designet rundt vennskap
+    i stedet for å vinne. Det er ingen offentlige ledertavler eller sosial konkurranse.
+- question: Hva kan jeg gjøre med en ledsager?
+  answer: Du kan mate, leke, hvile, snakke, gi dem et navn og beholde et felles minne.
+    Deres behov, humør og bånd endres over tid.
+- question: Kan jeg adoptere mer enn ett kjæledyr?
+  answer: Ja. Du kan begynne med én følgesvenn, mens Cuddavi Premium lar deg ta imot
+    flere kjæledyr og holde et separat forhold til hvert enkelt.
+- question: Husker en ledsager alt?
+  answer: Nei. Nylig samtale og et delt minne du velger hjelper med å forme svar.
+    Cuddavi lover ikke perfekt eller ubegrenset minne.
+- question: Hvor lagres kjæledyrdataene mine?
+  answer: Ledsagere, chattehistorikk og delte minner lagres lokalt på din iPhone.
+    AI-samtaler krever ekstern behandling, som forklart før du bruker dem.
+- question: Er appen tilgjengelig nå?
+  answer: Cuddavi forberedes for App Store-gjennomgang. Nedlastingsknappene vil åpne
+    App Store så snart utgivelsen er tilgjengelig.
+closing:
+  title: Hvem møter du først?
+  body: En månebelyst observatør. En skyhagerev. En liten varm sol. Eller noen fremmede
+    fortsatt.
+  primary: Last ned på App Store
+download_modal:
+  title: Kompisen din er nesten klar.
+  body: Cuddavi forberedes for App Store gjennomgang. Denne nedlastingen vil åpne
+    på App Store så snart utgivelsen er tilgjengelig.
+  close: Skjønner det
+  support: Kontakt support
+ui:
+  cuddavi_legal_and_support_links: Cuddavi juridiske og støttekoblinger
+  cuddavi_home: Cuddavi-forsiden
+  cloudfox_a_curious_blue_cuddavi_companion: Cloudfox, en nysgjerrig blå Cuddavi følgesvenn
+  curious: Nysgjerrig
+  today: i dag ♡
+  you_always: "«Du tror alltid"
+  believe_in_me: på meg.» ♡
+  what_makes_cuddavi_different: Hva gjør Cuddavi annerledes
+  different_hearts: Forskjellige hjerter.
+  a_brighter_you: En lysere deg.
+  embercub_cloudfox_moonling_mossling_and_starwhale_gathered_togeth: Embercub, Cloudfox,
+    Moonling, Mossling og Starwhale samlet seg
+  every_new_life_opens_a_different_world: Hvert nytt liv åpner en annen verden.
+  some_arrive_from_cloud_gardens_others_carry_forests_small_suns_qu: Noen kommer fra
+    skyhager. Andre har med seg skog, små soler, stille måner eller hele hav av stjerner.
+  different_worlds: Ulike verdener.
+  deeper_bonds: Dypere bånd.
+  different_moments_a_deeper_bond: Ulike øyeblikk. Et dypere bånd.
+  a_warm_breakfast_bowl_with_berries_and_a_paw_emblem: En varm frokostskål med bær
+    og poteemblem
+  a_warmer_morning: En varmere morgen
+  you_prepare_a_favourite_breakfast: Du tilbereder en favorittfrokost,
+  and_they_greet_the_day_a_little_brighter: og de hilser dagen litt lysere.
+  an_open_journal_with_a_paw_mark_and_a_curious_thought: En åpen journal med potemerke
+    og en nysgjerrig tanke
+  curious_conversations: Nysgjerrige samtaler
+  you_talk_about_big_questions: Du snakker om store spørsmål
+  and_little_wonders_and_they_remember: og små under, og de husker
+  what_matters_to_you: det som betyr noe for deg.
+  soft_blue_blankets_under_a_crescent_moon_and_stars: Myke blå tepper under en halvmåne
+    og stjerner
+  a_remembered_bedtime_story: En husket godnatthistorie
+  you_settle_in_and_they_recall: Du setter deg inn, og de husker det
+  your_favourite_story_just_like_last_time: din favoritthistorie, akkurat som forrige
+    gang.
+  moonling_embercub_mossling_and_starwhale_together_among_soft_clou: Moonling, Embercub,
+    Mossling og Starwhale sammen blant myke skyer
+  different_souls: Forskjellige sjeler.
+  same_kind_of_love: Samme type kjærlighet. ♡
+  more_companions: Flere følgesvenner
+  to_meet: å møte... →
+  from_a_quiet_moon: Fra en stille måne
+  moonling: Moonling
+  gentle_observant_playful_when_comfortable: Mild, observant, leken når det er komfortabelt.
+  every_companion_begins_with_a_nature_of_their_own_what_happens_ne: Hver følgesvenn
+    begynner med sin egen natur. Det som skjer videre tilhører dere begge.
+  choose_a_companion_to_meet: Velg en følgesvenn å møte
+  orbit_owl_thoughtful_and_fond_of_questions: Orbit Owl, gjennomtenkt og glad i spørsmål
+  is_a_home_still_a_place_if_we_keep_adding_new_constellations_to_i: '"Er et hjem
+    fortsatt et sted hvis vi fortsetter å legge til nye konstellasjoner til det?"'
+  included: Inkludert
+  begin_with_one_companion: Begynn med en ledsager
+  adopt_care_talk_and_keep_a_shared_memory_together: Adopter, bry deg, snakk og hold
+    et felles minne sammen.
+  make_room_for_more_lives: Gjør plass til flere liv
+  welcome_more_companions_each_with_their_own_needs_bond_conversati: Ta imot flere
+    følgesvenner, hver med sine egne behov, bånd, samtaler og minner.
+  before_you_meet: Før dere møtes.
+  cuddavi_app_icon: Cuddavi appikon
+  close: Lukk
+interaction:
+  a_happy_little_nibble: En glad liten napp.
+  that_was_fun: Det var gøy!
+  a_peaceful_pause: En fredelig pause.
+  cuddavi_companion: Cuddavi følgesvenn

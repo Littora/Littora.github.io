@@ -8,6 +8,17 @@ whats_new_heading: "Hva er nytt"
 permalink: /apps/chatura/nb/whats-new/
 ---
 
+## Versjon 1.4.1 — En mer stabil opplevelse, litt mer å utforske
+
+Denne oppdateringen retter feil for mer pålitelig bruk i hverdagen og gir deg litt mer å utforske med nye appanbefalinger.
+
+### Forbedringer i versjon 1.4.1
+
+- **En mer stabil hverdagsopplevelse**: Vi har rettet noen feil for å gjøre Chatura mer pålitelig i daglig bruk.
+- **Litt mer å utforske**: Ta en titt på appene vi anbefaler, og se om noe vekker interessen.
+
+Takk for at du er her — vi fortsetter å finpusse Chatura med omtanke, slik at hverdagsbruken kan føles litt mer stabil.
+
 ## Versjon 1.4.0 — Smidigere chatter, mer innbydende Moments
 
 Denne oppdateringen knytter Moments og chatter tettere sammen, med Moments sitert i chatten, mer varierte bilder og et fornyet uttrykk i hele Chatura. Du får også flere valg for meldinger og data, tydeligere veiledning og forbedringer som gjør hverdagsbruken mer pålitelig.

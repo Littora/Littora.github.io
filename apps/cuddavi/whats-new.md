@@ -1,7 +1,10 @@
 ---
+layout: cuddavi-document
+app_subpage: whats-new
 title: "What’s New in Cuddavi"
 description: "Release notes and product updates for Cuddavi."
 permalink: /apps/cuddavi/whats-new/
+lang: en-US
 ---
 
 # What’s New

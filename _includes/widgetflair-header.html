@@ -4,14 +4,14 @@
     <div class="wf-brand">
       <a class="wf-brand__maker" href="{{ '/' | relative_url }}">{% include littora-logo.html color="pine" %}</a>
       <span class="wf-brand__divider" aria-hidden="true"></span>
-      <a class="wf-brand__app" href="{{ app.site_path | relative_url }}"><img src="{{ app.web_icon | relative_url }}" width="40" height="40" alt=""><span>WidgetFlair</span></a>
+      <a class="wf-brand__app" href="{{ wf_root | relative_url }}"><img src="{{ app.web_icon | relative_url }}" width="40" height="40" alt=""><span>WidgetFlair</span></a>
     </div>
-    <button class="wf-menu" type="button" aria-expanded="false" aria-controls="wf-navigation" data-wf-menu>Menu <span aria-hidden="true">+</span></button>
-    <nav class="wf-nav" id="wf-navigation" aria-label="Primary" data-wf-navigation>
+    <button class="wf-menu" type="button" aria-expanded="false" aria-controls="wf-navigation" data-wf-menu>{{ wf_copy.nav.menu }} <span aria-hidden="true">+</span></button>
+    <nav class="wf-nav" id="wf-navigation" aria-label="{{ wf_copy.nav.primary | escape }}" data-wf-navigation>
       {% if page.widgetflair_home %}
-        <a href="#widgets">Widgets</a>
+        <a href="#widgets">{{ wf_copy.nav.widgets }}</a>
       {% else %}
-        <a href="{{ app.site_path | relative_url }}">Explore widgets</a>
+        <a href="{{ wf_root | relative_url }}">{{ wf_copy.nav.explore }}</a>
       {% endif %}
       {% include widgetflair-download-button.html compact=true %}
     </nav>

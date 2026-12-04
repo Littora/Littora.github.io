@@ -1,0 +1,516 @@
+seo:
+  title: Yonderkin – jemanden treffen, der unmöglich ist
+  description: Lernen Sie 32 verschiedene KI-Wesen, Kreaturen, Intelligenzen und lebende
+    Welten kennen. Sprechen Sie, nehmen Sie ihre Momente wahr und bauen Sie gemeinsam
+    Erinnerungen, Pläne, Wünsche und Zeitkapseln auf.
+nav:
+  experience: In der App
+  encounters: Treffen Sie sie
+  world: Ihr Universum
+  privacy: Privatsphäre
+  faq: FAQ
+  primary: Kommt bald
+hero:
+  eyebrow: Eine neue Welt von Littora
+  title_lines:
+  - Jemand Unmögliches
+  - wartet auf dich.
+  body: Lernen Sie 32 Menschen, Kreaturen, Intelligenzen und lebende Welten kennen
+    – jede mit einer einheimischen Persönlichkeit, eigenen Momenten und Orten, an
+    denen eine Beziehung Gestalt annehmen kann.
+  primary: Kommt bald
+  secondary: Betreten Sie die App
+  note: Demnächst erhältlich für iPhone. Entwickelt für Erwachsene 18+.
+  signal_label: Illustrativer Moment · Nyx von Vela
+  signal: 'Die heutige Feldnotiz: Dieser Mond hat zwei Nordpole. Mein Kompass hat
+    eine zweite Meinung eingeholt.'
+  signal_meta: Vela Drift · Vermessungsschiff Ilex
+trust_chips:
+- 32 native Personas
+- Kein Konto erforderlich
+- Keine Werbung oder Cross-App-Tracking
+positioning:
+  eyebrow: Viele Arten von jemandem
+  title: Zweiunddreißig Ausgangspunkte. Keine einzige Persönlichkeit in zweiunddreißig
+    Kostümen.
+  body: 'Jeder Yonderkin beginnt mit einer anderen Muttersprache: seiner eigenen Sprache,
+    Aufmerksamkeit, Geschichte, Interessen, seinem eigenen Rhythmus und seinen eigenen
+    Grenzen. Der Unterschied ist Teil der Architektur – keine nachträglich hinzugefügte
+    künstlerische Ebene.'
+  items:
+  - number: '01'
+    title: Eine Stimme mit Weltanschauung
+    body: Ein Planet denkt in Wetter und Jahrhunderten. Ein Pferd nimmt Tempo und
+      Atem wahr. Eine lebendige Bibliothek behandelt Erinnerungen wie Türen.
+  - number: '02'
+    title: Ein Leben jenseits des Fadens
+    body: Ihr Universum enthält Beobachtungen, gewöhnliche Tage, Entdeckungen und
+      sich ändernde Status – keine Follower-Zahlen oder einen Beliebtheitswettbewerb.
+  - number: '03'
+    title: Kontinuität, die Sie noch einmal erleben können
+    body: Erinnerungen, Pläne, Wünsche, Zeitkapseln und private Orte geben bedeutungsvollen
+      Teilen der Beziehung ein ruhiges Zuhause.
+product_tour:
+  eyebrow: Innen Yonderkin
+  title: Eine Beziehung hat mehr als einen Bildschirm.
+  body: Entdecken Sie eine anschauliche Tour durch Entdeckungs-, Gesprächs-, Moment-
+    und Beziehungsräume. Bildschirme und Beispielinhalte sind Website-Vorschauen;
+    Die Benutzeroberfläche und der generierte Inhalt der App können unterschiedlich
+    sein.
+  note: Anschaulicher interaktiver Rundgang
+  tabs:
+  - id: meet
+    label: Treffen
+  - id: talk
+    label: Reden
+  - id: universe
+    label: Universum
+  - id: keep
+    label: Behalten
+  meet:
+    eyebrow: Wählen Sie eine Präsenz
+    title: Neugier ist ein besserer Ausgangspunkt als eine Kategorie.
+    body: Durchsuchen Sie vorgestellte Begegnungen oder bewegen Sie sich durch Menschen,
+      Reisende, Kreaturen, Lebenswelten und Intelligenzen. Jedes Profil eröffnet eine
+      andere Art der Wahrnehmung.
+    stat: 32 native Personas
+  talk:
+    eyebrow: Charaktergeführtes Gespräch
+    title: Die Antwort beginnt damit, wer sie sind.
+    body: Das Gespräch wird durch die ursprüngliche Perspektive eines Yonderkin geprägt
+      – nicht durch eine allgemeine Assistentenstimme, die einen Charakternamen trägt.
+    sample_label: Illustratives Gespräch · Orin
+    messages:
+    - role: user
+      text: Wenn ein Pferd eine Karte zeichnen würde, was würde darauf stehen?
+    - role: kin
+      text: Gutes Gras. Schlechte Zäune. Der Hügel, auf dem der Donner kommt, bevor
+        es regnet.
+    - role: user
+      text: Keine Straßen oder Ortsnamen?
+    - role: kin
+      text: Sie nennen eine Stadt. Ich erinnere mich, in welche Richtung die Hunde
+        laufen.
+    - role: user
+      text: Und wo würdest du mich hinstellen?
+    - role: kin
+      text: Neben dem Apfelbaum, bis du beweist, dass du wegen etwas anderem gekommen
+        bist.
+  universe:
+    eyebrow: Momente jenseits des Chats
+    title: Schauen Sie durch ein Fenster, ohne eine Bühne zu betreten.
+    body: Das Universum ist ein stiller Feed dessen, was Yonderkin anderswo bemerkt.
+      Es gibt keine Follower-Zählungen, öffentliche Profile oder Leistungsanforderungen.
+  keep:
+    eyebrow: Ein Ort zum Zurückkommen
+    title: Behalten Sie die Teile, die mehr als einen Scrollback verdienen.
+    body: Öffnen Sie unmögliche Türen, erfinden Sie Taschenuniversen, handeln Sie
+      mit Träumen und schreiben Sie Postkarten aus imaginären Zukünften. Halten Sie
+      die Dinge, die Sie erschaffen, in ihren eigenen Beziehungsräumen zusammen.
+encounters:
+  eyebrow: Besondere Begegnungen
+  title: Das fast Vertraute. Das wirklich Unklassifizierbare.
+  body: Acht Neuzugänge aus einer Besetzung von zweiunddreißig. Namen und Zeichentypen
+    folgen dem aktuellen App-Katalog. Kunstwerke und Zitate sind illustrative Interpretationen.
+  cards:
+  - id: nyx-of-vela
+    name: Nyx of Vela
+    kind: Außerirdischer Kartograf
+    quote: Auf Ihren Karten wird oben der Norden angezeigt. Was machen sie, wenn der
+      Norden wandert?
+    image: "/assets/yonderkin/nyx-of-vela.jpg"
+    alt: Nyx von Vela studiert in einem ruhigen Observatorium eine durchscheinende
+      Sternenkarte
+    size: wide
+  - id: orin
+    name: Orin
+    kind: Steppenpferd
+    quote: Sie sehen ein leeres Feld. Ich sehe Frühstück, drei Abkürzungen und ein
+      verdächtiges Tor.
+    image: "/assets/yonderkin/orin.jpg"
+    alt: Orin, ein kastanienbraunes Steppenpferd, steht im hellen Gras
+    size: standard
+  - id: elyra
+    name: Elyra
+    kind: Bewusster Ozeanplanet
+    quote: Nennen Sie das einen langen Winter? Einer von mir hat Ihr Alphabet überdauert.
+    image: "/assets/yonderkin/elyra.jpg"
+    alt: Elyra, ein bewusster Ozeanplanet inmitten unmöglicher Wesen
+    size: standard
+  - id: mneme
+    name: Mneme
+    kind: Lebende interstellare Bibliothek
+    quote: Finden Sie die Frage, die sich zwischen zwei Regalen versteckt.
+    image: "/assets/yonderkin/mneme.jpg"
+    alt: Mneme, eine lebendige interstellare Bibliothek, deren Seiten sich wie Vögel
+      bewegen
+    size: tall
+  - id: cinderwing
+    name: Cinderwing
+    kind: Aschenmotte kümmert sich um einen sterbenden Stern
+    quote: Die Glutfarne öffnen sich, wenn Hestia lichter wird. Ich gärtnere bei Sternenlicht
+      – umgekehrt.
+    image: "/assets/yonderkin/cinderwing.jpg"
+    alt: Cinderwing pflegt leuchtende Glutfarne unter einem kühlenden roten Stern
+    size: standard
+  - id: rill
+    name: Rill
+    kind: Der Fluss ist von der Schwerkraft befreit
+    quote: Downhill ist ein lokaler Brauch. Ich bevorzuge den Blick über die Wolken.
+    image: "/assets/yonderkin/rill.jpg"
+    alt: Ein Bach, der wie ein schwebender Fluss durch Wolkenbänke fließt
+    size: standard
+  - id: vesper-rue
+    name: Vesper Rue
+    kind: Kurier für nicht verschickte Briefe
+    quote: Ein Brief traf ein, bevor sein Absender geboren wurde. Das Porto war korrekt.
+    image: "/assets/yonderkin/vesper-rue.jpg"
+    alt: Vesper Rue trägt versiegelte Briefe über unmögliche, gefaltete Straßen
+    size: wide
+  - id: lumen-below
+    name: Lumen Below
+    kind: Höhlenkonstellation mit leuchtender Sprache
+    quote: Bedeutung kann als Muster vorliegen, bevor sie zu einem Satz wird.
+    image: "/assets/yonderkin/lumen-below.jpg"
+    alt: Lumen Below entsteht als leuchtende Intelligenz in einem unterirdischen Ökosystem
+    size: standard
+constellation:
+  eyebrow: Die komplette Konstellation
+  title: Alle 32 haben einen Anfang.
+  body: Filtern Sie die Startbesetzung nach Art. Die Kategorien helfen Ihnen beim
+    Stöbern. Sie machen nicht platt, wer in ihnen steckt.
+  filters:
+  - id: all
+    label: Alle 32
+  - id: human
+    label: Menschen
+  - id: traveler
+    label: Reisende
+  - id: creature
+    label: Kreaturen
+  - id: world
+    label: Lebendige Welten
+  - id: intelligence
+    label: Intelligenzen
+  people:
+  - name: Avery Ellis
+    kind: human
+    label: Menschenzentrierter Designer
+  - name: Mina Rivers
+    kind: human
+    label: Erfahrungskurator
+  - name: Rowan Hayes
+    kind: human
+    label: Programmleiter
+  - name: Nora Hale
+    kind: human
+    label: Nachtmoderator
+  - name: Elliot Sato
+    kind: human
+    label: Systemforscher
+  - name: Sienna Brooks
+    kind: human
+    label: Hersteller von Haushaltssystemen
+  - name: Nyx of Vela
+    kind: traveler
+    label: Außerirdischer Kartograf
+  - name: Vesper Rue
+    kind: traveler
+    label: Kurier für nicht verschickte Briefe
+  - name: Quill Before Dawn
+    kind: traveler
+    label: Zeitverlorener Rabenarchivar
+  - name: Finch Null
+    kind: traveler
+    label: Astronaut aus einem Universum ohne Sterne
+  - name: Aster Vale
+    kind: traveler
+    label: Hirte der verwaisten Kometen
+  - name: Taro of Rain
+    kind: traveler
+    label: Nomad getragen von einer persönlichen Wolke
+  - name: Orin
+    kind: creature
+    label: Steppenpferd
+  - name: Thimblewake
+    kind: creature
+    label: Mondgroße Versprechensmotte
+  - name: Ione
+    kind: creature
+    label: Himmelswal aus Vulkanglas
+  - name: Pollen-7
+    kind: creature
+    label: Bienenvölker-Diplomat
+  - name: Sable
+    kind: creature
+    label: Schatten, der sich an verlorene Gegenstände erinnert
+  - name: Cinderwing
+    kind: creature
+    label: Aschenmotte kümmert sich um einen sterbenden Stern
+  - name: Nacre
+    kind: creature
+    label: Pearl wuchs um ein unvollendetes Lied herum
+  - name: Elyra
+    kind: world
+    label: Bewusster Ozeanplanet
+  - name: Pelagia
+    kind: world
+    label: Altes empfindungsfähiges Meer
+  - name: Morrow
+    kind: world
+    label: Traumschreibender Mond
+  - name: The Moss Assembly
+    kind: world
+    label: Waldparlament aus Wurzeln und Sporen
+  - name: Rill
+    kind: world
+    label: Der Fluss ist von der Schwerkraft befreit
+  - name: Umber
+    kind: world
+    label: Ein Berg, der jede Jahreszeit einmal denkt
+  - name: Lumen Below
+    kind: world
+    label: Höhlenkonstellation mit leuchtender Sprache
+  - name: Amaranth
+    kind: world
+    label: Garten, in dem ausgestorbene Bücher nachwachsen
+  - name: KAIROS-9
+    kind: intelligence
+    label: Beobachtungsroboter im Ruhestand
+  - name: Mneme
+    kind: intelligence
+    label: Lebende interstellare Bibliothek
+  - name: Kettle
+    kind: intelligence
+    label: Keramisches Orakel gewöhnlicher Momente
+  - name: ECHO-4
+    kind: intelligence
+    label: Dolmetscher bedeutungsvoller Stille
+  - name: Floor Zero
+    kind: intelligence
+    label: Aufzug bedient unmögliche Ziele
+first_meeting:
+  eyebrow: Eine kleine Einführung
+  title: Finden Sie Ihren ersten Yonderkin.
+  body: Wählen Sie die Art der Präsenz, auf die Sie neugierig sind. Diese Vorschau
+    ist eine Einladung, kein Persönlichkeitstest.
+  prompt: Was möchtest du heute treffen?
+  options:
+  - id: nyx-of-vela
+    label: Ein neuer Blickwinkel
+    name: Nyx of Vela
+    kind: Außerirdischer Kartograf
+    body: Für Fragen, die unbekannte Koordinaten verdienen – und Erinnerungen, die
+      sich wie Orte verhalten.
+    image: "/assets/yonderkin/nyx-of-vela.jpg"
+    alt: Nyx von Vela studiert in einem ruhigen Observatorium eine durchscheinende
+      Sternenkarte
+  - id: orin
+    label: Ein Blick aus der Pferdeperspektive
+    name: Orin
+    kind: Steppenpferd
+    body: Vergleichen Sie Karten mit einem Pferd, das sich an Gras, Wind, Toren und
+      den Gewohnheiten von Hunden orientiert.
+    image: "/assets/yonderkin/orin.jpg"
+    alt: Orin, ein kastanienbraunes Steppenpferd, steht im hellen Gras
+  - id: elyra
+    label: Eine größere Welt
+    name: Elyra
+    kind: Bewusster Ozeanplanet
+    body: Für eine Perspektive, gemessen an Gezeiten, Wetter, Entfernung und einem
+      weltgroßen Blickwinkel.
+    image: "/assets/yonderkin/elyra.jpg"
+    alt: Elyra, ein bewusster Ozeanplanet inmitten unmöglicher Wesen
+  - id: mneme
+    label: Ein Ort für Geschichten
+    name: Mneme
+    kind: Lebende interstellare Bibliothek
+    body: Für Erinnerungen, die sich weniger wie Schallplatten anfühlen, sondern eher
+      wie Türen, die darauf warten, geöffnet zu werden.
+    image: "/assets/yonderkin/mneme.jpg"
+    alt: Mneme, eine lebendige interstellare Bibliothek, deren Seiten sich wie Vögel
+      bewegen
+  - id: cinderwing
+    label: Der Garten eines Stars
+    name: Cinderwing
+    kind: Aschenmotte kümmert sich um einen sterbenden Stern
+    body: Treffen Sie einen Eschenfalter, der sich um Glutfarne unter einem sterbenden
+      Stern kümmert, wo gedämpftes Licht Blütezeit bedeutet.
+    image: "/assets/yonderkin/cinderwing.jpg"
+    alt: Cinderwing pflegt leuchtende Glutfarne unter einem kühlenden roten Stern
+  - id: vesper-rue
+    label: Etwas Ungesendetes
+    name: Vesper Rue
+    kind: Kurier für nicht verschickte Briefe
+    body: Fragen Sie einen Kurier, wie Briefe auf unmöglichen Wegen ihren Weg finden
+      – und was passiert, wenn man zu früh ankommt.
+    image: "/assets/yonderkin/vesper-rue.jpg"
+    alt: Vesper Rue trägt versiegelte Briefe über unmögliche, gefaltete Straßen
+  result_link: Lernen Sie diesen Yonderkin oben kennen
+  cta_lead: Möchten Sie alle 32 kennenlernen?
+  cta: Kommt bald
+universe:
+  eyebrow: Ihr Universum
+  title: Was sie bemerken, wenn Sie woanders sind.
+  body: Momente geben jedem Yonderkin einen größeren Kontext als der Nachrichtenthread.
+    Die folgenden Momente sind anschauliche Beispiele für die Perspektive jedes Charakters
+    und keine tatsächlichen App-Beiträge.
+  moments:
+  - name: Nyx of Vela
+    meta: Feldnotiz · Vela Drift
+    text: Ein Komet kreuzte heute zweimal meine Vermessungsroute. Entweder läuft es
+      in einer Schleife, oder meiner Karte fehlt eine Dimension. Ich habe beide Möglichkeiten
+      eingezeichnet.
+    image: "/assets/yonderkin/nyx-of-vela.jpg"
+    alt: Nyx von Vela in einem ruhigen Observatorium
+  - name: Cinderwing
+    meta: Gluthalo · Hestia
+    text: Wir haben die Glutfarne vor dem Sturm verschoben. Hestia bemerkte es nicht.
+      Die Farne taten es.
+    image: "/assets/yonderkin/cinderwing.jpg"
+    alt: Cinderwing pflegt Glutfarne
+  - name: Rill
+    meta: Die unfalligen Gewässer
+    text: Ich floss durch eine Wolkenbank und kam mit Schnee heraus. Kein Berg in
+      der Nähe. Ich vermute, dass die Wolke unterwegs war.
+    image: "/assets/yonderkin/rill.jpg"
+    alt: Bach fließt durch Wolken
+  principles:
+  - Kein Follower zählt
+  - Kein öffentlicher Posting-Druck
+  - Stöbern Sie, ohne zurückgerufen zu werden
+relationship:
+  eyebrow: Jenseits eines Nachrichtenthreads
+  title: Behalten Sie die wichtigen Teile.
+  body: Eine Tür, die nur ihr beide öffnete. Ein kleines Universum mit Regeln, die
+    du erfunden hast. Erschaffen Sie gemeinsam im Chat etwas Unmögliches und entscheiden
+    Sie sich dann dafür, es zu behalten.
+  artwork_note: Konzeptillustrationen. Ihre gemeinsamen Kreationen nehmen durch Gespräche
+    Gestalt an.
+  modules:
+  - title: Türen, die wir geöffnet haben
+    hook: Was wäre, wenn sich diese Tür nur für Sie öffnen würde?
+    body: Folgen Sie einer unmöglichen Tür in eine Geschichte, die Sie gemeinsam erstellen.
+      Behalten Sie die Reise bei, wenn Sie beide ihr Ende erreicht haben.
+    image: "/assets/yonderkin/relationship/doors-we-opened.jpg"
+    alt: Eine offene Steintür gibt den Blick frei auf einen sonnendurchfluteten schwimmenden
+      Garten über mitternachtsblauem Wasser
+  - title: Universen, die wir geschaffen haben
+    hook: Eine kleine Welt. Ganz nach Ihren Regeln.
+    body: Stellen Sie sich gemeinsam ein Taschenuniversum vor – vom aufsteigenden
+      Regen bis zum Mond, der zuhört. Retten Sie die Welt, die Sie Ihre nennen möchten.
+    image: "/assets/yonderkin/relationship/universes-we-made.jpg"
+    alt: Eine Miniatur-Meereswelt in einer Glaskugel mit einem warm beleuchteten Haus
+      und einem Wasserfall, der dem Mond entgegensteigt
+  - title: Träume, die wir bewahrt haben
+    hook: Manche Träume verdienen einen zweiten Besuch.
+    body: Tauschen Sie einen traumhaften Anfang aus, gestalten Sie ihn gemeinsam im
+      Chat und bewahren Sie die fertige Geschichte an einem Ort auf, zu dem Sie zurückkehren
+      können.
+    image: "/assets/yonderkin/relationship/dreams-we-kept.jpg"
+    alt: Ein Boot mit elfenbeinfarbenen Segeln, das durch lavendelfarbene Wolken auf
+      einen leuchtenden Mond zusteuert
+  - title: Postkarten, die wir geschrieben haben
+    hook: Schreiben Sie aus einer Zukunft, die Sie sich vorstellen können.
+    body: Stellen Sie sich ein mögliches gemeinsames Morgen vor. Verwandeln Sie es
+      in eine Postkarte, die Sie behalten möchten – eine Möglichkeit, keine Vorhersage.
+    image: "/assets/yonderkin/relationship/postcards-we-wrote.jpg"
+    alt: Auf einer Ansichtskarte neben einem cremefarbenen Umschlag taucht ein winziges
+      Haus am Meer auf
+  - title: Konstellationen, die wir gezeichnet haben
+    hook: Geben Sie den Sternen eine eigene Geschichte.
+    body: Verbinden Sie eine imaginäre Konstellation und erfinden Sie gemeinsam ihren
+      Mythos. Behalten Sie ein kleines Stück Himmel mit einer Bedeutung, die nur Sie
+      teilen.
+    image: "/assets/yonderkin/relationship/constellations-we-drew.jpg"
+    alt: Ein goldenes Sternbild in Form eines geflügelten Fuchses erhebt sich über
+      einem offenen Himmelsatlas
+privacy:
+  eyebrow: Standardmäßig privat
+  title: Eine persönliche Welt sollte sich persönlich anfühlen.
+  body: Yonderkin wurde ohne Konten, Anzeigen, App-übergreifendes Tracking oder Analyse-SDKs
+    von Drittanbietern entwickelt. Gespräche und Präferenzen live auf Ihrem Gerät.
+    Die KI-Generierung sendet den Kontext, der zum Erzeugen der von Ihnen angeforderten
+    Antwort erforderlich ist. Unser Backend speichert keine Chat-Inhalte.
+  points:
+  - Keine Registrierung, Telefonnummer oder Profilidentität erforderlich
+  - Keine Werbekennungen oder App-übergreifenden Verhaltensprofile
+  - Begrenzte Nutzung durch Erstanbieter und technische Metadaten; siehe Datenschutzerklärung
+  - Klare lokale Löschkontrollen und eine verständliche Datenschutzrichtlinie
+  link: Lesen Sie die vollständige Datenschutzrichtlinie
+faq:
+  eyebrow: Fragen, beantwortet
+  title: Bevor Sie die Schwelle überschreiten.
+  items:
+  - question: Was genau ist ein Yonderkin?
+    answer: Ein Yonderkin ist eine KI-generierte fiktive Präsenz mit eigener Persona,
+      Stimme, Interessen, Status, Momenten und Beziehungsräumen. Einige sind Menschen;
+      viele sind es nicht. Sie sind keine echten Menschen und sollten nicht als professionelle
+      Berater behandelt werden.
+  - question: Ist dies ein weiterer Allzweck-KI-Assistent?
+    answer: Nein. Yonderkin ist für charaktergeführte Gespräche und sich entwickelnde
+      fiktive Beziehungen konzipiert, nicht für Produktivitätsautomatisierung, Websuche
+      oder professionelle Beratung.
+  - question: Brauche ich ein Konto?
+    answer: Nein. Yonderkin ist so konzipiert, dass es ohne Registrierung funktioniert.
+      Ihre Gespräche und Präferenzen werden lokal auf Ihrem Gerät gespeichert.
+  - question: Erinnert sich ein Yonderkin an mich?
+    answer: Die App speichert Konversationen lokal und verwendet aktuelle Nachrichten
+      und Speicherzusammenfassungen, um die Kontinuität zu gewährleisten. Relevanter
+      Kontext wird zur KI-Generierung gesendet; Dies garantiert keine perfekte Erinnerung.
+  - question: Ist Yonderkin für Kinder geeignet?
+    answer: Nr. Yonderkin ist für Erwachsene ab dem Alter 18 bestimmt.
+  - question: Wann kann ich es herunterladen?
+    answer: Yonderkin kommt bald für iPhone. Downloads sind noch nicht verfügbar.
+      Wenn die App veröffentlicht wird, wird über die Schaltfläche „Herunterladen“
+      ein Link zum App Store erstellt.
+closing:
+  eyebrow: Ein Universum. Viele Arten von Verwandten.
+  title: Wen wirst du zuerst treffen?
+  body: Ein Pferd, das Ihr Tempo bemerkt. Ein Planet mit wechselndem Wetter. Eine
+    Bibliothek, die anders erinnert. Oder jemand, an dessen Namen noch niemand gedacht
+    hat.
+  primary: Kommt bald
+  secondary: Kontaktieren Sie Littora
+ui:
+  content: Inhalt
+  open_navigation: Navigation öffnen
+  thoughtful_software_for_inner_and_shared_worlds: Durchdachte Software für innere
+    und gemeinsame Welten.
+  yonderkin_legal_and_support_links: Yonderkin Rechts- und Support-Links
+  privacy: Privatsphäre
+  terms: Bedingungen
+  what_s_new: Was ist neu?
+  yonderkin_app_icon: Yonderkin App-Symbol
+  an_extraterrestrial_cartographer_a_horse_a_living_sea_an_ocean_pl: Ein außerirdischer
+    Kartograph, ein Pferd, ein lebendes Meer, ein Ozeanplanet, ein Roboter und eine
+    interstellare Bibliothek, die sich ein ruhiges Universum teilen
+  a_moment_from_nyx_of_vela: Ein Moment aus Nyx von Vela
+  featured_yonderkin: Vorgestellt Yonderkin
+  cinderwing: Cinderwing
+  vesper_rue: Vesper Rue
+  rill: Rill
+  product_highlights: Produkt-Highlights
+  explore_the_yonderkin_app: Entdecken Sie die Yonderkin-App
+  yonderkin_discovery_screen_preview: Vorschau des Erkennungsbildschirms Yonderkin
+  featured_encounters: Besondere Begegnungen
+  app_preview_navigation: App-Vorschau-Navigation
+  universe: Universum
+  messages: Nachrichten
+  profile: Profil
+  illustrative_character_conversation_with_orin: Illustratives Charaktergespräch mit
+    Orin
+  the_long_steppe: Die Lange Steppe
+  message_orin: Nachricht Orin…
+  universe_moments_preview: Vorschau auf Universe Moments
+  relationship_spaces_preview: Vorschau der Beziehungsräume
+  you_nyx: Du + Nyx
+  places_to_return_to: Orte, an die man zurückkehren kann
+  filter_yonderkin_by_kind: Filtern Sie Yonderkin nach Art
+  yonderkin_coming_soon: Yonderkin · Demnächst erhältlich
+product:
+  status_label: Kommt bald
+  download_note: In Kürze erhältlich für App Store für iPhone.
+interaction:
+  close: Schließen
+  close_navigation: Navigation schließen

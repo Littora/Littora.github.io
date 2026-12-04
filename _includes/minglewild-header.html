@@ -2,14 +2,14 @@
 <header class="mw-header">
   <div class="mw-shell mw-header__inner">
     <div class="mw-header__brand">
-      <a class="mw-maker" href="{{ '/' | relative_url }}" aria-label="Littora home">{% include littora-logo.html color="pine" %}</a>
+      <a class="mw-maker" href="{{ '/' | relative_url }}" aria-label="{{ app_common.ui.littora_home | escape }}">{% include littora-logo.html color="pine" %}</a>
       <span class="mw-brand-divider" aria-hidden="true"></span>
-      <a class="mw-brand" href="{{ app.site_path | relative_url }}" aria-label="Minglewild home"><img src="{{ app.icon | relative_url }}" width="40" height="40" alt=""><span>Minglewild</span></a>
+      <a class="mw-brand" href="{{ app_root | relative_url }}" aria-label="{{ app_copy.ui.minglewild_home | escape }}"><img src="{{ app.icon | relative_url }}" width="40" height="40" alt=""><span>Minglewild</span></a>
     </div>
-    <nav class="mw-nav" aria-label="Minglewild navigation">
-      <a class="mw-nav__section" href="{{ app.site_path | relative_url }}#meet">The characters</a>
-      <a class="mw-nav__section" href="{{ app.site_path | relative_url }}#inside">How it feels</a>
-      <a class="mw-nav__section" href="{{ app.site_path | relative_url }}#premium">Premium</a>
+    <nav class="mw-nav" aria-label="{{ app_copy.ui.minglewild_navigation | escape }}">
+      <a class="mw-nav__section" href="{{ app_root | relative_url }}#meet">{{ app_copy.ui.the_characters | escape }}</a>
+      <a class="mw-nav__section" href="{{ app_root | relative_url }}#inside">{{ app_copy.ui.how_it_feels | escape }}</a>
+      <a class="mw-nav__section" href="{{ app_root | relative_url }}#premium">Premium</a>
       {% include minglewild-download-button.html compact=true %}
     </nav>
   </div>

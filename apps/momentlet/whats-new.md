@@ -1,7 +1,10 @@
 ---
+layout: momentlet-document
+app_subpage: whats-new
 title: "What’s New in Momentlet"
 description: "Release notes and product updates for Momentlet."
 permalink: /apps/momentlet/whats-new/
+lang: en-US
 ---
 
 # What’s New

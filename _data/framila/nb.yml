@@ -1,0 +1,265 @@
+hero:
+  eyebrow: Et lite studio for meningsfulle bilder
+  title: Noen øyeblikk
+  second_line: fortjener en ramme.
+  body: Gjør et bilde du elsker til et vakkert innrammet minnesmerke. Legg til en
+    historie på baksiden. Hold den i nærheten, skriv den ut eller gi den til noen
+    som var der.
+  secondary: Utforsk rammene
+story:
+  title: Bildet holder et øyeblikk.
+  second_line: Du holder historien.
+  body: Et sted. En date. Ordene du ikke vil glemme. Gi bildet en bakside, og hold
+    fronten vakkert enkel.
+  quote: Du kalte det en vanlig ettermiddag. Jeg tror jeg vil huske det for alltid.
+  place: Søndag, med deg
+  date: mai 2024
+faq:
+- question: Fungerer Framila offline?
+  answer: Ja. Opprett, rediger, lagre og eksporter på enheten din uten en konto. Bilder
+    lagret kun i iCloud må lastes ned først. Å kjøpe eller gjenopprette Premium kobles
+    til Apple.
+- question: Hva kan jeg lage gratis?
+  answer: Begynn med Galleri, Keepsake og Portrait. Tilpass matte, farger, beskjæring,
+    bildetekst og dato; legg til en historie og ekte håndskrift på baksiden. Lagre
+    arbeidet ditt og eksporter vannmerkefrie PNG-er med 1,600 piksler bred eller en
+    to-siders A4 PDF.
+- question: Hva legger Premium til?
+  answer: Heirloom-, Noir- og Linrammer, to-foto Da og nå-komposisjoner, og PNG eksporter
+    med 3,200 piksler bred. Månedlige og årlige abonnementer er tilgjengelige i appen,
+    hvor du kan se gjeldende priser. Lagrede Premium-verk forblir redigerbare og eksporterbare
+    når abonnementet avsluttes; nye Premium-design krever aktiv tilgang.
+- question: Kan jeg bruke min egen håndskrift?
+  answer: Ja. Skriv eller tegn på baksiden med fingeren. Strøkene dine blir en del
+    av minnet og eksporten av det.
+- question: Kan jeg skrive ut eller dele begge sider?
+  answer: Eksporter forsiden, baksiden eller begge som separate PNG-er. For utskrift,
+    eksporter en to-siders A4 PDF med én side på hver side, og bruk deretter systemdelingsarket.
+    Utskriftsskarphet avhenger av originalbildet og beskjæringen. Framila tilbyr ikke
+    fysiske rammer eller en utskriftsleveringstjeneste.
+- question: Hvor er bildene og minnene mine lagret?
+  answer: Biblioteket ditt forblir på enheten. Framila har ingen konto, annonser,
+    appanalyse eller utviklerskylagring. Originalbildet ditt forblir uendret. Enhetssikkerhetskopier
+    følger dine iOS-innstillinger; sletting av Framila kan fjerne det lokale biblioteket,
+    så eksporter viktig arbeid til Filer for oppbevaring.
+- question: Hvilke enheter og språk støttes?
+  answer: Framila støtter iPhone med iOS 17 eller nyere. Appen følger systemspråket
+    ditt og støtter engelsk, tysk, fransk, italiensk, japansk, koreansk og norsk bokmål.
+ui:
+  framila_home: Framila-forsiden
+  download_framila_on_the_app_store: Last ned Framila på App Store
+  a_little_care_for_what_matters: Litt omsorg for det som betyr noe.
+  framila_information: Framila informasjon
+  three_free_frames_to_begin_no_account_needed: Tre ledige rammer for å begynne. Ingen
+    konto nødvendig.
+  a_memory_in_your_words: ET MINNE, MED DINE ORD
+  an_ordinary: En vanlig
+  afternoon: ettermiddag.
+  a_memory: Et minne
+  forever: for alltid.
+  a_photograph: Et fotografi.
+  a_little_more_meaning: Litt mer mening.
+  illustrative_keepsake_sample_photograph_story: Illustrerende minnesmerke · eksempelfotografi
+    og historie
+  explore_what_makes_a_framila_keepsake: Utforsk hva som gjør en Framila-minnesak
+  a_frame_that_feels_right: En ramme som føles riktig.
+  thoughtful_proportions_quiet_materials: Gjennomtenkte proporsjoner. Stillegående
+    materialer.
+  your_story_on_the_back: Din historie, på baksiden.
+  personal_words_real_handwriting: Personlige ord. Ekte håndskrift.
+  made_to_leave_the_screen: Laget for å forlate skjermen.
+  share_or_print_no_watermark: Del eller skriv ut. Ingen vannmerke.
+  preview_a_free_frame_style: Forhåndsvis en gratis rammestil
+  choose_a_sample_photograph: Velg et eksempelbilde
+  milo_at_home_march_2024: Milo, hjemme · mars 2024
+  illustrative_photos_frames_make_either_your_own: Illustrerende bilder og rammer
+    · lag enten dine egne
+  01_give_it_a_frame: 01 / Gi den en ramme
+  less_decoration: Mindre dekorasjon.
+  more_photograph: Mer bilde.
+  considered_proportions_quiet_materials_room_to_breathe_start_with: Vurderte proporsjoner.
+    Stillegående materialer. Rom for å puste. Start med en komplett komposisjon, og
+    gjør deretter hver detalj til din egen.
+  portrait_square_or_landscape: Portrett, firkantet eller liggende
+  mat_width_muted_palettes_photo_inspired_colors: Mattbredde, dempede paletter og
+    fotoinspirerte farger
+  keep_the_whole_photo_or_choose_your_crop: Behold hele bildet, eller velg beskjæring
+  a_name_a_date_a_little_note_only_if_you_want: Et navn, en dato, en liten lapp -
+    bare hvis du vil
+  02_keep_the_words_too: 02 / Behold ordene også
+  a_handwriting_only_you_know: En håndskrift bare du kjenner.
+  write_with_your_finger_a_signature_a_small_drawing_a_few_imperfec: Skriv med fingeren.
+    En signatur, en liten tegning, noen få ufullkomne ord. Noen ganger er de den beste
+    delen.
+  make_something_personal: Gjør noe personlig
+  illustrative_handwritten_signature: Illustrerende håndskrevet signatur
+  the_story_behind_the_photo: Historien bak bildet
+  flip_the_keepsake: Vend minnet
+  the_back_illustrative_story_handwriting: Baksiden · illustrerende historie & håndskrift
+  03_then_now: 03 / Da og nå
+  two_photographs: To fotografier.
+  all_the_years_between: Alle årene mellom.
+  the_first_day_of_school_and_graduation_the_day_you_moved_in_and_t: Første skoledag
+    og eksamen. Dagen du flyttet inn og dagen du dro. Samme sted, med år fra hverandre.
+  bring_two_photos_together_with_one_frame_their_dates_and_a_few_wo: Ta med to bilder
+    med én ramme, datoene deres og noen få ord. La avstanden mellom dem fortelle sin
+    egen historie.
+  the_same_alpine_lake_in_early_summer_with_green_trees_and_a_rowin: Den samme alpine
+    innsjøen på forsommeren, med grønne trær og en robåt
+  june_2018: juni 2018
+  the_alpine_lake_in_autumn_with_golden_leaves_and_a_rowing_boat: Alpinsjøen om høsten,
+    med gylne blader og en robåt
+  october_2024: oktober 2024
+  the_same_lake_a_different_chapter: Den samme innsjøen. Et annet kapittel.
+  illustrative_two_photo_composition_sample_photos_dates: Illustrativ komposisjon
+    med to bilder · eksempelbilder og datoer
+  from_your_camera_roll_to_something_more: Fra kamerarullen til noe mer
+  keep_it_show_it: Behold den. Vis det.
+  give_it_with_love: Gi det med kjærlighet.
+  a_finished_keepsake_is_made_to_leave_the_editor_decide_how_you_wa: Et ferdig minnesmerke
+    er laget for å forlate redaktøren. Bestem hvordan du vil holde på det.
+  no_watermark: Ingen vannmerke
+  a_collection_that_stays_close: En samling som holder seg tett.
+  save_on_your_device_search_your_stories_find_a_favorite_and_retur: Lagre på enheten
+    din. Søk i historiene dine, finn en favoritt og gå tilbake til øyeblikkene som
+    betyr noe.
+  a_photo_a_story_or_both: Et bilde, en historie eller begge deler.
+  share_the_front_the_back_or_both_as_separate_images_no_watermark_: Del forsiden,
+    baksiden eller begge som separate bilder. Ingen vannmerke kommer mellom bildet
+    ditt og dets betydning.
+  something_you_can_hold: Noe du kan holde.
+  export_a_two_page_a4_pdf_for_printing_slip_it_into_a_card_put_it_: Eksporter en
+    to-siders A4 PDF for utskrift. Sett det inn i et kort, legg det på veggen eller
+    gi det til noen du er glad i.
+  illustration_of_family_pet_and_travel_keepsakes_stored_in_a_local: Illustrasjon
+    av familie-, kjæledyr- og reiseminner lagret i en lokal iPhone-samling
+  my_memories: Minne mine
+  saved_on_this_iphone: Lagret på denne iPhone
+  then_now: Da og nå
+  two_chapters_together: To kapitler, sammen
+  your_studio: Studioet ditt
+  even_in_airplane_mode: Selv i flymodus.
+  illustrative_local_collection: Illustrativ lokal samling
+  a_complete_studio_on_your_iphone: Et komplett studio, på din iPhone
+  your_studio_0588a7: Studioet ditt.
+  wherever_you_are: Uansett hvor du er.
+  on_a_long_journey_in_a_quiet_corner_somewhere_with_no_signal_turn: På en lang reise.
+    I et stille hjørne. Et sted uten signal. Gjør et bilde til noe meningsfullt, fra
+    den første beskjæringen til den endelige eksporten.
+  make_the_whole_keepsake_offline: Gjør hele minnet offline.
+  choose_a_frame_write_on_the_back_save_and_export_every_creative_s: Velg en ramme,
+    skriv på baksiden, lagre og eksporter. Hvert kreative trinn fungerer uten Wi-Fi.
+  your_collection_stays_on_your_iphone: Samlingen din forblir på din iPhone.
+  no_account_to_open_no_ads_or_app_analytics_just_your_photos_your_: Ingen konto å
+    åpne. Ingen annonser eller appanalyse. Bare bildene dine, ordene dine og et sted
+    å oppbevare dem.
+  download_icloud_only_photos_first_purchases_and_restores_connect_: Last ned bilder
+    kun for iCloud først. Kjøp og gjenoppretting kobles til Apple. Eksporter verdifulle
+    minnesmerker for oppbevaring.
+  a_few_thoughtful_touches: Noen gjennomtenkte detaljer
+  one_photo_is_all_it_takes: Ett bilde er alt som skal til.
+  choose_what_matters: Velg det som betyr noe.
+  a_person_a_place_a_wonderfully_ordinary_afternoon_pick_a_photo_fr: En person, et
+    sted, en fantastisk vanlig ettermiddag. Velg et bilde fra biblioteket ditt.
+  give_it_a_little_care: Gi den litt omsorg.
+  find_its_frame_adjust_the_space_and_colors_add_a_date_a_story_or_: Finn dens ramme.
+    Juster plass og farger. Legg til en dato, en historie eller håndskriften din.
+  make_it_a_keepsake: Gjør det til et minnesmerke.
+  save_it_to_your_collection_export_share_or_print_it_whenever_you_: Lagre den i samlingen
+    din. Eksporter, del eller skriv den ut når du er klar.
+  begin_with_a_photograph: Begynn med et fotografi
+  meaning_comes_free: Meningen kommer gratis.
+  more_possibilities_with_premium: Flere muligheter med Premium.
+  a_beautiful_place_to_start: Et vakkert sted å starte.
+  everything_you_need_for_a_single_photo_keepsake: Alt du trenger for et minne om
+    ett enkelt bilde.
+  gallery_keepsake_portrait_frames: Galleri, minnesmerke og portrettrammer
+  colors_mat_width_crop_caption_date: Farger, mattebredde, beskjæring, bildetekst
+    og dato
+  a_story_real_handwriting_on_the_back: En historie og ekte håndskrift på baksiden
+  local_collection_search_favorites: Lokal samling, søk og favoritter
+  1_600_pixel_png_two_page_a4_pdf_exports: 1,600-pixel PNG og to-siders A4 PDF eksport
+  a_wider_world_of_keepsakes: En bredere verden av minnesmerker.
+  for_more_ways_to_tell_your_story: For flere måter å fortelle historien din på.
+  everything_in_framila: Alt i Framila
+  heirloom_noir_linen_frames: Heirloom, Noir & Linen rammer
+  two_photo_then_now_compositions: To-foto Da og nå komposisjoner
+  3_200_pixel_png_exports: 3,200-pixel PNG eksporterer
+  saved_premium_works_stay_editable_after_expiry: Lagrede Premium-verk forblir redigerbare
+    etter utløp
+  monthly_or_yearly_current_prices_appear_in_the_app: Månedlig eller årlig. Gjeldende
+    priser vises i appen.
+  the_useful_details: De nyttige detaljene
+  a_few_things: Noen få ting
+  you_might_wonder: lurer du kanskje på.
+  framila_app_icon: Framila appikon
+  there_s_probably_a_photo_you_re_thinking_of: Det er sannsynligvis et bilde du tenker
+    på.
+  give_it: Gi det
+  a_place_to_stay: et sted å bo.
+  make_something_worth_keeping: Lag noe som er verdt å beholde.
+  for_iphone_ios_17_or_later: For iPhone · iOS 17 eller nyere
+  the_frames: Rammene
+  preview_photo: Forhåndsvisning av %name%-bilde
+product:
+  styles:
+  - id: gallery
+    name: Galleri
+    premium: false
+    description: En fin, behersket ramme. Sjenerøs plass i elfenben. Bildet kommer
+      først.
+  - id: keepsake
+    name: Minnesak
+    premium: false
+    description: Varmt papir, en myk trekant og plass til en liten, meningsfull tone.
+  - id: portrait
+    name: Portrett
+    premium: false
+    description: En sammensatt, formell ramme for et navn, en dato og en milepæl som
+      er verdt å huske.
+  - id: heirloom
+    name: Arvegods
+    premium: true
+    description: Den stille varmen fra valnøtt.
+  - id: noir
+    name: Noir
+    premium: true
+    description: Kull og en fin messingkant.
+  - id: linen
+    name: Lin
+    premium: true
+    description: Myke, naturlige lintoner.
+  memories:
+    family:
+      label: Familie
+      image: "/assets/framila/memory-family.webp"
+      alt: En mor og datter deler en rolig ettermiddag sammen i en solbelyst hage
+      caption: Søndag, med deg
+      date: mai 2024
+      width: 900
+      height: 1125
+    companion:
+      label: Ledsager
+      image: "/assets/framila/memory-companion.webp"
+      alt: En golden retriever hviler ved en solbelyst kjøkkendør
+      caption: Milo, hjemme
+      date: mars 2024
+      width: 900
+      height: 1125
+    lake:
+      label: Et sted
+      image: "/assets/framila/memory-autumn.webp"
+      alt: En trebåt på en stille alpinsjø, med gylne trær og fjell
+      caption: En dag ved sjøen
+      date: oktober 2024
+      width: 900
+      height: 1125
+interaction:
+  the_front_illustrative_keepsake: Forsiden · illustrerende minnesmerke
+structured_features:
+- Frakoblet fotoramming
+- Seks rammesamlinger
+- Personlige historier og håndskrift på baksiden
+- To-foto Da og nå komposisjoner med Premium
+- Lokalt bibliotek, søk og favoritter
+- Vannmerkefri PNG og to-siders A4 PDF eksport

@@ -1,5 +1,5 @@
 {% assign app = site.data.momentlet.app %}
-{% assign copy = site.data.momentlet.en %}
+{% assign copy = app_copy %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -8,7 +8,7 @@
   "applicationCategory": "PhotographyApplication",
   "operatingSystem": "iOS {{ app.minimum_ios }} or later",
   "description": {{ copy.seo.description | jsonify }},
-  "url": "{{ app.site_path | absolute_url }}",
+  "url": "{{ app_root | absolute_url }}",
   "image": "{{ '/assets/momentlet/momentlet-icon.png' | absolute_url }}",
   "author": {
     "@type": "Organization",

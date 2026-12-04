@@ -1,18 +1,11 @@
+{% include app-i18n/locale.html %}
 <!DOCTYPE html>
 <html lang="{{ page.lang | default: site.lang | default: 'en' }}">
-  {% capture yonderkin_head %}{% include head.html %}{% endcapture %}
+  {% capture yonderkin_head %}{% include app-i18n/shared-head.html %}{% endcapture %}
   {{ yonderkin_head | replace: "yonderkin.css?v=20260824-1", "yonderkin.css?v=20260907-2" | replace: "yonderkin-home.js?v=20260824-1", "yonderkin-home.js?v=20260907-2" }}
-  <body class="yonderkin-site">
+  <body class="app-localized yonderkin-site">
     {% include header.html %}
-    {% if page.yonderkin_home %}
-      {{ content }}
-    {% else %}
-      <main id="main-content" class="page-content" aria-label="Content">
-        <div class="wrapper">
-          {{ content }}
-        </div>
-      </main>
-    {% endif %}
+    {{ content }}
     {% include yonderkin-footer.html %}
   </body>
 </html>

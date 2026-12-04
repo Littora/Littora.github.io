@@ -1,0 +1,185 @@
+.yonderkin-site { --app-support-accent: var(--coral-dark); }
+.momentlet-site { --app-support-accent: var(--momentlet-indigo-deep); }
+.cuddavi-site { --app-support-accent: var(--cuddavi-teal-deep); }
+.wf-site { --app-support-accent: var(--wf-ink); }
+.bc-site { --app-support-accent: var(--bc-green); }
+.fm-site { --app-support-accent: var(--fm-ink); }
+.mw-site { --app-support-accent: var(--mw-mint); }
+.pickkin-site { --app-support-accent: var(--pk-green); }
+
+main .app-support-intro p,
+main .app-support-info p {
+  margin-block: 1rem;
+  line-height: 1.75;
+}
+
+main .app-support-topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.2rem;
+  margin-block: 1.4rem 2rem;
+}
+
+main .app-support-intro .app-support-topics a,
+main .app-support-info a {
+  color: var(--app-support-accent, inherit);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  overflow-wrap: anywhere;
+}
+
+main .app-support-intro .app-support-topics a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+main .app-support-contact > h2 {
+  margin-block: 0 1rem;
+}
+
+main .app-support-contact-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 0.8rem;
+}
+
+main .app-support-intro .app-support-contact .app-support-contact-links a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 0;
+  padding: 1rem 1.2rem;
+  border: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+  border-radius: 14px;
+  color: var(--app-support-accent, inherit);
+  background: color-mix(in srgb, currentColor 3%, transparent);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+main .app-support-contact-links span {
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+main .app-support-contact-links strong {
+  color: inherit;
+  font-size: 0.98rem;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+main .app-support-intro a:hover,
+main .app-support-info a:hover {
+  text-decoration-thickness: 2px;
+}
+
+main .app-support-intro a:focus-visible,
+main .app-support-info a:focus-visible {
+  outline: 2px solid var(--app-support-accent, currentColor);
+  outline-offset: 4px;
+}
+
+main .app-support-helpful {
+  margin-block: 1.3rem 0;
+  padding: 0.15rem 0 0.15rem 1rem;
+  border-inline-start: 2px solid color-mix(in srgb, currentColor 24%, transparent);
+  font-size: 0.9rem;
+}
+
+main .app-support-intro .app-support-helpful p {
+  margin-block: 0.4rem;
+  line-height: 1.7;
+}
+
+main .app-support-helpful .app-support-helpful-title {
+  color: inherit;
+  font-weight: 650;
+}
+
+main .app-support-info {
+  margin-block: 3rem 0;
+  scroll-margin-top: 6rem;
+}
+
+main .app-support-info > h2 {
+  margin-block: 0 1.2rem;
+  font-size: clamp(1.45rem, 3vw, 1.8rem);
+  line-height: 1.3;
+  letter-spacing: -0.025em;
+}
+
+main .app-support-info .app-support-japan {
+  margin-block-start: 1.8rem;
+  padding: clamp(1rem, 3vw, 1.6rem);
+  border: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+  border-radius: 16px;
+  background: color-mix(in srgb, currentColor 3%, transparent);
+  font-size: 0.92rem;
+  overflow-wrap: anywhere;
+}
+
+main .app-support-info .app-support-japan h3 {
+  margin: 0;
+  font-family: inherit;
+  font-size: 1.05rem;
+  font-weight: 650;
+  line-height: 1.65;
+  letter-spacing: normal;
+}
+
+main .app-support-info .app-support-japan p {
+  margin-block: 1rem 0;
+  line-height: 1.85;
+}
+
+main .app-support-guides {
+  margin-block-start: 3rem;
+}
+
+main .app-support-guides > h2 {
+  margin-block: 0 1rem;
+  font-size: clamp(1.45rem, 3vw, 1.8rem);
+  line-height: 1.3;
+}
+
+main .app-support-guides details {
+  border-bottom: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+  scroll-margin-top: 6rem;
+}
+
+main .app-support-guides details:first-of-type {
+  border-top: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+}
+
+main .app-support-guides summary {
+  padding: 1.1rem 0.2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+main .app-support-guides summary::marker {
+  color: var(--app-support-accent, currentColor);
+}
+
+main .app-support-guides summary:focus-visible {
+  outline: 2px solid var(--app-support-accent, currentColor);
+  outline-offset: 4px;
+}
+
+main .app-support-guide-answer {
+  padding: 0 0.2rem 0.8rem;
+  font-size: 0.95rem;
+  line-height: 1.75;
+}
+
+main .app-support-guide-answer > :first-child {
+  margin-block-start: 0;
+}

@@ -2,13 +2,16 @@
 <footer class="cuddavi-footer">
   <div class="cuddavi-shell cuddavi-footer__grid">
     <div>
-      <a class="cuddavi-footer__brand" href="{{ app.site_path | relative_url }}">Cuddavi</a>
+      <a class="cuddavi-footer__brand" href="{{ app_root | relative_url }}">Cuddavi</a>
     </div>
-    <nav aria-label="Cuddavi legal and support links">
-      <a href="{{ '/apps/cuddavi/support/' | relative_url }}">Support</a>
-      <a href="{{ '/apps/cuddavi/privacy-policy/' | relative_url }}">Privacy Policy</a>
-      <a href="{{ '/apps/cuddavi/terms-of-service/' | relative_url }}">Terms of Service</a>
-      <a href="{{ '/apps/cuddavi/whats-new/' | relative_url }}">What’s New</a>
+    <nav aria-label="{{ app_copy.ui.cuddavi_legal_and_support_links | escape }}">
+      <a href="{{ app_root | append: 'support/' | relative_url }}">{{ app_common.ui.support | escape }}</a>
+      <a href="{{ app_root | append: 'privacy-policy/' | relative_url }}">{{ app_common.ui.privacy_policy | escape }}</a>
+      <a href="{{ app_root | append: 'terms-of-service/' | relative_url }}">{{ app_common.ui.terms_of_service | escape }}</a>
+      <a href="{{ app_root | append: 'whats-new/' | relative_url }}">{{ app_common.ui.what_s_new | escape }}</a>
     </nav>
   </div>
+  {% if page.cuddavi_home %}
+    <div class="cuddavi-shell app-language-slot">{% include app-i18n/language-menu.html app_id="cuddavi" footer=true %}</div>
+  {% endif %}
 </footer>

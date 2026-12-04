@@ -1,0 +1,168 @@
+seo:
+  title: Momentlet – verwandeln Sie Ihre Momente in Kunst
+  description: Beschreiben Sie einen Moment, wählen Sie aus, wie er sich anfühlen
+    soll, und verwandeln Sie ihn in ein KI-generiertes Bild, das Sie behalten, erneut
+    ansehen, speichern oder teilen können.
+nav:
+  how: Wie es funktioniert
+  styles: Stile
+  premium: Premium
+  download: Herunterladen
+hero:
+  title: Bewahre, wie es sich angefühlt hat.
+  body: Beschreiben Sie einen Moment mit Ihren eigenen Worten. Wählen Sie ein visuelles
+    Gefühl. Momentlet macht daraus ein Bild, das es wert ist, aufbewahrt zu werden.
+  primary: Herunterladen für iPhone
+  secondary: Sehen Sie, wie es funktioniert
+  note: Kostenlos starten · Kein Konto erforderlich · Keine Werbung
+  preview_label: Illustrativer Moment · Natürlich
+  preview_description: Kaffee nach dem Regen, als sich die Wolken gerade so weit öffneten,
+    dass das Meer das Licht einfangen konnte.
+opening:
+  title: An manche Dinge erinnert man sich als Gefühl, bevor sie zu einem Bild werden.
+  body: Dort beginnt Momentlet. Sie bringen die Details mit, auf die es ankommt –
+    das Wetter, das Licht, wer sich neben Ihnen befand oder den Teil, den Sie nicht
+    ganz fotografieren können. Momentlet verleiht ihm eine visuelle Form, ohne dass
+    Sie eine schnelle Sprache lernen müssen.
+  artwork_title: Kaffee nach dem Regen
+  artwork_note: Natürlich · Bereit zum Behalten, Speichern oder Teilen
+how:
+  title: Von ein paar Worten bis zu einem Moment.
+  body: Ein fokussierter Weg sorgt dafür, dass die Erfahrung leicht, klar und persönlich
+    bleibt.
+  steps:
+  - number: '01'
+    title: Beschreiben Sie, was passiert ist
+    body: Schreiben Sie natürlich. Ein Ort, ein kleines Detail, eine Person, das Licht
+      oder einfach die Art und Weise, wie die Szene im Gedächtnis geblieben ist.
+  - number: '02'
+    title: Wählen Sie, wie es sich anfühlen soll
+    body: Wählen Sie eines von sechs visuellen Gefühlen – von ehrlich und natürlich
+      bis sanft gemalt, traumhaft oder nostalgisch.
+  - number: '03'
+    title: Behalten Sie das Bild
+    body: Ihr fertiger Moment wird mit seiner ursprünglichen Beschreibung, seinem
+      visuellen Eindruck und seinem Datum in eine lokale Bibliothek aufgenommen.
+styles:
+  title: Wählen Sie das Gefühl, nicht die Einstellungen.
+  body: Jedes Gefühl verleiht Ihrem Moment eine eigene visuelle Sprache und sorgt
+    gleichzeitig dafür, dass die Wahl verständlich bleibt.
+  items:
+  - id: natural
+    name: Natürlich
+    note: Lebensgetreu
+    access: Im Lieferumfang enthalten
+  - id: cinematic
+    name: Filmisch
+    note: Licht und Tiefe
+    access: Im Lieferumfang enthalten
+  - id: editorial
+    name: Leitartikel
+    note: Sauber und raffiniert
+    access: Im Lieferumfang enthalten
+  - id: watercolor
+    name: Aquarell
+    note: Weich und bemalt
+    access: Premium
+  - id: dreamlike
+    name: Traumhaft
+    note: Leuchtend und surreal
+    access: Premium
+  - id: nostalgic
+    name: Nostalgisch
+    note: Warme Filmerinnerung
+    access: Premium
+library:
+  title: Kein Strom von Ausgaben. Eine Bibliothek Ihrer Momente.
+  body: Jede gelungene Kreation hält das Bild zusammen mit den Worten und Gefühlen,
+    die es geformt haben. Kehren Sie später dorthin zurück, markieren Sie einen Favoriten,
+    speichern Sie ihn unter „Fotos“ oder teilen Sie ihn auf Ihre Weise.
+  points:
+  - Gespeichert in Ihrer lokalen Moment-Bibliothek
+  - Originalbeschreibung, visuelles Gefühl und Datum zusammengehalten
+  - Einen einzelnen Moment markieren, speichern, teilen oder löschen
+premium:
+  title: Machen Sie mehr aus dem, was zählt.
+  body: Starten Sie kostenlos und machen Sie Ihre ersten Momente. Wenn Sie mehr Platz
+    zum Gestalten benötigen, ist Premium genau das Richtige für Sie.
+  free_badge: Keine Zahlung
+  free_title: Beginnen Sie mit 3 kostenlosen Momenten
+  free_price: "$0"
+  free_price_term: beginnen
+  free_note: Alles, was Sie brauchen, um zu sehen, was Momentlet aus einem Speicher
+    machen kann.
+  free_features:
+  - 3 erfolgreiche Kreationen
+  - Natürlich, filmisch und redaktionell
+  - Speichern und teilen Sie jeden fertigen Moment
+  free_cta: Kostenlos starten
+  free_reassurance: Kein Konto · Keine Karte · Keine Werbung
+  saving: Sparen Sie jährlich 52%
+  paid_title: Erstellen Sie weiter mit Premium
+  monthly_equivalent_price: "$3.33"
+  monthly_equivalent_term: "/ Monat"
+  yearly_billing_note: Wird jährlich zu $39.99 in Rechnung gestellt
+  features:
+  - 100 Kreationen jeden Abonnementmonat
+  - Alle 6 visuellen Gefühle
+  - Neue Premium-Modelle, sobald sie verfügbar sind
+  monthly_note: Bevorzugen Sie monatlich? $6.99 pro Monat.
+  cta: Laden Sie Momentlet herunter
+  price_note: Der endgültige lokale Preis wird vor dem Kauf im App Store angezeigt.
+faq:
+  title: Bevor Sie Ihren ersten Moment machen.
+  items:
+  - question: Muss ich wissen, wie man eine KI-Eingabeaufforderung schreibt?
+    answer: Nein. Beschreiben Sie den Moment mit Ihren eigenen Worten. Momentlet kombiniert
+      Ihre Beschreibung mit dem von Ihnen gewählten visuellen Gefühl.
+  - question: Entspricht das Bild genau meiner Erinnerung?
+    answer: Nicht immer. KI-generierte Bilder sind visuelle Interpretationen und können
+      Personen, Objekte, Text oder kleine Details verändern oder weglassen.
+  - question: Kann ich Momentlet ausprobieren, ohne ein Abonnement abzuschließen?
+    answer: Ja. Mit Natural, Cinematic und Editorial können Sie bis zu drei erfolgreiche
+      Kreationen fertigstellen.
+  - question: Was beinhaltet Premium?
+    answer: Premium umfasst bis zu 100 erfolgreiche Kreationen pro Abonnementmonat,
+      jedes aktuelle visuelle Gefühl und neue Premium-Styles, sobald sie eintreffen.
+  - question: Verwendet eine gescheiterte Generation mein Taschengeld?
+    answer: Nein. Eine Erstellung zählt erst, nachdem ein gültiges Bild erfolgreich
+      in Ihrer lokalen Moment-Bibliothek gespeichert wurde.
+  - question: Wo werden meine Momente gespeichert?
+    answer: Ihre fertige Moment-Bibliothek wird lokal auf diesem Gerät gespeichert.
+      Momentlet bietet derzeit keine Cloud-Synchronisierung, Sicherung oder geräteübergreifende
+      Wiederherstellung.
+closing:
+  title: Was würden Sie behalten?
+  body: Ein ruhiger Morgen. Eine Straße nach Regen. Das letzte Licht einer Reise.
+    Beginnen Sie mit dem, was passiert ist – Momentlet hilft dabei, es sichtbar zu
+    machen.
+  primary: Herunterladen für iPhone
+download_modal:
+  title: Fast bereit für den App Store.
+  body: Momentlet wird für die Überprüfung von App Store vorbereitet. Downloads werden
+    hier geöffnet, sobald die Veröffentlichung verfügbar ist.
+  close: Verstanden
+  support: Kontaktieren Sie den Support
+ui:
+  illustrative_momentlet_creation_preview: Illustrative Vorschau der Momentlet-Erstellung
+  what_would_you_like_to_keep: Was möchten Sie behalten?
+  selected_visual_feeling: Ausgewähltes visuelles Gefühl
+  natural: Natürlich
+  cinematic: Filmisch
+  editorial: Leitartikel
+  a_quiet_coastal_table_with_two_cups_after_rain_at_sunset: Ein ruhiger Küstentisch
+    mit zwei Tassen nach dem Regen bei Sonnenuntergang
+  today: Heute
+  a_finished_momentlet_keepsake_showing_two_cups_beside_the_sea_aft: Ein fertiges
+    Momentlet-Andenken, das zwei Tassen am Meer nach dem Regen zeigt
+  illustrative_moment_library_preview: Vorschau der Illustrative Moment-Bibliothek
+  moments: Momente
+  natural_today: Natürlich · Heute
+  watercolor: Aquarell
+  momentlet_app_icon: Momentlet App-Symbol
+  where_feeling_is_held_explored_and_brought_into_form: Wo Gefühle festgehalten, erforscht
+    und in Form gebracht werden.
+  momentlet_legal_and_support_links: Momentlet Rechts- und Support-Links
+  momentlet_home: Momentlet-Startseite
+interaction:
+  close: Schließen

@@ -1,0 +1,8 @@
+---
+layout: framila
+---
+{% include app-i18n/locale.html %}
+<main id="main-content" class="fm-document fm-shell">
+  <a class="fm-text-link fm-back" href="{{ app_root | relative_url }}"><span aria-hidden="true">←</span> {{ app_copy.ui.framila_home | escape }}</a>
+  <article>{% include app-i18n/document-content.html app_id="framila" %}</article>
+</main>

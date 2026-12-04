@@ -1,0 +1,32 @@
+{% assign support_app = site.data[include.app_id].app %}
+{% assign support_locale = page.lang | default: 'en' | split: '-' | first %}
+{% assign support_copy = site.data.app_support[support_locale] | default: site.data.app_support.en %}
+<div class="app-support-intro">
+<h1>{{ support_copy.heading | escape }}</h1>
+<p>{{ support_copy.intro | replace: '%app%', support_app.name | escape }}</p>
+<p>{{ support_copy.body | replace: '%app%', support_app.name | escape }}</p>
+<nav class="app-support-topics" aria-label="{{ support_copy.heading | escape }}">
+  <a href="#subscriptions-and-operator-information">{{ support_copy.subscriptions_title | escape }}</a>{% if support_app.has_chat %}
+  <a href="#chat-safety">{{ support_copy.chat_safety_title | escape }}</a>{% endif %}
+</nav>
+
+<section class="app-support-contact" aria-labelledby="support-contact-title">
+<h2 id="support-contact-title">{{ support_copy.contact_heading | escape }}</h2>
+<div class="app-support-contact-links">
+  <a href="{{ support_app.discord_url }}" target="_blank" rel="noopener">
+    <span>Discord</span>
+    <strong>{{ support_app.discord_url | remove_first: 'https://' }}</strong>
+  </a>
+  <a href="mailto:littoraart@gmail.com">
+    <span>{{ support_copy.email_label | escape }}</span>
+    <strong>littoraart@gmail.com</strong>
+  </a>
+</div>
+<p>{{ support_copy.promise | escape }}</p>
+
+<aside class="app-support-helpful" aria-label="{{ support_copy.helpful_heading | escape }}">
+<p class="app-support-helpful-title">{{ support_copy.helpful_heading | escape }}</p>
+<p>{{ support_copy.helpful_body | escape }}</p>
+</aside>
+</section>
+</div>

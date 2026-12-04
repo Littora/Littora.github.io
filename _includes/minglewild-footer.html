@@ -2,13 +2,16 @@
 <footer class="mw-footer">
   <div class="mw-shell">
     <div class="mw-footer__top">
-      <div><a class="mw-brand" href="{{ app.site_path | relative_url }}"><img src="{{ app.icon | relative_url }}" width="36" height="36" alt="" loading="lazy"><span>Minglewild</span></a><p>A little more wonder in your everyday.</p></div>
-      <nav aria-label="Minglewild information">
-        <a href="{{ '/apps/minglewild/support/' | relative_url }}">Support</a>
-        <a href="{{ '/apps/minglewild/whats-new/' | relative_url }}">What’s New</a>
-        <a href="{{ '/apps/minglewild/privacy-policy/' | relative_url }}">Privacy Policy</a>
-        <a href="{{ '/apps/minglewild/terms-of-service/' | relative_url }}">Terms of Service</a>
+      <div><a class="mw-brand" href="{{ app_root | relative_url }}"><img src="{{ app.icon | relative_url }}" width="36" height="36" alt="" loading="lazy"><span>Minglewild</span></a><p>{{ app_copy.ui.a_little_more_wonder_in_your_everyday | escape }}</p></div>
+      <nav aria-label="{{ app_copy.ui.minglewild_information | escape }}">
+        <a href="{{ app_root | append: 'support/' | relative_url }}">{{ app_common.ui.support | escape }}</a>
+        <a href="{{ app_root | append: 'whats-new/' | relative_url }}">{{ app_common.ui.what_s_new | escape }}</a>
+        <a href="{{ app_root | append: 'privacy-policy/' | relative_url }}">{{ app_common.ui.privacy_policy | escape }}</a>
+        <a href="{{ app_root | append: 'terms-of-service/' | relative_url }}">{{ app_common.ui.terms_of_service | escape }}</a>
       </nav>
     </div>
   </div>
+  {% if page.minglewild_home %}
+    <div class="mw-shell app-language-slot">{% include app-i18n/language-menu.html app_id="minglewild" footer=true %}</div>
+  {% endif %}
 </footer>

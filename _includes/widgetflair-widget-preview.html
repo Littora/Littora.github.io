@@ -1,5 +1,5 @@
 {% assign wf_kind = include.kind %}
-<div class="wf-widget wf-widget--{{ wf_kind }}{% if include.wide %} wf-widget--wide{% endif %}" data-palette="{{ include.palette | default: 'cream' }}"{% if include.live %} data-wf-live-widget{% endif %}{% if include.interactive %} role="group" aria-label="Interactive Water ritual example"{% else %} role="img" aria-label="{{ include.label | default: 'Illustrative WidgetFlair widget preview' | escape }}"{% endif %}>
+<div class="wf-widget wf-widget--{{ wf_kind }}{% if include.wide %} wf-widget--wide{% endif %}" data-palette="{{ include.palette | default: 'cream' }}"{% if include.live %} data-wf-live-widget{% endif %}{% if include.interactive %} role="group" aria-label="{{ wf_copy.preview.water_label | escape }}"{% else %} role="img" aria-label="{{ include.label | default: wf_copy.preview.label | escape }}"{% endif %}>
   {% case wf_kind %}
   {% when 'studioClock' %}
     <svg class="wf-clock" viewBox="0 0 200 200" aria-hidden="true">
@@ -8,7 +8,7 @@
       <line x1="100" y1="100" x2="100" y2="37" transform="rotate(48 100 100)" class="wf-clock__minute"/>
       <circle cx="100" cy="100" r="4.5" fill="currentColor"/>
     </svg>
-    <span class="wf-widget__date">MON, OCT 5</span>
+    <span class="wf-widget__date">{{ wf_copy.preview.date }}</span>
   {% when 'digitalClock' %}
     <span class="wf-widget__eyebrow">Right here, right now</span>
     <strong class="wf-widget__digital">10:08</strong>
@@ -27,16 +27,16 @@
     <small class="wf-widget__caption">Oct 23, 2026</small>
   {% when 'quote' %}
     <span class="wf-quote-mark" aria-hidden="true">“</span>
-    <strong class="wf-widget__serif">Leave a little room for wonder.</strong>
-    <span class="wf-widget__eyebrow">Daily perspective</span>
+    <strong class="wf-widget__serif">{{ wf_copy.preview.quote }}</strong>
+    <span class="wf-widget__eyebrow">{{ wf_copy.templates.quote.name }}</span>
   {% when 'note' %}
-    <span class="wf-widget__eyebrow">A little reminder <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m7 3 7 2-2 5 2 4-10-3 4-2zM8 12l-2 6"/></svg></span>
-    <strong class="wf-widget__serif">Make space for a little joy.</strong>
+    <span class="wf-widget__eyebrow">{{ wf_copy.preview.reminder }} <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m7 3 7 2-2 5 2 4-10-3 4-2zM8 12l-2 6"/></svg></span>
+    <strong class="wf-widget__serif">{{ wf_copy.preview.note_text }}</strong>
   {% when 'hydration' %}
-    <span class="wf-widget__eyebrow">Water ritual <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M10 1c-2 4-6 7-6 11a6 6 0 0 0 12 0c0-4-4-7-6-11Z"/></svg></span>
-    <div class="wf-water"><span><strong data-wf-water-count>3</strong><small> / 8</small></span>{% if include.interactive %}<button type="button" data-wf-water-add aria-label="Log a glass in this example">+</button>{% endif %}</div>
+    <span class="wf-widget__eyebrow">{{ wf_copy.templates.hydration.name }} <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M10 1c-2 4-6 7-6 11a6 6 0 0 0 12 0c0-4-4-7-6-11Z"/></svg></span>
+    <div class="wf-water"><span><strong data-wf-water-count>3</strong><small> / 8</small></span>{% if include.interactive %}<button type="button" data-wf-water-add aria-label="{{ wf_copy.preview.water_add | escape }}">+</button>{% endif %}</div>
     <div class="wf-water__track"><span data-wf-water-fill style="width:37.5%"></span></div>
-    <span class="wf-widget__caption" data-wf-water-caption>glasses today</span>
+    <span class="wf-widget__caption" data-wf-water-caption data-wf-goal-caption="{{ wf_copy.preview.water_goal | escape }}">{{ wf_copy.preview.water_caption }}</span>
   {% when 'dayProgress' %}
     <span class="wf-widget__eyebrow">Today, unfolding</span>
     <div class="wf-day"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="41" class="wf-day__track"/><circle cx="50" cy="50" r="41" class="wf-day__fill"/><circle cx="50" cy="50" r="9" class="wf-day__sun"/>{% for ray in (0..7) %}<path d="M50 31v-5" transform="rotate({{ ray | times: 45 }} 50 50)" class="wf-day__sun"/>{% endfor %}</svg><strong>42<small>%</small></strong></div>

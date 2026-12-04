@@ -1,52 +1,214 @@
 hero:
-  title: "For the milestones"
-  accent: "that make you."
-  description: "Record significant achievements, turning points, and life events. Refine your words with optional AI, choose a beautiful presentation, and build a collection worth returning to."
-  note: "No account required. Your collection stays on your device."
+  title: For the milestones
+  accent: that make you.
+  description: Record significant achievements, turning points, and life events. Refine
+    your words with optional AI, choose a beautiful presentation, and build a collection
+    worth returning to.
+  note: No account required. Your collection stays on your device.
 examples:
   graduation:
-    title: "My graduation"
-    date: "June 18, 2026"
-    datetime: "2026-06-18"
-    category: "Personal growth"
-    image: /assets/became/became-horizon.svg
-    description: "Three years of learning, late nights, and steady work. Today I graduated, proud of the commitment it took to get here."
+    title: My graduation
+    date: June 18, 2026
+    datetime: '2026-06-18'
+    category: Personal growth
+    image: "/assets/became/became-horizon.svg"
+    description: Three years of learning, late nights, and steady work. Today I graduated,
+      proud of the commitment it took to get here.
   career:
-    title: "A new chapter in my career"
-    date: "April 7, 2026"
-    datetime: "2026-04-07"
-    category: "Career"
-    image: /assets/became/became-ascent.svg
-    description: "I stepped into a role I had worked toward for years. A new responsibility, and a meaningful recognition of how far I have come."
+    title: A new chapter in my career
+    date: April 7, 2026
+    datetime: '2026-04-07'
+    category: Career
+    image: "/assets/became/became-ascent.svg"
+    description: I stepped into a role I had worked toward for years. A new responsibility,
+      and a meaningful recognition of how far I have come.
   marathon:
-    title: "My first marathon"
-    date: "October 20, 2025"
-    datetime: "2025-10-20"
-    category: "Personal growth"
-    image: /assets/became/became-horizon.svg
-    description: "After six months of consistent training, I completed my first marathon. Crossing the finish line marked a major personal achievement and the completion of a goal I had worked toward for months."
+    title: My first marathon
+    date: October 20, 2025
+    datetime: '2025-10-20'
+    category: Personal growth
+    image: "/assets/became/became-horizon.svg"
+    description: After six months of consistent training, I completed my first marathon.
+      Crossing the finish line marked a major personal achievement and the completion
+      of a goal I had worked toward for months.
 presentations:
-  - id: gallery
-    name: Gallery
-    description: "An image-led cover with a striking title. Give the achievement its own space."
-  - id: editorial
-    name: Editorial
-    description: "A considered date, headline, and description. Let your words take the lead."
-  - id: postcard
-    name: Postcard
-    description: "A beautifully framed image with a personal caption. A milestone you can share."
+- id: gallery
+  name: Gallery
+  description: An image-led cover with a striking title. Give the achievement its
+    own space.
+- id: editorial
+  name: Editorial
+  description: A considered date, headline, and description. Let your words take the
+    lead.
+- id: postcard
+  name: Postcard
+  description: A beautifully framed image with a personal caption. A milestone you
+    can share.
 faqs:
-  - question: "What belongs in Became?"
-    answer: "Significant achievements, turning points, and life events: a graduation, a career milestone, a relationship, a meaningful experience, or a decision that changed your direction. Choose what deserves a lasting record."
-  - question: "Do I have to use AI?"
-    answer: "No. You can write, edit, save, and choose a presentation yourself. Add your own photo, keep the designed cover, or choose optional AI refinement and illustration."
-  - question: "Can I use Became offline?"
-    answer: "Manual recording, your saved collection, and presentation choices work offline. AI generation and App Store purchases or restoration need an internet connection."
-  - question: "Where are my records kept?"
-    answer: "Your records and photos stay in the app on your device and are included in its device backup. You can also export and import a Became backup in Settings. Became does not require an account or provide cloud collection sync."
-  - question: "Which devices and languages are supported?"
-    answer: "Became is designed for iPhone with iOS 17 or later. The app supports English, German, French, Italian, Japanese, Korean, and Norwegian Bokmål."
+- question: What belongs in Became?
+  answer: 'Significant achievements, turning points, and life events: a graduation,
+    a career milestone, a relationship, a meaningful experience, or a decision that
+    changed your direction. Choose what deserves a lasting record.'
+- question: Do I have to use AI?
+  answer: No. You can write, edit, save, and choose a presentation yourself. Add your
+    own photo, keep the designed cover, or choose optional AI refinement and illustration.
+- question: Can I use Became offline?
+  answer: Manual recording, your saved collection, and presentation choices work offline.
+    AI generation and App Store purchases or restoration need an internet connection.
+- question: Where are my records kept?
+  answer: Your records and photos stay in the app on your device and are included
+    in its device backup. You can also export and import a Became backup in Settings.
+    Became does not require an account or provide cloud collection sync.
+- question: Which devices and languages are supported?
+  answer: Became is designed for iPhone with iOS 17 or later. The app supports English,
+    German, French, Italian, Japanese, Korean, and Norwegian Bokmål.
 download_modal:
-  title: "Became is almost ready."
-  body: "Became is being submitted for App Store review. You’ll be able to download it here after approval. Please check back soon."
-  close: "Got it"
+  title: Became is almost ready.
+  body: Became is being submitted for App Store review. You’ll be able to download
+    it here after approval. Please check back soon.
+  close: Got it
+ui:
+  became_home: "← Became home"
+  became_is_being_submitted_for_app_store_review_downloads_will_ope: Became is being
+    submitted for App Store review. Downloads will open here after approval. For help,
+    email
+  your_personal_milestone_collection: Your personal milestone collection
+  meet_became: Meet Became
+  illustrative_examples_of_recorded_milestones: Illustrative examples of recorded
+    milestones
+  worth: Worth
+  remembering: remembering.
+  illustrative_milestone_previews: Illustrative milestone previews.
+  some_things_deserve: Some things deserve
+  a_lasting_record: a lasting record.
+  personal_growth: Personal growth
+  career: Career
+  relationships: Relationships
+  experiences: Experiences
+  life_events: Life events
+  from_a_few_words_to_a_lasting_record: From a few words to a lasting record
+  simple_to_record: Simple to record.
+  meaningful_to_return_to: Meaningful to return to.
+  bring_the_significance_became_helps_you_give_it_shape: Bring the significance. Became
+    helps you give it shape.
+  example_event_notes: Example event notes
+  event_notes: EVENT NOTES
+  finished_my_first_marathon: Finished my first marathon.
+  six_months_of_training: Six months of training.
+  proud_i_kept_going: Proud I kept going.
+  oct_20_2025: Oct 20, 2025
+  start_in_your_own_words: Start in your own words.
+  describe_the_event_choose_a_date_and_add_a_category_a_few_details: Describe the
+    event, choose a date, and add a category. A few details are enough to begin.
+  optional_ai_refinement: Optional AI refinement
+  after_six_months_of_consistent_training_i_completed_my_first_mara: "“After six months
+    of consistent training, I completed my first marathon…”"
+  illustrative_refinement_always_editable: Illustrative refinement · Always editable
+  give_the_details_their_due: Give the details their due.
+  refine_your_description_and_create_an_illustration_with_ai_or_kee: Refine your description
+    and create an illustration with AI, or keep your own words and photo. You decide.
+  my_first_marathon: My first marathon
+  milestone_saved: Milestone saved
+  make_it_yours_keep_it: Make it yours. Keep it.
+  choose_a_presentation_review_the_title_and_description_and_save_b: Choose a presentation,
+    review the title and description, and save. Beautiful records, with you in control.
+  a_milestone_deserves_a_considered_design: A milestone deserves a considered design
+  the_same_achievement: The same achievement.
+  your_way_to_keep_it: Your way to keep it.
+  image_led_editorial_or_beautifully_framed_three_presentations_to_: Image-led, editorial,
+    or beautifully framed. Three presentations to match the significance of your milestone.
+  choose_a_milestone_presentation: Choose a milestone presentation
+  all_three_styles_are_included_change_the_presentation_whenever_yo: All three styles
+    are included. Change the presentation whenever you wish.
+  interactive_illustration_of_the_app_s_card_styles: Interactive illustration of the
+    app’s card styles.
+  illustrative_collection_preview: Illustrative collection preview
+  my_milestones: My milestones
+  your_progress_preserved: YOUR PROGRESS, PRESERVED
+  jun: JUN
+  my_graduation: My graduation
+  apr: APR
+  a_new_chapter_in_my_career: A new chapter in my career
+  on_this_day: On this day
+  a_milestone_worth_revisiting: A milestone worth revisiting.
+  illustrative_collection_and_anniversary_preview: Illustrative collection and anniversary
+    preview.
+  keep_the_perspective_you_ve_earned: Keep the perspective you’ve earned
+  look_back: Look back.
+  see_how_far_you_ve_come: See how far you’ve come.
+  a_collection_of_significant_events_easy_to_browse_and_beautiful_t: A collection
+    of significant events, easy to browse and beautiful to revisit.
+  find_what_matters: Find what matters.
+  search_your_records_browse_by_category_or_return_to_your_favorite: Search your records,
+    browse by category, or return to your favorites.
+  let_anniversaries_bring_you_back: Let anniversaries bring you back.
+  revisit_a_milestone_on_the_date_it_happened: Revisit a milestone on the date it
+    happened.
+  share_what_you_choose: Share what you choose.
+  share_the_description_or_a_beautifully_rendered_milestone_card: Share the description
+    or a beautifully rendered milestone card.
+  personal_by_design: Personal by design
+  your_records_your_device: Your records. Your device.
+  no_account_or_social_feed_your_milestones_and_photos_stay_in_your: No account or
+    social feed. Your milestones and photos stay in your local collection, with backup
+    export and import when you need them.
+  ai_is_your_choice_generation_sends_your_description_and_selected_: AI is your choice.
+    Generation sends your description and selected style to the AI service after consent.
+    Your imported photos are never uploaded.
+  begin_freely_create_more_with_premium: Begin freely. Create more with Premium.
+  room_for_every_milestone: Room for every milestone.
+  start_with_your_first: Start with your first
+  finished_milestones_premium_gives_you_unlimited_milestones_with_f: finished milestones.
+    Premium gives you unlimited milestones, with full support for writing, photos,
+    and launch presentations.
+  became_free: Became · Free
+  a_thoughtful_place_to_begin: A thoughtful place to begin.
+  finished_milestones_in_total: finished milestones, in total
+  full_manual_writing_and_your_own_photos_for_the_first: Full manual writing and your
+    own photos for the first
+  milestones: milestones
+  all_launch_presentations_for_the_first: All launch presentations for the first
+  ai_text_generations_or_refinements_one_time_gift: AI text generations or refinements
+    — one-time gift
+  ai_illustrations_one_time_gift: AI illustrations — one-time gift
+  always_revisit_edit_use_basic_sharing_and_export_existing_milesto: Always revisit,
+    edit, use basic sharing, and export existing milestones
+  became_premium: Became Premium
+  more_possibilities_for_what_s_next: More possibilities for what’s next.
+  unlimited_finished_milestones: Unlimited finished milestones
+  full_support_for_manual_writing_and_your_own_photos: Full support for manual writing
+    and your own photos
+  all_launch_presentations: All launch presentations
+  ai_text_generations_or_refinements_each_month: AI text generations or refinements
+    each month
+  ai_illustrations_each_month: AI illustrations each month
+  monthly_or_yearly_subscription_in_the_app: Monthly or yearly subscription in the
+    app
+  free_milestone_and_ai_allowances_are_one_time_totals_text_and_ill: Free milestone
+    and AI allowances are one-time totals. Text and illustration allowances are separate.
+    Failed AI requests do not count. Unused monthly AI allowances do not roll over.
+    Subscription prices and terms are shown in the app.
+  a_few_things_to_know: A few things to know
+  made_clear: Made clear.
+  you_made_it_happen: You made it happen.
+  make_a_record_of_it: Make a record of it.
+  start_your_collection_of_milestones_with_became: Start your collection of milestones
+    with Became.
+  download_became_on_the_app_store: Download Became on the App Store
+  download_became_for_iphone: Download Became for iPhone
+  how_it_works: How it works
+  designs: Designs
+  explore_became: Explore Became
+  became_information: Became information
+  a_milestone_recorded: A milestone, recorded.
+interaction:
+  became_is_being_submitted_for_app_store_review_please_check_back_: Became is being
+    submitted for App Store review. Please check back soon.
+structured_features:
+- Significant milestone recording
+- Optional AI text refinement and illustrations
+- Gallery, Editorial and Postcard presentations
+- Local collection, search and favorites
+- Anniversary resurfacing
+- Image and text sharing
+- Backup export and import

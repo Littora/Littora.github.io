@@ -1,0 +1,292 @@
+hero:
+  title: Un pensiero in meno.
+  body: Dite quello che vi lacerate tra. Ottenere un nudge premuroso, reagire, e trovare
+    una scelta che si sente giusto per oggi.
+features:
+- number: '01'
+  title: Una domanda che cambia l’angolazione.
+  body: A volte, una domanda inaspettata ti aiuta a notare che cosa un altro elenco
+    di pro e contro potrebbe.
+- number: '02'
+  title: Una scelta su cui puoi respingere.
+  body: Pickkin prende una parte e ti dice perché. La tua reazione aiuta a rendere
+    la prossima spinta più utile.
+- number: '03'
+  title: Due vuole, mettilo a parole.
+  body: Quando due cose ti tirano in direzioni diverse, vedi il rimorchiatore in due
+    brevi righe. Poi scegli quello che conta oggi.
+steps:
+- number: '1'
+  title: Di' il tuo piccolo dilemma.
+  body: 'Basta una frase. Piani, piccoli acquisti, un pomeriggio libero: inizia da
+    dove sei bloccato.'
+- number: '2'
+  title: Vedi come si sente la spintarella.
+  body: Toccare una reazione, spingere indietro, o aggiungere un po 'di dettaglio.
+    Ogni passo aiuta a mettere a fuoco la scelta.
+- number: '3'
+  title: Fai una scelta, continua con la tua giornata.
+  body: Accetta il suggerimento o scegli il tuo. Pickkin termina quando hai deciso.
+faq:
+- question: Che tipo di decisioni posso prendere?
+  answer: Programmi quotidiani, piccoli acquisti, cose da fare e piccole preferenze.
+    Portare le decisioni consequenziali alle persone e ai professionisti nella posizione
+    migliore per aiutare.
+- question: Come si sceglie una spintarella?
+  answer: Pickkin utilizza quello che condividi per scegliere un utile prossimo passo,
+    una domanda chiarificante, un suggerimento con una ragione, o due brevi righe
+    che descrivono la sensazione di tirare si 're. È don't deve scegliere una modalità.
+- question: Cosa succede se non mi piace il suo suggerimento?
+  answer: Spingi indietro. Pickkin utilizza la tua reazione per chiarire cosa è importante
+    o quale condizione manca. Una raccomandazione è un punto di partenza, e la scelta
+    finale è tua.
+- question: Posso iniziare gratuitamente?
+  answer: Sì. Inizia con %free_nudges% con successo AI nudges a settimana. Pickkin
+    Premium ti dà %premium_nudges% al mese, con abbonamenti mensili e annuali disponibili
+    nell'app. I prezzi attuali e i dettagli di rinnovo sono visualizzati prima di
+    iscriversi.
+- question: Dove vanno le mie decisioni?
+  answer: Le tue decisioni salvate rimangono sul tuo iPhone. Quando chiedi un'intelligenza
+    artificiale, il tuo dilemma e il contesto rilevante vengono inviati al nostro
+    servizio AI e ai suoi fornitori. L'app spiega questo prima della tua prima richiesta.
+    La cronologia delle decisioni non si sincronizza attualmente tra i dispositivi.
+- question: Quali lingue sono supportate?
+  answer: Bokmål inglese, tedesco, francese, italiano, giapponese, coreano e norvegese.
+    Scegli una lingua in Impostazioni o segui la lingua del tuo iPhone.
+- question: Funziona offline?
+  answer: Per i nudge AI è necessaria una connessione Internet. Le tue decisioni salvate
+    rimangono disponibili sul tuo dispositivo.
+download_modal:
+  title: È quasi ora di raccogliere insieme.
+  body: Pickkin è in fase di preparazione per la recensione App Store. Torna qui per
+    scaricarlo dopo l'approvazione.
+  close: Capito.
+examples:
+- id: plans
+  label: Andare o restare?
+  dilemma: Io sono stanco, ma io non voglio perdere i piani di stasera.
+  nodes:
+    start:
+      eyebrow: Un'angolazione diversa
+      title: Se i piani di stasera fossero cancellati, come vi sentireste?
+      body: A volte, un piccolo cambiamento nella domanda rende la vostra reazione
+        più chiara.
+      actions:
+      - label: Sollevato
+        next: rest
+      - label: Deluso
+        next: visit
+    rest:
+      eyebrow: La mia scelta per stasera.
+      title: Rimani dentro e ricaricati.
+      body: Siete stanchi, e un piano cancellato si sentirebbe un sollievo. Riposo
+        ottiene il mio voto stasera.
+      pick: Rimani dentro e ricaricati.
+      actions:
+      - label: Vai con questo.
+        next: done
+      - label: Non proprio.
+        next: pushback
+    pushback:
+      eyebrow: Lasciate che i cioccolatini diventino un po' più chiari
+      title: A cosa sei ancora attratto?
+      body: La parte che voi riluttanti a rinunciare può aiutarci a trovare una migliore
+        misura.
+      actions:
+      - label: Vedere i miei amici
+        next: visit
+      - label: Avere una serata piena
+        next: intentional
+    visit:
+      eyebrow: Un po' di quello che vuoi
+      title: Vattene per un po'.
+      body: Vedere i tuoi amici sembra valere un po' di energia. Fai una breve apparizione
+        e darti una facile uscita.
+      pick: Vattene per un po'.
+      actions:
+      - label: Vai con questo.
+        next: done
+      - label: Non proprio.
+        next: pushback
+    intentional:
+      eyebrow: Fate spazio per una buona serata
+      title: Fai finta di essere un piano.
+      body: Un film preferito, qualcosa di buono da mangiare, andare a letto presto.
+        Una serata tranquilla può ancora sembrare tua.
+      pick: Fai finta di essere un piano.
+      actions:
+      - label: Vai con questo.
+        next: done
+      - label: Non proprio.
+        next: pushback
+- id: purchase
+  label: Acquistare o aspettare?
+  dilemma: Ho confrontato queste cuffie tutta la settimana. Essi sono in vendita,
+    ma le mie ancora funzionano.
+  nodes:
+    start:
+      eyebrow: La mia prima scelta
+      title: Dategli un giorno.
+      body: Le tue cuffie funzionano ancora, e la vendita sembra aggiungere urgenza.
+        Vedere se li vuoi così tanto domani.
+      pick: Dategli un giorno.
+      actions:
+      - label: Mi sembra giusto.
+        next: done
+      - label: Ancora tentato
+        next: why
+    why:
+      eyebrow: Una piccola distinzione utile
+      title: Cosa cambierebbe la nuova coppia?
+      body: Lasciate che i manganelli separino ciò che si usa da ciò che si sente
+        difficile da passare.
+      actions:
+      - label: Meglio per i miei spostamenti quotidiani
+        next: commute
+      - label: Per lo più un buon affare
+        next: wait
+    commute:
+      eyebrow: Un motivo che vale la pena mantenere
+      title: Controlla la differenza quotidiana.
+      body: Provateli se potete. Se migliorano notevolmente il vostro pendolarismo
+        e si adattano al vostro budget, che è una ragione più chiara per comprare.
+      pick: Provali prima di decidere.
+      actions:
+      - label: Vai con questo.
+        next: done
+      - label: Riconsiderare
+        next: why
+    wait:
+      eyebrow: La mia scelta.
+      title: Lascia passare questa vendita.
+      body: Haven ha chiamato un cambiamento che hai bisogno. Tenere i soldi per qualcosa
+        che già sai di godere.
+      pick: Lascia passare questa vendita.
+      actions:
+      - label: Vai con questo.
+        next: done
+      - label: Riconsiderare
+        next: why
+- id: weekend
+  label: Il mio weekend?
+  dilemma: Voglio un weekend riposante, ma voglio anche che sia un po' diverso.
+  nodes:
+    start:
+      eyebrow: Due lati di te.
+      title: Che si sente piu' vicino a questo fine settimana?
+      voices:
+      - label: Il lato riposante
+        text: Voglio svegliarmi senza un piano.
+      - label: Il lato curioso
+        text: Voglio un giorno che mi ricorderò.
+      actions:
+      - label: Una mattinata lenta
+        next: slow
+      - label: Qualcosa di diverso.
+        next: outing
+    slow:
+      eyebrow: Lascia un po' di spazio
+      title: Tieni aperta la mattinata.
+      body: Lasciate che la giornata inizi lentamente. Se avete voglia di uscire più
+        tardi, scegliere una cosa facile nelle vicinanze.
+      pick: Tieni aperta la mattinata.
+      actions:
+      - label: Vai con questo.
+        next: done
+      - label: Non proprio.
+        next: start
+    outing:
+      eyebrow: Una piccola avventura
+      title: Scegli una gita facile.
+      body: Un nuovo caffè, una breve passeggiata in un posto diverso, una piccola
+        mostra. Tieni il resto della giornata libero.
+      pick: Scegli una gita facile.
+      actions:
+      - label: Vai con questo.
+        next: done
+      - label: Non proprio.
+        next: start
+ui:
+  back_to_pickkin: "← Home di Pickkin"
+  pickkin_is_being_prepared_for_app_store_review_downloads_will_ope: Pickkin è in
+    fase di preparazione per la recensione App Store. I download si apriranno qui
+    dopo l'approvazione.
+  see_how_it_feels: Vediamo come ci si sente
+  for_iphone: Per iPhone
+  7_languages: Lingue 7
+  free_to_start: Libero di iniziare
+  a_little_preview: Una piccola anteprima
+  choose_a_sample_dilemma: Scegli un dilemma di esempio
+  a_sample_dilemma_your_own_starts_in_the_app: Un esempio di dilemma. Il tuo inizia
+    nell'app.
+  a_little_clarity_can: Un po' di chiarezza si può
+  change_your_whole_day: Cambia la tua giornata.
+  sometimes_you_need_a_new_angle_sometimes_you_need_someone_to_make: A volte hai bisogno
+    di un nuovo angolo. A volte hai bisogno di qualcuno per fare la prima scelta.
+    Pickkin ti incontra lì.
+  from_maybe: Da “forse”
+  to_let_s_do_that: A tal fine, i prodotti di cui all'articolo 2, paragrafo 1, lettera
+    b), del regolamento (UE) n. 1308/2013 sono destinati a essere utilizzati nella
+    fabbricazione dei prodotti di cui all'articolo 2, paragrafo 2, del regolamento
+    (UE) n. 1308/2013.
+  try_the_little_preview: Prova la piccola anteprima
+  pickkin_s_iphone_screen_presents_two_sides_of_tonight_s_plans_and: Pickkin iPhone
+    presenta due lati dei piani di stasera e due semplici reazioni, una scheda alla
+    volta.
+  one_little_step_at_a_time: Un piccolo passo alla volta.
+  an_example_saved_decision_tonight_s_plans_stay_in_and_recharge: 'Un esempio di decisione
+    salvata: programmi di stasera: resta a casa e ricaricati.'
+  tonight_s_plans: Stasera i piani di ristrutturazione
+  stay_in_and_recharge: Rimani dentro e ricaricati.
+  decided_a_little_lighter: Deciso. Un po' più leggero.
+  a_choice_you_can_come_back_to: Una scelta a cui puoi tornare.
+  settled_saved: Settled, save,
+  and_off_your_mind: e fuori di testa.
+  your_decisions_have_a_home_in_my_decisions_keep_your_choice_and_a: Le vostre decisioni
+    hanno una casa nelle mie decisioni. Mantenere la vostra scelta e un piccolo passo
+    successivo facoltativo, poi tornare al resto della vostra giornata.
+  saved_decisions_stay_on_your_iphone: Le decisioni salvate rimangono sul tuo iPhone.
+  a_little_help: Un piccolo aiuto.
+  room_for_more: C'e' spazio per di piu'.
+  start_free_choose_premium_when_you_d_like_more_room_to_decide: Scegli Premium quando
+    hai più spazio per decidere.
+  nudges_a_week: Punte a settimana
+  all_three_kinds_of_nudges: Tutti e tre i tipi di nudge.
+  your_reactions_your_saved_decisions: Le tue reazioni, le tue decisioni salvate.
+  pickkin_premium: Pickkin Premium
+  nudges_a_month: nudges al mese
+  a_little_more_room_to_work_things_out: Un po' più di spazio per sistemare le cose.
+  monthly_or_annual_in_the_app: Mensile o annuale, nell'app.
+  a_nudge_counts_when_an_ai_reply_succeeds_subscription_prices_and_: Una spinta conta
+    quando una risposta dell'IA ha successo. I prezzi dell'abbonamento e i dettagli
+    del rinnovo sono mostrati nell'app.
+  little_questions: Piccole domande.
+  clear_answers: Risposte chiare.
+  ask_us_something: Chiedici qualcosa
+  your_next_little_choice: La tua prossima piccola scelta.
+  could_feel_a_little_lighter: Potrebbe sembrare un po' piu' leggero.
+  say_what_you_re_torn_between_we_ll_take_it_one_nudge_at_a_time: Dite quello che
+    vi lacerate tra. Noi prenderemo una spintarella alla volta.
+  for_the_little_decisions_in_a_full_real_life: Per le piccole decisioni in una vita
+    piena e reale.
+  download_on_the: Scarica su
+  pickkin_app_icon: Icona dell’app Pickkin
+  download_pickkin_on_the_app_store: Scarica Pickkin su App Store
+  pickkin_home: Home di Pickkin
+  pickkin_navigation: Navigazione Pickkin
+  pickkin_information: Informazioni Pickkin
+interaction:
+  pickkin_is_being_prepared_for_app_store_review_please_check_back_: Pickkin è in
+    fase di preparazione per la recensione App Store. Si prega di controllare indietro
+    dopo l'approvazione.
+  that_s_your_pick: E' la tua scelta.
+  a_little_lighter_already_in_the_app_your_choice_is_saved_in_my_de: Già un po' più
+    leggero. Nell'app la tua scelta viene salvata in Le mie decisioni.
+  try_another_dilemma: Prova un altro dilemma
+  this_example_is_complete: Questo esempio è completo.
+structured_features:
+- Spinte decisionali contestuali
+- Questioni che chiariscono le priorità
+- Proposte con motivi
+- Reazioni che spostano la scelta in avanti
+- Cronologia delle decisioni locali

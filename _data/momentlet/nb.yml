@@ -1,0 +1,163 @@
+seo:
+  title: Momentlet — gjør øyeblikkene dine til kunst
+  description: Beskriv et øyeblikk, velg hvordan det skal føles, og gjør det om til
+    et AI-generert bilde du kan beholde, se på nytt, lagre eller dele.
+nav:
+  how: Hvordan det fungerer
+  styles: Stiler
+  premium: Premium
+  download: Last ned
+hero:
+  title: Ta vare på følelsen.
+  body: Beskriv et øyeblikk med dine egne ord. Velg en visuell følelse. Momentlet
+    gjør det til ett bilde som er verdt å beholde.
+  primary: Last ned for iPhone
+  secondary: Se hvordan det fungerer
+  note: Start gratis · Ingen konto kreves · Ingen annonser
+  preview_label: Illustrerende øyeblikk · Naturlig
+  preview_description: Kaffe etter regnet, da skyene åpnet seg akkurat nok til at
+    havet fanget lyset.
+opening:
+  title: Noen ting huskes som en følelse før de blir til et bilde.
+  body: Momentlet begynner der. Du tar med detaljene som betyr noe - været, lyset,
+    hvem som var ved siden av deg, eller delen du ikke helt kan fotografere. Momentlet
+    gir den visuell form uten å be deg om å lære raskt språk.
+  artwork_title: Kaffe etter regnet
+  artwork_note: Naturlig · Klar til å lagre, lagre eller dele
+how:
+  title: Fra noen få ord til et øyeblikk.
+  body: Én fokusert vei holder opplevelsen lett, klar og personlig.
+  steps:
+  - number: '01'
+    title: Beskriv hva som skjedde
+    body: Skriv naturlig. Et sted, en liten detalj, en person, lyset eller rett og
+      slett hvordan scenen ble med deg.
+  - number: '02'
+    title: Velg hvordan det skal føles
+    body: Velg en av seks visuelle følelser – fra ærlig og naturlig til mykt malt,
+      drømmeaktig eller nostalgisk.
+  - number: '03'
+    title: Behold bildet
+    body: Ditt ferdige øyeblikk blir med i et lokalt bibliotek med sin originale beskrivelse,
+      visuelle følelse og dato.
+styles:
+  title: Velg følelsen, ikke innstillingene.
+  body: Hver følelse gir øyeblikket ditt et distinkt visuelt språk samtidig som valget
+    holdes forståelig.
+  items:
+  - id: natural
+    name: Naturlig
+    note: Tro mot livet
+    access: Inkludert
+  - id: cinematic
+    name: Kinematisk
+    note: Lys og dybde
+    access: Inkludert
+  - id: editorial
+    name: Redaksjonell
+    note: Rent og raffinert
+    access: Inkludert
+  - id: watercolor
+    name: Akvarell
+    note: Myk og malt
+    access: Premium
+  - id: dreamlike
+    name: Drømmeaktig
+    note: Lysende og surrealistisk
+    access: Premium
+  - id: nostalgic
+    name: Nostalgisk
+    note: Varmt filmminne
+    access: Premium
+library:
+  title: Ikke en strøm av utganger. Et bibliotek med øyeblikkene dine.
+  body: Hver vellykket kreasjon holder bildet sammen med ordene og følelsen som formet
+    det. Gå tilbake til den senere, merk en favoritt, lagre den i Bilder eller del
+    den på din måte.
+  points:
+  - Lagret i ditt lokale Moment-bibliotek
+  - Original beskrivelse, visuell følelse og dato holdt sammen
+  - Favoritt, lagre, del eller slett et individuelt øyeblikk
+premium:
+  title: Gjør mer av det som betyr noe.
+  body: Start gratis og lag dine første øyeblikk. Når du vil ha mer plass å skape,
+    er Premium klar.
+  free_badge: Ingen betaling
+  free_title: Start med 3 gratis øyeblikk
+  free_price: "$0"
+  free_price_term: å starte
+  free_note: Alt du trenger for å se hva Momentlet kan lage fra et minne.
+  free_features:
+  - 3 vellykkede kreasjoner
+  - Naturlig, filmatisk og redaksjonell
+  - Lagre og del hvert ferdige øyeblikk
+  free_cta: Start gratis
+  free_reassurance: Ingen konto · Ingen kort · Ingen annonser
+  saving: Spar 52% årlig
+  paid_title: Fortsett å skape med Premium
+  monthly_equivalent_price: "$3.33"
+  monthly_equivalent_term: "/ måned"
+  yearly_billing_note: Faktureres årlig på $39.99
+  features:
+  - 100 kreasjoner hver abonnementsmåned
+  - Alle 6 visuelle følelser
+  - Nye Premium-stiler etter hvert som de kommer
+  monthly_note: Foretrekker månedlig? $6.99 per måned.
+  cta: Last ned Momentlet
+  price_note: Endelig lokal pris vises i App Store før kjøp.
+faq:
+  title: Før du lager ditt første øyeblikk.
+  items:
+  - question: Trenger jeg å vite hvordan jeg skriver en AI-forespørsel?
+    answer: Nei. Beskriv øyeblikket med dine egne ord. Momentlet kombinerer beskrivelsen
+      din med den visuelle følelsen du velger.
+  - question: Vil bildet samsvare nøyaktig med hukommelsen min?
+    answer: Ikke alltid. AI-genererte bilder er visuelle tolkninger og kan endre eller
+      utelate personer, objekter, tekst eller små detaljer.
+  - question: Kan jeg prøve Momentlet uten å abonnere?
+    answer: Ja. Du kan fullføre opptil tre vellykkede kreasjoner med Natural, Cinematic
+      og Editorial.
+  - question: Hva inkluderer Premium?
+    answer: Premium inkluderer opptil 100 vellykkede kreasjoner per abonnementsmåned,
+      hver gjeldende visuelle følelse og nye Premium-stiler etter hvert som de kommer.
+  - question: Bruker en mislykket generasjon min kvote?
+    answer: Nei. En kreasjon teller bare etter at et gyldig bilde er lagret i ditt
+      lokale Moment-bibliotek.
+  - question: Hvor lagres øyeblikkene mine?
+    answer: Det ferdige øyeblikksbiblioteket ditt lagres lokalt på denne enheten.
+      Momentlet tilbyr for øyeblikket ikke skysynkronisering, sikkerhetskopiering
+      eller gjenoppretting på tvers av enheter.
+closing:
+  title: Hva ville du beholde?
+  body: En stille morgen. En vei etter regn. Det siste lyset på en tur. Begynn med
+    det som skjedde – Momentlet vil bidra til å gjøre det synlig.
+  primary: Last ned for iPhone
+download_modal:
+  title: Nesten klar for App Store.
+  body: Momentlet forberedes for App Store-gjennomgang. Nedlastinger åpnes her så
+    snart utgivelsen er tilgjengelig.
+  close: Skjønner det
+  support: Kontakt support
+ui:
+  illustrative_momentlet_creation_preview: Illustrativ Momentlet-forhåndsvisning
+  what_would_you_like_to_keep: Hva vil du beholde?
+  selected_visual_feeling: Utvalgt visuell følelse
+  natural: Naturlig
+  cinematic: Kinematisk
+  editorial: Redaksjonell
+  a_quiet_coastal_table_with_two_cups_after_rain_at_sunset: Et stille kystbord med
+    to kopper etter regn ved solnedgang
+  today: I dag
+  a_finished_momentlet_keepsake_showing_two_cups_beside_the_sea_aft: Et ferdig Momentlet
+    minnesmerke som viser to kopper ved sjøen etter regn
+  illustrative_moment_library_preview: Forhåndsvisning av Illustrativ Moment-bibliotek
+  moments: Øyeblikk
+  natural_today: Naturlig · I dag
+  watercolor: Akvarell
+  momentlet_app_icon: Momentlet appikon
+  where_feeling_is_held_explored_and_brought_into_form: Hvor følelse holdes, utforskes
+    og bringes i form.
+  momentlet_legal_and_support_links: Momentlet juridiske og støttekoblinger
+  momentlet_home: Momentlet-forsiden
+interaction:
+  close: Lukk

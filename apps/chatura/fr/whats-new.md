@@ -8,6 +8,17 @@ whats_new_heading: "Nouveautés"
 permalink: /apps/chatura/fr/whats-new/
 ---
 
+## Version 1.4.1 — Une expérience plus stable, de nouvelles découvertes
+
+Cette mise à jour apporte des corrections pour une utilisation quotidienne plus fiable. De nouvelles recommandations d’apps vous offrent aussi un peu plus à découvrir.
+
+### Améliorations de la version 1.4.1
+
+- **Une expérience quotidienne plus stable** : nous avons corrigé certains problèmes pour rendre Chatura plus fiable au quotidien.
+- **De nouvelles découvertes** : parcourez nos recommandations d’apps et voyez ce qui vous tente.
+
+Merci d’être là — nous continuons à peaufiner Chatura avec soin, pour une utilisation quotidienne un peu plus stable.
+
 ## Version 1.4.0 — Des conversations plus fluides, des Moments plus agréables
 
 Cette mise à jour rapproche les Moments et les conversations, avec des Moments cités dans le chat, des images plus variées et un design rafraîchi dans toute l’app. Vous trouverez aussi plus de choix pour vos messages et vos données, des repères plus clairs et une meilleure fiabilité au quotidien.

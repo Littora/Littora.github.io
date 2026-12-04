@@ -1,45 +1,279 @@
 hero:
-  title: "A little flair."
-  second_line: "Every day."
-  body: "Beautiful offline widgets for your iPhone. From sunlit clocks to a pocket garden, a reading shelf, and little everyday rituals: make your screen feel like you."
-  secondary: "Find your flair"
+  title: A little flair.
+  second_line: Every day.
+  body: 'Beautiful offline widgets for your iPhone. From sunlit clocks to a pocket
+    garden, a reading shelf, and little everyday rituals: make your screen feel like
+    you.'
+  secondary: Find your flair
+  notes:
+  - Free designs to start
+  - Works offline
+  - No account
 gallery:
-  title: "A small space. So many possibilities."
-  body: "A favorite moment, your next adventure, a tiny companion. Here are a few favorites from a collection we’ll keep growing with new designs and ideas. Explore the full collection in the app."
-  status: "Selected favorites. Discover more in the app."
+  title: A small space. So many possibilities.
+  body: A favorite moment, your next adventure, a tiny companion. Here are a few favorites
+    from a collection we’ll keep growing with new designs and ideas. Explore the full
+    collection in the app.
+  status: Selected favorites. Discover more in the app.
   filters:
-    - {id: all, label: All previews}
-    - {id: clocks, label: Clocks}
-    - {id: dates, label: Dates}
-    - {id: productivity, label: Productivity}
-    - {id: wellbeing, label: Wellbeing}
-    - {id: playful, label: Playful}
-    - {id: inspiration, label: Inspiration}
-    - {id: progress, label: Progress}
+  - id: all
+    label: All previews
+  - id: clocks
+    label: Clocks
+  - id: dates
+    label: Dates
+  - id: productivity
+    label: Productivity
+  - id: wellbeing
+    label: Wellbeing
+  - id: playful
+    label: Playful
+  - id: inspiration
+    label: Inspiration
+  - id: progress
+    label: Progress
+  filter_label: Filter widget collection
+  category_status: "%category% — selected previews. Discover more in the app."
+  image_alt: "%name% — example design rendered by WidgetFlair"
+  footnote: These are example designs from the app, shown in English with sample activity
+    and content. Personalize them in small, medium, or large; compatible designs also
+    fit your Lock Screen.
 how:
-  title: "A few taps. A screen that’s yours."
+  title: A few taps. A screen that’s yours.
   steps:
-    - {number: "01", title: "Find your favorite", body: "Explore designs by category or start with a curated set. Preview every design for free."}
-    - {number: "02", title: "Give it your flair", body: "Choose a palette and size. Add your words, a photo, a date, or a personal goal, then save your design."}
-    - {number: "03", title: "Make it at home", body: "Add WidgetFlair through your device’s widget gallery, then select your saved design in Edit Widget."}
+  - number: '01'
+    title: Find your favorite
+    body: Explore designs by category or start with a curated set. Preview every design
+      for free.
+  - number: '02'
+    title: Give it your flair
+    body: Choose a palette and size. Add your words, a photo, a date, or a personal
+      goal, then save your design.
+  - number: '03'
+    title: Make it at home
+    body: Add WidgetFlair through your device’s widget gallery, then select your saved
+      design in Edit Widget.
+  compatibility: Home Screen & compatible Lock Screen designs
+  guide: See the setup guide
 faq:
-  - question: "Does WidgetFlair work offline?"
-    answer: "Yes. Browsing, editing, saving, and using your widgets work offline. Purchasing or restoring Premium uses Apple’s App Store and needs an internet connection. An iCloud-only photo may also need to download before you can use it offline."
-  - question: "What’s included for free?"
-    answer: "Start with Studio clock, Soft digital, Calendar tile, Little note, Small victories, Water ritual, Gratitude jar, Pocket companion, Daily perspective, and A little more today. Every palette and Home Screen size is available, and you can preview the full collection for free."
-  - question: "What does Premium unlock?"
-    answer: "Create and customize every design in the full collection, including illustrated clocks, reading progress, playful choices, mood flowers, habit gardens, and more. Premium also includes new Premium designs added while your subscription is active. We’ll continue expanding the collection; we don’t promise a fixed release schedule."
-  - question: "How do I put a widget on my Home Screen?"
-    answer: "Save your design in WidgetFlair first. Touch and hold your Home Screen, tap Edit → Add Widget (or +), and choose WidgetFlair. Then touch and hold the added widget, tap Edit Widget, and choose your saved design. Saving inside the app does not add a widget automatically."
-  - question: "Can I use widgets on my Lock Screen?"
-    answer: "Compatible designs support inline, circular, and rectangular Lock Screen formats. Available formats depend on the design and your device; the app’s setup guide shows which designs are compatible."
-  - question: "Can I interact with my widgets?"
-    answer: "Compatible designs let you log water, check off a priority, mark a habit, start a focus timer, record a mood, turn a reading page, or pick a little adventure. Some entries, such as writing a gratitude note, are edited inside the app. iOS controls widget refresh timing."
-  - question: "What happens if I stop subscribing to Premium?"
-    answer: "Your saved designs stay in your library, keep working offline, and remain editable. An active Premium subscription is needed to create new Premium designs."
-  - question: "Which devices and languages are supported?"
-    answer: "WidgetFlair supports iPhone with iOS 17 or later. Choose English, German, French, Italian, Japanese, Korean, or Norwegian Bokmål in My widgets → Settings → App language, or follow your system language."
+- question: Does WidgetFlair work offline?
+  answer: Yes. Browsing, editing, saving, and using your widgets work offline. Purchasing
+    or restoring Premium uses Apple’s App Store and needs an internet connection.
+    An iCloud-only photo may also need to download before you can use it offline.
+- question: What’s included for free?
+  answer: Start with Studio clock, Soft digital, Calendar tile, Little note, Small
+    victories, Water ritual, Gratitude jar, Pocket companion, Daily perspective, and
+    A little more today. Every palette and Home Screen size is available, and you
+    can preview the full collection for free.
+- question: What does Premium unlock?
+  answer: Create and customize every design in the full collection, including illustrated
+    clocks, reading progress, playful choices, mood flowers, habit gardens, and more.
+    Premium also includes new Premium designs added while your subscription is active.
+    We’ll continue expanding the collection; we don’t promise a fixed release schedule.
+- question: How do I put a widget on my Home Screen?
+  answer: Save your design in WidgetFlair first. Touch and hold your Home Screen,
+    tap Edit → Add Widget (or +), and choose WidgetFlair. Then touch and hold the
+    added widget, tap Edit Widget, and choose your saved design. Saving inside the
+    app does not add a widget automatically.
+- question: Can I use widgets on my Lock Screen?
+  answer: Compatible designs support inline, circular, and rectangular Lock Screen
+    formats. Available formats depend on the design and your device; the app’s setup
+    guide shows which designs are compatible.
+- question: Can I interact with my widgets?
+  answer: Compatible designs let you log water, check off a priority, mark a habit,
+    start a focus timer, record a mood, turn a reading page, or pick a little adventure.
+    Some entries, such as writing a gratitude note, are edited inside the app. iOS
+    controls widget refresh timing.
+- question: What happens if I stop subscribing to Premium?
+  answer: Your saved designs stay in your library, keep working offline, and remain
+    editable. An active Premium subscription is needed to create new Premium designs.
+- question: Which devices and languages are supported?
+  answer: WidgetFlair supports iPhone with iOS 17 or later. Choose English, German,
+    French, Italian, Japanese, Korean, or Norwegian Bokmål in My widgets → Settings
+    → App language, or follow your system language.
 download_modal:
-  title: "Almost on your Home Screen."
-  body: "WidgetFlair is getting ready for its first App Store release. Downloads will open here when it’s available. Please check back soon."
-  close: "Got it"
+  title: Almost on your Home Screen.
+  body: WidgetFlair is getting ready for its first App Store release. Downloads will
+    open here when it’s available. Please check back soon.
+  close: Got it
+  dismiss: Close download message
+  contact: Questions? Email us
+common:
+  skip: Skip to content
+  home: WidgetFlair home
+  download: Download
+  download_for: Download for
+  app_store: Download WidgetFlair on the App Store
+  download_label: Download WidgetFlair for iPhone
+  free: Free
+  premium: Premium
+  icon_alt: WidgetFlair app icon
+nav:
+  menu: Menu
+  primary: Primary
+  widgets: Widgets
+  explore: Explore widgets
+  language: Language
+footer:
+  label: WidgetFlair information
+  support: Support
+  whats_new: What’s New
+  privacy: Privacy Policy
+  terms: Terms of Service
+preview:
+  label: Interactive previews of WidgetFlair designs
+  clock_label: Studio clock preview showing 10:08 on Monday, October 5
+  quote_label: 'Daily perspective preview: Leave a little room for wonder'
+  note_label: 'Little note preview: Make space for a little joy'
+  try_color: Try a color
+  choose_palette: Choose a Studio clock palette
+  palette_label: "%color% palette"
+  note: Illustrative previews. Your designs, your details.
+  palette_message: 'Studio clock preview: %color% palette.'
+  water_message: 'Water ritual example: %count% of 8 glasses.'
+  water_label: Interactive Water ritual example
+  date: MON, OCT 5
+  quote: Leave a little room for wonder.
+  reminder: A little reminder
+  note_text: Make space for a little joy.
+  water_add: Log a glass in this example
+  water_goal: Your daily goal is reached.
+  water_caption: glasses today
+palettes:
+  butter: Butter
+  cream: Cream
+  lavender: Lavender
+  clay: Clay
+  forest: Forest
+  midnight: Midnight
+  sky: Sky
+  peach: Peach
+  rose: Rose
+proof:
+  label: WidgetFlair at a glance
+  items:
+  - title: A growing
+    body: collection
+  - title: Your own
+    body: palette
+  - title: Home & Lock
+    body: Screen designs
+  - title: Offline
+    body: widget use
+offline:
+  title: Looks lovely.
+  second_line: Works anywhere.
+  body: On the morning commute. Above the clouds. Somewhere with no bars. Your widgets
+    are ready whenever your day is.
+  items:
+  - Create, customize, and use widgets offline
+  - Your saved designs and personal content live on your device
+  - No account, no ads, no app analytics
+  note: Purchases and restores connect to Apple. iCloud-only photos may need to download
+    first.
+premium:
+  title: Free to start.
+  second_line: More with Premium.
+  body: Everyday favorites to start. A growing world of designs to make your own.
+  free:
+    title: Your everyday essentials.
+    headline: Everyday favorites.
+    emphasis: Yours for free.
+    items:
+    - Clocks, calendar, notes, little rituals, and more
+    - Every color palette
+    - Preview the full collection for free
+    - Small, medium, and large sizes
+    - Offline use and your own saved library
+  paid:
+    title: A little extra personality.
+    headline: The full collection.
+    emphasis: More ways to make it you.
+    items:
+    - Everything in the free collection
+    - Illustrated clocks, reading shelves, gardens, and playful designs
+    - New Premium designs added while your subscription is active
+    - Saved designs keep working offline and remain editable after Premium ends
+  note: Monthly or yearly subscription. Current prices appear in the app.
+faq_heading:
+  title: The little
+  second_line: details.
+  help: Need a hand?
+  link: We’re here to help.
+closing:
+  title: Make your screen
+  second_line: feel like you.
+  body: A little useful. A little lovely. A little flair.
+templates:
+  studioClock:
+    name: Studio clock
+    description: A timeless face, a fresh palette.
+  digitalClock:
+    name: Soft digital
+    description: The time, beautifully uncomplicated.
+  horizonClock:
+    name: Golden hour
+    description: Your time above a sunlit, paper-cut landscape.
+  windowClock:
+    name: Window hours
+    description: Live time inside a sunlit, illustrated window.
+  worldClock:
+    name: Across time zones
+    description: Stay close, wherever they are.
+  calendar:
+    name: Calendar tile
+    description: Your month at a glance.
+  countdown:
+    name: Something to anticipate
+    description: Keep your next good thing close.
+  travelTicket:
+    name: Next stop
+    description: Your next adventure, on a beautifully personal ticket.
+  note:
+    name: Little note
+    description: Words you want to keep in view.
+  checklist:
+    name: Small victories
+    description: A few priorities. A little more clarity.
+  readingShelf:
+    name: Reading shelf
+    description: A bookmark that keeps your reading progress close.
+  hydration:
+    name: Water ritual
+    description: Small sips. A daily rhythm.
+  gratitudeJar:
+    name: Gratitude jar
+    description: Keep one good little moment each day.
+  pocketGarden:
+    name: Pocket garden
+    description: A small habit. A garden that grows with you.
+  moodBloom:
+    name: Mood bloom
+    description: Give today a color. Keep a week of feelings close.
+  pixelPet:
+    name: Pocket companion
+    description: A small pixel friend that reflects how you feel today.
+  decisionPebble:
+    name: Pick a little adventure
+    description: Your possibilities, with a playful little pick.
+  fortuneCookie:
+    name: A little fortune
+    description: Open a small, kind thought for today.
+  quote:
+    name: Daily perspective
+    description: A quiet thought for every day.
+  photo:
+    name: Photo frame
+    description: A favorite photo, always nearby.
+  paperVoyage:
+    name: Paper voyage
+    description: A painted little escape, with words that travel with you.
+  dayProgress:
+    name: A little more today
+    description: Make room for what matters.
+  yearProgress:
+    name: Year in dots
+    description: See the year take shape.
+  waffleDay:
+    name: Waffle day
+    description: Twenty-four little squares. A delicious view of your day.
