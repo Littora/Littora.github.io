@@ -73,11 +73,10 @@ proof:
     body: offline nutzen
 gallery:
   title: Wenig Platz. So viele Möglichkeiten.
-  body: Ein Lieblingsmoment, dein nächstes Abenteuer, ein kleiner Begleiter. Hier
-    sind ausgewählte Favoriten aus einer Sammlung, die mit neuen Designs und Ideen
-    weiterwächst. Entdecke die ganze Sammlung in der App.
-  status: Ausgewählte Favoriten. Mehr findest du in der App.
-  filter_label: Widget-Sammlung filtern
+  body: Hier siehst du eine Auswahl an WidgetFlair-Designs. Die vollständige Sammlung
+    findest du in der App.
+  status: Ausgewählte Designs werden angezeigt.
+  filter_label: Ausgewählte Widget-Designs filtern
   category_status: "%category% — ausgewählte Vorschauen. Mehr findest du in der App."
   image_alt: "%name% — von WidgetFlair gerendertes Beispieldesign"
   footnote: Beispieldesigns aus der App, auf Englisch mit Beispielaktivitäten und
@@ -85,7 +84,7 @@ gallery:
     auch auf den Sperrbildschirm.
   filters:
   - id: all
-    label: Alle Vorschauen
+    label: Ausgewählte Designs
   - id: clocks
     label: Uhren
   - id: dates
@@ -213,16 +212,14 @@ faq:
     offline. Premium-Käufe und Wiederherstellungen erfolgen über Apples App Store
     und benötigen Internet. Ein nur in iCloud gespeichertes Foto muss möglicherweise
     zuerst geladen werden.
-- question: Was ist kostenlos enthalten?
-  answer: Starte mit Studiouhr, Sanfte Digitaluhr, Kalenderkachel, Kleine Notiz, Kleine
-    Erfolge, Trinkritual, Dankbarkeitsglas, Taschenbegleiter, Tagesgedanke und Heute
-    ein wenig mehr. Alle Farbpaletten und Home-Bildschirm-Größen sind verfügbar. Die
-    gesamte Sammlung lässt sich kostenlos ansehen.
+- question: Kann ich WidgetFlair kostenlos nutzen?
+  answer: Ja. Du kannst WidgetFlair kostenlos und ohne Abonnement nutzen. Mit den
+    kostenlosen Designs kannst du Widgets erstellen, anpassen und hinzufügen. Eine Vorschau
+    aller Designs findest du in der App.
 - question: Was schaltet Premium frei?
-  answer: Erstelle und gestalte jedes Design der Sammlung, darunter illustrierte Uhren,
-    Lesefortschritt, spielerische Entscheidungen, Stimmungsblüten und Gewohnheitsgärten.
-    Neue Premium-Designs während deines aktiven Abonnements sind ebenfalls enthalten.
-    Wir erweitern die Sammlung ohne festen Veröffentlichungsplan.
+  answer: Mit einem aktiven Premium-Abonnement kannst du Widgets aus der gesamten Sammlung
+    erstellen und anpassen. Neue Premium-Designs, die während deines Abonnements
+    hinzukommen, sind ebenfalls enthalten.
 - question: Wie füge ich ein Widget zum Home-Bildschirm hinzu?
   answer: Speichere zuerst dein Design in WidgetFlair. Halte den Home-Bildschirm gedrückt,
     tippe auf Bearbeiten → Widget hinzufügen (oder +) und wähle WidgetFlair. Halte
@@ -237,9 +234,6 @@ faq:
     markieren, einen Fokustimer starten, eine Stimmung speichern, eine Leseseite weiterblättern
     oder ein kleines Abenteuer auswählen. Manche Eingaben, etwa Dankbarkeitsnotizen,
     bearbeitest du in der App. iOS steuert die Aktualisierung.
-- question: Was passiert, wenn ich Premium kündige?
-  answer: Deine gespeicherten Designs bleiben in deiner Sammlung, funktionieren offline
-    und bleiben bearbeitbar. Neue Premium-Designs erfordern ein aktives Premium-Abonnement.
 - question: Welche Geräte und Sprachen werden unterstützt?
   answer: WidgetFlair unterstützt iPhone mit iOS 17 oder neuer. Wähle unter Meine
     Widgets → Einstellungen → App-Sprache Englisch, Deutsch, Französisch, Italienisch,

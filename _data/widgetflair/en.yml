@@ -11,13 +11,12 @@ hero:
   - No account
 gallery:
   title: A small space. So many possibilities.
-  body: A favorite moment, your next adventure, a tiny companion. Here are a few favorites
-    from a collection we’ll keep growing with new designs and ideas. Explore the full
-    collection in the app.
-  status: Selected favorites. Discover more in the app.
+  body: This gallery shows a selection of WidgetFlair designs. Explore the full collection
+    in the app.
+  status: Showing featured designs.
   filters:
   - id: all
-    label: All previews
+    label: Featured designs
   - id: clocks
     label: Clocks
   - id: dates
@@ -32,7 +31,7 @@ gallery:
     label: Inspiration
   - id: progress
     label: Progress
-  filter_label: Filter widget collection
+  filter_label: Filter featured widget designs
   category_status: "%category% — selected previews. Discover more in the app."
   image_alt: "%name% — example design rendered by WidgetFlair"
   footnote: These are example designs from the app, shown in English with sample activity
@@ -60,16 +59,12 @@ faq:
   answer: Yes. Browsing, editing, saving, and using your widgets work offline. Purchasing
     or restoring Premium uses Apple’s App Store and needs an internet connection.
     An iCloud-only photo may also need to download before you can use it offline.
-- question: What’s included for free?
-  answer: Start with Studio clock, Soft digital, Calendar tile, Little note, Small
-    victories, Water ritual, Gratitude jar, Pocket companion, Daily perspective, and
-    A little more today. Every palette and Home Screen size is available, and you
-    can preview the full collection for free.
+- question: Can I use WidgetFlair for free?
+  answer: Yes. WidgetFlair is free to use without a subscription. You can create, customize,
+    and add widgets from the free selection, and preview every design in the app.
 - question: What does Premium unlock?
-  answer: Create and customize every design in the full collection, including illustrated
-    clocks, reading progress, playful choices, mood flowers, habit gardens, and more.
-    Premium also includes new Premium designs added while your subscription is active.
-    We’ll continue expanding the collection; we don’t promise a fixed release schedule.
+  answer: With an active Premium subscription, you can create and customize widgets from the
+    full collection. This includes new Premium designs added during your subscription.
 - question: How do I put a widget on my Home Screen?
   answer: Save your design in WidgetFlair first. Touch and hold your Home Screen,
     tap Edit → Add Widget (or +), and choose WidgetFlair. Then touch and hold the
@@ -84,9 +79,6 @@ faq:
     start a focus timer, record a mood, turn a reading page, or pick a little adventure.
     Some entries, such as writing a gratitude note, are edited inside the app. iOS
     controls widget refresh timing.
-- question: What happens if I stop subscribing to Premium?
-  answer: Your saved designs stay in your library, keep working offline, and remain
-    editable. An active Premium subscription is needed to create new Premium designs.
 - question: Which devices and languages are supported?
   answer: WidgetFlair supports iPhone with iOS 17 or later. Choose English, German,
     French, Italian, Japanese, Korean, or Norwegian Bokmål in My widgets → Settings

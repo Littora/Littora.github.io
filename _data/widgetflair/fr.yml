@@ -72,11 +72,10 @@ proof:
     body: hors ligne
 gallery:
   title: Un petit espace. Tant de possibilités.
-  body: Un instant préféré, votre prochaine aventure, un petit compagnon. Voici une
-    sélection d’une collection qui s’enrichira de nouvelles créations et idées. Découvrez-la
-    en entier dans l’app.
-  status: Une sélection de nos favoris. Découvrez-en plus dans l’app.
-  filter_label: Filtrer la collection de widgets
+  body: Cette galerie présente une sélection de créations WidgetFlair. Découvrez la
+    collection complète dans l’app.
+  status: Aperçu de la sélection.
+  filter_label: Filtrer les créations de la sélection
   category_status: "%category% — sélection d’aperçus. Découvrez-en plus dans l’app."
   image_alt: "%name% — exemple de création réalisé avec WidgetFlair"
   footnote: Exemples de créations de l’app, présentés en anglais avec des activités
@@ -84,7 +83,7 @@ gallery:
     compatibles s’adaptent aussi à l’écran verrouillé.
   filters:
   - id: all
-    label: Tous les aperçus
+    label: La sélection
   - id: clocks
     label: Horloges
   - id: dates
@@ -213,16 +212,14 @@ faq:
     hors ligne. Acheter ou restaurer Premium passe par l’App Store d’Apple et nécessite
     Internet. Une photo uniquement dans iCloud peut aussi devoir être téléchargée
     avant une utilisation hors ligne.
-- question: Qu’est-ce qui est gratuit ?
-  answer: Commencez avec Horloge Studio, Douceur numérique, Calendrier, Petit mot,
-    Petites victoires, Rituel d’eau, Bocal de gratitude, Compagnon de poche, Pensée
-    du jour et Un peu plus aujourd’hui. Toutes les palettes et tailles d’écran d’accueil
-    sont disponibles, et toute la collection peut être prévisualisée gratuitement.
+- question: Puis-je utiliser WidgetFlair gratuitement ?
+  answer: Oui. Vous pouvez utiliser WidgetFlair gratuitement, sans abonnement. Vous pouvez
+    créer, personnaliser et ajouter des widgets à partir d’une sélection de modèles
+    gratuits, et prévisualiser toute la collection dans l’app.
 - question: Que débloque Premium ?
-  answer: Créez et personnalisez tous les modèles, dont les horloges illustrées, le
-    suivi de lecture, les choix ludiques, les fleurs d’humeur et les jardins d’habitudes.
-    Premium inclut aussi les nouvelles créations Premium ajoutées pendant votre abonnement.
-    La collection continuera de s’agrandir, sans calendrier de sortie garanti.
+  answer: Un abonnement Premium actif vous permet de créer et de personnaliser des widgets à
+    partir de tous les modèles de la collection. Il inclut aussi les nouveaux modèles
+    Premium ajoutés pendant votre abonnement.
 - question: Comment ajouter un widget à l’écran d’accueil ?
   answer: Enregistrez d’abord votre création dans WidgetFlair. Maintenez le doigt
     sur l’écran d’accueil, touchez Modifier → Ajouter un widget (ou +), puis choisissez
@@ -238,10 +235,6 @@ faq:
     priorité, valider une habitude, lancer un minuteur de concentration, noter une
     humeur, tourner une page ou choisir une petite aventure. Certaines saisies, comme
     une note de gratitude, se font dans l’app. iOS contrôle la fréquence d’actualisation.
-- question: Que se passe-t-il si j’arrête Premium ?
-  answer: Vos créations restent dans votre bibliothèque, fonctionnent hors ligne et
-    restent modifiables. Un abonnement Premium actif est nécessaire pour créer de
-    nouvelles créations Premium.
 - question: Quels appareils et langues sont pris en charge ?
   answer: WidgetFlair prend en charge l’iPhone sous iOS 17 ou version ultérieure.
     Choisissez l’anglais, l’allemand, le français, l’italien, le japonais, le coréen

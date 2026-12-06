@@ -72,11 +72,10 @@ proof:
     body: uten nett
 gallery:
   title: Liten plass. Så mange muligheter.
-  body: Et favorittøyeblikk, ditt neste eventyr, en liten venn. Her er noen favoritter
-    fra en samling vi fortsetter å utvide med nye design og ideer. Utforsk hele samlingen
-    i appen.
-  status: Utvalgte favoritter. Oppdag mer i appen.
-  filter_label: Filtrer widgetsamlingen
+  body: Dette galleriet viser et utvalg av designene i WidgetFlair. Utforsk hele samlingen i
+    appen.
+  status: Viser utvalgte design.
+  filter_label: Filtrer de utvalgte widgetdesignene
   category_status: "%category% — utvalgte forhåndsvisninger. Oppdag mer i appen."
   image_alt: "%name% — eksempeldesign gjengitt av WidgetFlair"
   footnote: Eksempeldesign fra appen, vist på engelsk med eksempelaktivitet og -innhold.
@@ -84,7 +83,7 @@ gallery:
     også på låst skjerm.
   filters:
   - id: all
-    label: Alle forhåndsvisninger
+    label: Utvalgte design
   - id: clocks
     label: Klokker
   - id: dates
@@ -211,16 +210,13 @@ faq:
   answer: Ja. Du kan utforske, redigere, lagre og bruke widgetene uten nett. Kjøp
     og gjenoppretting av Premium bruker Apples App Store og krever internett. Et bilde
     som bare finnes i iCloud, må kanskje lastes ned før bruk uten nett.
-- question: Hva er inkludert gratis?
-  answer: Start med Studioklokke, Myk digitalklokke, Kalenderflis, Liten lapp, Små
-    seire, Vannritual, Takknemlighetskrukke, Lommevenn, Dagens tanke og Litt mer i
-    dag. Alle paletter og størrelser for Hjem-skjermen er tilgjengelige, og du kan
-    forhåndsvise hele samlingen gratis.
+- question: Kan jeg bruke WidgetFlair gratis?
+  answer: Ja. Du kan bruke WidgetFlair gratis uten abonnement. Du kan lage, tilpasse og
+    legge til widgeter fra et utvalg gratis design, og forhåndsvise hele samlingen i appen.
 - question: Hva låser Premium opp?
-  answer: Lag og tilpass alle design i samlingen, inkludert illustrerte klokker, lesefremdrift,
-    lekne valg, humørblomster og vanehager. Premium inkluderer også nye Premium-design
-    som legges til mens abonnementet er aktivt. Vi utvider samlingen uten å love en
-    fast utgivelsesplan.
+  answer: Med et aktivt Premium-abonnement kan du lage og tilpasse widgeter med alle
+    designene i samlingen. Nye Premium-design som legges til mens du abonnerer, er også
+    inkludert.
 - question: Hvordan legger jeg en widget på Hjem-skjermen?
   answer: Lagre først designet i WidgetFlair. Trykk og hold på Hjem-skjermen, trykk
     Rediger → Legg til widget (eller +), og velg WidgetFlair. Trykk og hold på den
@@ -235,9 +231,6 @@ faq:
     en vane, starte en fokustidtaker, registrere humør, bla en leseside eller velge
     et lite eventyr. Noen oppføringer, som takknemlighetsnotater, redigeres i appen.
     iOS bestemmer når widgetene oppdateres.
-- question: Hva skjer hvis jeg avslutter Premium?
-  answer: Lagrede design blir i biblioteket, virker uten nett og kan fortsatt redigeres.
-    Du trenger et aktivt Premium-abonnement for å lage nye Premium-design.
 - question: Hvilke enheter og språk støttes?
   answer: WidgetFlair støtter iPhone med iOS 17 eller nyere. Velg engelsk, tysk, fransk,
     italiensk, japansk, koreansk eller norsk bokmål i Mine widgeter → Innstillinger
