@@ -101,78 +101,54 @@ gallery:
   - id: progress
     label: Progressi
 templates:
+  worldSakura:
+    description: Un piccolo mondo curato nei dettagli, abbinato alla tua serie quotidiana di abitudini.
+    name: Il rifugio dei ciliegi
   studioClock:
-    name: Orologio Studio
-    description: Un quadrante senza tempo, una palette fresca.
-  digitalClock:
-    name: Digitale delicato
-    description: L’ora, con splendida semplicità.
-  horizonClock:
-    name: Ora dorata
-    description: La tua ora sopra un paesaggio di carta baciato dal sole.
-  windowClock:
-    name: Ore alla finestra
-    description: L’ora in una finestra illustrata e soleggiata.
-  worldClock:
-    name: Tra i fusi orari
-    description: Resta vicino a chi ami, ovunque sia.
+    description: Un quadrante senza tempo, colori nuovi.
+    name: Orologio studio
+  petFox:
+    description: Un compagno che cresce ogni giorno in cui coltivi la tua abitudine.
+    name: Fern la volpe
+  lifeWeeks:
+    description: Un ritratto del tuo tempo, basato sulla durata della vita che scegli.
+    name: La vita in settimane
+  lifeDashboard:
+    description: I tuoi dati quotidiani, presentati con cura. Registrali in privato, anche offline.
+    name: Life OS
+  cloudClock:
+    description: Una soffice nuvola d’argilla e un bellissimo orologio a grandi cifre.
+    name: Tra le nuvole
+  galleryBauhaus:
+    description: Una mostra a rotazione di opere procedurali originali, interamente offline.
+    name: Forma e funzione
+  knowledgeTerrarium:
+    description: Pianta un po’ di sapere per ogni libro, idea o sessione di studio che registri.
+    name: Il terrario delle idee
   calendar:
-    name: Calendario
     description: Il tuo mese a colpo d’occhio.
-  countdown:
-    name: Qualcosa da aspettare
-    description: Tieni vicino il tuo prossimo bel momento.
-  travelTicket:
-    name: Prossima fermata
-    description: La tua prossima avventura su un biglietto tutto tuo.
-  note:
-    name: Piccola nota
-    description: Le parole che vuoi tenere in vista.
-  checklist:
-    name: Piccole vittorie
-    description: Qualche priorità. Un po’ più di chiarezza.
-  readingShelf:
-    name: Scaffale di lettura
-    description: Un segnalibro per seguire i tuoi progressi.
+    name: Calendario
   hydration:
-    name: Rituale dell’acqua
     description: Piccoli sorsi. Un ritmo quotidiano.
-  gratitudeJar:
-    name: Barattolo della gratitudine
-    description: Conserva ogni giorno un piccolo momento felice.
-  pocketGarden:
-    name: Giardino tascabile
-    description: Una piccola abitudine. Un giardino che cresce con te.
-  moodBloom:
-    name: Fiore dell’umore
-    description: Dai un colore a oggi. Tieni vicina una settimana di emozioni.
-  pixelPet:
-    name: Compagno tascabile
-    description: Un piccolo amico in pixel che rispecchia il tuo umore di oggi.
-  decisionPebble:
-    name: Una piccola avventura
-    description: Le tue possibilità, con una scelta giocosa.
-  fortuneCookie:
-    name: Un piccolo messaggio di fortuna
-    description: Apri un piccolo pensiero gentile per oggi.
+    name: Rituale dell’acqua
+  readingShelf:
+    description: Un segnalibro per tenere vicino il tuo progresso.
+    name: Scaffale di lettura
+  keepsakeDays:
+    description: Un piccolo ricordo inciso per i giorni trascorsi dall’inizio.
+    name: Giorni preziosi
+  moodSky:
+    description: Disegna le tue emozioni in un piccolo cielo, giorno dopo giorno.
+    name: Meteo interiore
   quote:
+    description: Un pensiero tranquillo ogni giorno.
     name: Pensiero del giorno
-    description: Un pensiero tranquillo per ogni giorno.
-  photo:
-    name: Cornice fotografica
-    description: Una foto del cuore, sempre vicina.
-  paperVoyage:
-    name: Viaggio di carta
-    description: Una piccola fuga dipinta, con parole che viaggiano con te.
   dayProgress:
-    name: Un po’ di più oggi
     description: Fai spazio a ciò che conta.
-  yearProgress:
-    name: L’anno in punti
-    description: Guarda l’anno prendere forma.
-  waffleDay:
-    name: Giornata waffle
-    description: Ventiquattro quadratini. Una vista golosa della tua giornata.
+    name: Un po’ di più oggi
+  photo:
+    description: Una foto del cuore, sempre vicina.
+    name: Cornice fotografica
 offline:
   title: Belli da vedere.
   second_line: Pronti ovunque.

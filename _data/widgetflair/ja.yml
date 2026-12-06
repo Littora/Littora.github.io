@@ -95,78 +95,54 @@ gallery:
   - id: progress
     label: 進み具合
 templates:
+  worldSakura:
+    description: 丁寧に描かれた小さな世界を、毎日の習慣の継続とともに。
+    name: 桜の隠れ家
   studioClock:
+    description: 変わらない文字盤、新しい色合い。
     name: スタジオ時計
-    description: 飽きのこない文字盤に、新鮮な彩りを。
-  digitalClock:
-    name: やさしいデジタル時計
-    description: 時刻を、美しくシンプルに。
-  horizonClock:
-    name: ゴールデンアワー
-    description: 陽だまりの切り絵の風景に、あなたの時間を。
-  windowClock:
-    name: 窓辺の時間
-    description: 光が差し込むイラストの窓に、今の時刻を。
-  worldClock:
-    name: 時差を越えて
-    description: 離れていても、大切な人を近くに。
+  petFox:
+    description: 習慣を続けるたびに、少しずつ育つ仲間です。
+    name: キツネのファーン
+  lifeWeeks:
+    description: 自分で選んだ寿命を目安に、人生の時間を描きます。
+    name: 週で見る人生
+  lifeDashboard:
+    description: 毎日の記録を美しく。オフラインで、自分だけの記録を残せます。
+    name: Life OS
+  cloudClock:
+    description: やわらかな粘土の雲と、大きく美しい時計。
+    name: 雲の上の時間
+  galleryBauhaus:
+    description: 独自の描画アルゴリズムによる作品を、完全オフラインで日替わり展示。
+    name: かたちと機能
+  knowledgeTerrarium:
+    description: 本やアイデア、学びの時間を記録するたびに、知識の芽を育てます。
+    name: アイデアのテラリウム
   calendar:
-    name: カレンダータイル
     description: 今月をひと目で。
-  countdown:
-    name: 楽しみな日まで
-    description: 次のうれしい予定を、いつも近くに。
-  travelTicket:
-    name: 次の行き先
-    description: 次の冒険を、自分だけのチケットに。
-  note:
-    name: 小さなメモ
-    description: 目に留めておきたい言葉を。
-  checklist:
-    name: 小さな達成
-    description: いくつかの優先事項で、少しすっきり。
-  readingShelf:
-    name: 読書の棚
-    description: 読書の進み具合を、しおりのように。
+    name: カレンダータイル
   hydration:
+    description: ひと口ずつ。毎日のリズム。
     name: 水分補給
-    description: ひと口ずつ、毎日のリズムに。
-  gratitudeJar:
-    name: 感謝の瓶
-    description: 毎日ひとつ、小さなよかったことを。
-  pocketGarden:
-    name: ポケットの庭
-    description: 小さな習慣と、一緒に育つ庭。
-  moodBloom:
-    name: 気分の花
-    description: 今日に色を。1週間の気持ちをそばに。
-  pixelPet:
-    name: ポケットの仲間
-    description: 今日の気分を映す、小さなピクセルの友達。
-  decisionPebble:
-    name: 小さな冒険を選ぶ
-    description: あなたの選択肢に、遊び心を少し。
-  fortuneCookie:
-    name: 小さなおみくじ
-    description: 今日のための、やさしいひとことを開こう。
+  readingShelf:
+    description: 読書の進み具合を、いつもそばに。
+    name: 読書の棚
+  keepsakeDays:
+    description: はじまりの日からの時間を刻む、小さな記念品。
+    name: たからものの日々
+  moodSky:
+    description: 今日の気持ちを、小さな空模様に描いて。
+    name: 心の空模様
   quote:
-    name: 今日のひとこと
-    description: 毎日に、静かなひとことを。
-  photo:
-    name: フォトフレーム
-    description: お気に入りの写真を、いつもそばに。
-  paperVoyage:
-    name: 紙の旅
-    description: 描かれた小さな旅と、寄り添う言葉。
+    description: 毎日に、静かなひと言を。
+    name: 今日のことば
   dayProgress:
-    name: 今日をもう少し
-    description: 大切なことのために、余白を。
-  yearProgress:
-    name: 点で見る1年
-    description: 1年が形になるのを眺めよう。
-  waffleDay:
-    name: ワッフルの1日
-    description: 24個の小さなマスで、1日をおいしく眺めよう。
+    description: 大切なことのために時間を。
+    name: 今日の進み具合
+  photo:
+    description: お気に入りの写真を、いつもそばに。
+    name: フォトフレーム
 offline:
   title: 見た目も素敵に。
   second_line: どこでも一緒に。

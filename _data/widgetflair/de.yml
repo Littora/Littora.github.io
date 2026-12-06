@@ -101,78 +101,54 @@ gallery:
   - id: progress
     label: Fortschritt
 templates:
+  worldSakura:
+    description: Eine liebevoll gestaltete Miniaturwelt, verbunden mit deiner täglichen Gewohnheitsserie.
+    name: Kirschblütenoase
   studioClock:
+    description: Zeitloses Zifferblatt, frische Farben.
     name: Studiouhr
-    description: Ein zeitloses Zifferblatt, eine frische Farbpalette.
-  digitalClock:
-    name: Sanfte Digitaluhr
-    description: Die Uhrzeit, schön unkompliziert.
-  horizonClock:
-    name: Goldene Stunde
-    description: Deine Zeit über einer sonnigen Scherenschnittlandschaft.
-  windowClock:
-    name: Fensterstunden
-    description: Die aktuelle Zeit in einem sonnigen, illustrierten Fenster.
-  worldClock:
-    name: Über Zeitzonen hinweg
-    description: Bleib deinen Lieben nah, wo immer sie sind.
+  petFox:
+    description: Ein Begleiter, der mit jedem Tag wächst, an dem du deine Gewohnheit pflegst.
+    name: Fern, der Fuchs
+  lifeWeeks:
+    description: Ein persönliches Zeitporträt, gemessen an der von dir gewählten Lebensspanne.
+    name: Das Leben in Wochen
+  lifeDashboard:
+    description: Deine täglichen Werte, schön gestaltet. Trage sie privat und offline ein.
+    name: Life OS
+  cloudClock:
+    description: Eine weiche Tonwolke und eine wunderschön große Uhr.
+    name: Wolke sieben
+  galleryBauhaus:
+    description: Eine wechselnde Ausstellung algorithmisch gestalteter Originalkunst, vollständig offline.
+    name: Form und Funktion
+  knowledgeTerrarium:
+    description: Pflanze Wissen für jedes Buch, jede Idee oder jede Lerneinheit, die du festhältst.
+    name: Ideenterrarium
   calendar:
-    name: Kalenderkachel
     description: Dein Monat auf einen Blick.
-  countdown:
-    name: Vorfreude
-    description: Behalte das nächste schöne Ereignis im Blick.
-  travelTicket:
-    name: Nächster Halt
-    description: Dein nächstes Abenteuer auf einem ganz persönlichen Ticket.
-  note:
-    name: Kleine Notiz
-    description: Worte, die du im Blick behalten möchtest.
-  checklist:
-    name: Kleine Erfolge
-    description: Ein paar Prioritäten. Etwas mehr Klarheit.
-  readingShelf:
-    name: Leseregal
-    description: Ein Lesezeichen für deinen Lesefortschritt.
+    name: Kalenderkachel
   hydration:
-    name: Trinkritual
     description: Kleine Schlucke. Ein täglicher Rhythmus.
-  gratitudeJar:
-    name: Dankbarkeitsglas
-    description: Bewahre jeden Tag einen kleinen schönen Moment.
-  pocketGarden:
-    name: Taschengarten
-    description: Eine kleine Gewohnheit. Ein Garten, der mit dir wächst.
-  moodBloom:
-    name: Stimmungsblüte
-    description: Gib dem Tag eine Farbe. Behalte eine Woche voller Gefühle bei dir.
-  pixelPet:
-    name: Taschenbegleiter
-    description: Ein kleiner Pixelfreund, der deine heutige Stimmung widerspiegelt.
-  decisionPebble:
-    name: Ein kleines Abenteuer
-    description: Deine Möglichkeiten, mit einer spielerischen Auswahl.
-  fortuneCookie:
-    name: Ein kleiner Glückskeks
-    description: Entdecke einen kleinen, freundlichen Gedanken für heute.
+    name: Wasserritual
+  readingShelf:
+    description: Ein Lesezeichen, das deinen Lesefortschritt festhält.
+    name: Leseregal
+  keepsakeDays:
+    description: Ein graviertes Andenken an die Tage seit eurem Anfang.
+    name: Kostbare Tage
+  moodSky:
+    description: Zeichne deine Gefühle als kleinen Himmel, Tag für Tag.
+    name: Inneres Wetter
   quote:
-    name: Tagesgedanke
     description: Ein stiller Gedanke für jeden Tag.
-  photo:
-    name: Fotorahmen
-    description: Ein Lieblingsfoto, immer in deiner Nähe.
-  paperVoyage:
-    name: Papierreise
-    description: Eine kleine gemalte Auszeit, mit Worten, die dich begleiten.
+    name: Täglicher Gedanke
   dayProgress:
-    name: Heute ein wenig mehr
-    description: Mach Platz für das, was zählt.
-  yearProgress:
-    name: Jahr in Punkten
-    description: Sieh zu, wie das Jahr Gestalt annimmt.
-  waffleDay:
-    name: Waffeltag
-    description: Vierundzwanzig kleine Quadrate. Ein köstlicher Blick auf deinen Tag.
+    description: Raum für das Wesentliche.
+    name: Heute ein Stück weiter
+  photo:
+    description: Ein Lieblingsfoto, immer in deiner Nähe.
+    name: Fotorahmen
 offline:
   title: Sieht schön aus.
   second_line: Funktioniert überall.

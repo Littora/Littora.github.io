@@ -100,78 +100,54 @@ gallery:
   - id: progress
     label: Fremdrift
 templates:
+  worldSakura:
+    description: En nøye utformet miniatyrverden, sammen med din daglige vanerekke.
+    name: Et fristed blant kirsebærblomster
   studioClock:
+    description: En tidløs urskive, friske farger.
     name: Studioklokke
-    description: En tidløs urskive, en frisk palett.
-  digitalClock:
-    name: Myk digitalklokke
-    description: Klokken, vakkert og enkelt.
-  horizonClock:
-    name: Den gylne timen
-    description: Tiden din over et solfylt landskap i papirklipp.
-  windowClock:
-    name: Vindustimer
-    description: Klokken i et solfylt, illustrert vindu.
-  worldClock:
-    name: På tvers av tidssoner
-    description: Hold dine nær, uansett hvor de er.
+  petFox:
+    description: En følgesvenn som vokser hver dag du holder på vanen din.
+    name: Reven Fern
+  lifeWeeks:
+    description: Et personlig tidsportrett, målt mot livslengden du velger.
+    name: Livet i uker
+  lifeDashboard:
+    description: Dine daglige tall, vakkert satt sammen. Registrer dem privat uten nett.
+    name: Life OS
+  cloudClock:
+    description: En myk leirsky og en vakker klokke med store tall.
+    name: På en sky
+  galleryBauhaus:
+    description: En skiftende utstilling av original, algoritmisk kunst, helt uten nett.
+    name: Form og funksjon
+  knowledgeTerrarium:
+    description: Plant litt kunnskap for hver bok, idé eller læringsøkt du registrerer.
+    name: Idéterrarium
   calendar:
-    name: Kalenderflis
     description: Måneden din med et blikk.
-  countdown:
-    name: Noe å glede seg til
-    description: Hold det neste fine øyeblikket nært.
-  travelTicket:
-    name: Neste stopp
-    description: Ditt neste eventyr på en helt personlig billett.
-  note:
-    name: Liten lapp
-    description: Ord du vil ha i sikte.
-  checklist:
-    name: Små seire
-    description: Noen prioriteringer. Litt mer klarhet.
-  readingShelf:
-    name: Bokhylle
-    description: Et bokmerke som holder lesefremdriften nær.
+    name: Kalenderflis
   hydration:
-    name: Vannritual
     description: Små slurker. En daglig rytme.
-  gratitudeJar:
-    name: Takknemlighetskrukke
-    description: Ta vare på et lite, godt øyeblikk hver dag.
-  pocketGarden:
-    name: Lommehage
-    description: En liten vane. En hage som vokser med deg.
-  moodBloom:
-    name: Humørblomst
-    description: Gi dagen en farge. Hold en uke med følelser nær.
-  pixelPet:
-    name: Lommevenn
-    description: En liten pikselvenn som speiler humøret ditt i dag.
-  decisionPebble:
-    name: Et lite eventyr
-    description: Dine muligheter, med et lekent lite valg.
-  fortuneCookie:
-    name: En liten lykkekake
-    description: Åpne en liten, vennlig tanke for dagen.
+    name: Vannritual
+  readingShelf:
+    description: Et bokmerke som holder lesefremgangen nær.
+    name: Lesehyllen
+  keepsakeDays:
+    description: Et lite inngravert minne om dagene siden det begynte.
+    name: Dager å verdsette
+  moodSky:
+    description: Tegn følelsene dine som en liten himmel, én dag om gangen.
+    name: Indre vær
   quote:
-    name: Dagens tanke
     description: En rolig tanke for hver dag.
-  photo:
-    name: Fotoramme
-    description: Et favorittbilde, alltid i nærheten.
-  paperVoyage:
-    name: Papirreise
-    description: En liten malt utflukt, med ord som følger deg.
+    name: Dagens tanke
   dayProgress:
-    name: Litt mer i dag
     description: Gi plass til det som betyr noe.
-  yearProgress:
-    name: Året i prikker
-    description: Se året ta form.
-  waffleDay:
-    name: Vaffeldag
-    description: Tjuefire små ruter. En smakfull oversikt over dagen.
+    name: Litt mer i dag
+  photo:
+    description: Et favorittbilde, alltid i nærheten.
+    name: Fotoramme
 offline:
   title: Ser nydelig ut.
   second_line: Virker overalt.

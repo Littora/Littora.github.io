@@ -1,0 +1,30 @@
+# Each palette corresponds to one frame of the localized Studio clock preview.
+palettes:
+  - {id: butter, color: "#ffe5a6"}
+  - {id: cream, color: "#f7f0de"}
+  - {id: lavender, color: "#e3defa"}
+  - {id: clay, color: "#f5b096"}
+  - {id: forest, color: "#26453b"}
+  - {id: midnight, color: "#1f2b45"}
+  - {id: sky, color: "#dbedfa"}
+  - {id: peach, color: "#ffe0c4"}
+  - {id: rose, color: "#fae0e8"}
+water: {initial: 3, goal: 8}
+# Selected native iOS designs for the website gallery.
+templates:
+  - {id: worldSakura, category: playful, premium: true}
+  - {id: studioClock, category: clocks, premium: false}
+  - {id: petFox, category: playful, premium: false}
+  - {id: lifeWeeks, category: progress, premium: false}
+  - {id: lifeDashboard, category: productivity, premium: true}
+  - {id: cloudClock, category: clocks, premium: true}
+  - {id: galleryBauhaus, category: inspiration, premium: true}
+  - {id: knowledgeTerrarium, category: productivity, premium: true}
+  - {id: calendar, category: dates, premium: false}
+  - {id: hydration, category: wellbeing, premium: false}
+  - {id: readingShelf, category: productivity, premium: true}
+  - {id: keepsakeDays, category: dates, premium: true}
+  - {id: moodSky, category: wellbeing, premium: true}
+  - {id: quote, category: inspiration, premium: false}
+  - {id: dayProgress, category: progress, premium: false}
+  - {id: photo, category: inspiration, premium: true}

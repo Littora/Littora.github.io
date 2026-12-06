@@ -1,0 +1,12 @@
+{% assign preview_asset = include.root | append: 'hero/' | append: wf_locale | append: '/' | append: include.kind | append: '.webp' | relative_url %}
+<div class="wf-widget wf-widget--{{ include.kind }}"{% if include.interactive %} data-wf-water data-wf-water-count="{{ showcase.water.initial }}" data-wf-water-initial="{{ showcase.water.initial }}" data-wf-water-goal="{{ showcase.water.goal }}" data-wf-goal-caption="{{ wf_copy.preview.water_goal | escape }}" role="group" aria-label="{{ wf_copy.preview.water_label | escape }}"{% else %} role="img" aria-label="{{ include.label | escape }}"{% endif %}>
+  {% if include.frames %}
+    <div class="wf-widget__frames" style="--wf-preview: url('{{ preview_asset }}'); --wf-frames: {{ include.frames }}" aria-hidden="true"></div>
+  {% else %}
+    <img src="{{ preview_asset }}" alt="" width="{{ include.width }}" height="510">
+  {% endif %}
+  {% if include.interactive %}
+    <span class="wf-sr-only" data-wf-water-caption>{{ wf_copy.preview.water_message | replace: '%count%', showcase.water.initial }}</span>
+    <button type="button" class="wf-water-action" data-wf-water-add aria-label="{{ wf_copy.preview.water_add | escape }}"></button>
+  {% endif %}
+</div>
