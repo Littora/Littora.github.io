@@ -8,6 +8,23 @@ permalink: /apps/widgetflair/whats-new/
 ---
 
 # What’s New
+
+## Version 1.1.0 — A little more flair
+
+**More to explore. Smoother to use.**
+
+Discover new widgets, take a closer look with widget previews and enjoy a refreshed app experience.
+
+### What’s improved in 1.1.0
+
+- **More widgets to choose from.** Discover new widgets to make your iPhone feel more like you.
+- **Take a closer look.** New widget previews help you see how your widgets look.
+- **Feel more at home.** Discover a redesigned home screen in the app, along with other design refinements.
+- **Your widgets, refined.** We've improved existing widgets for a smoother everyday experience.
+- **A little more peace of mind.** Bug fixes help make everyday use more reliable.
+
+Keep making every day your own.
+
 ## Version 1.0.0 — Introducing WidgetFlair
 
 **A little flair. Every day.**

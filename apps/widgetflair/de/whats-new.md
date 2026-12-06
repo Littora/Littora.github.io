@@ -8,6 +8,23 @@ widgetflair_subpage: "whats-new"
 ---
 
 # Neuigkeiten
+
+## Version 1.1.0 — Ein bisschen mehr Stil
+
+**Mehr zu entdecken. Angenehmer zu nutzen.**
+
+Entdecke neue Widgets, sieh sie dir in der Vorschau genauer an und erlebe die App im frischen Look.
+
+### Verbesserungen in Version 1.1.0
+
+- **Mehr Widgets zur Auswahl.** Entdecke neue Widgets, mit denen dein iPhone noch besser zu dir passt.
+- **Schau genauer hin.** Neue Widget-Vorschauen zeigen dir, wie deine Widgets aussehen.
+- **Fühl dich noch mehr zu Hause.** Entdecke die neu gestaltete Startseite der App und weitere Designverbesserungen.
+- **Deine Widgets, verfeinert.** Wir haben bestehende Widgets für eine flüssigere Nutzung im Alltag überarbeitet.
+- **Ein bisschen mehr Gelassenheit.** Fehlerbehebungen tragen zu einer zuverlässigeren Nutzung im Alltag bei.
+
+Gestalte auch weiterhin jeden Tag auf deine Art.
+
 ## Version 1.0.0 — Das ist WidgetFlair
 
 **Ein wenig Flair. Jeden Tag.**
