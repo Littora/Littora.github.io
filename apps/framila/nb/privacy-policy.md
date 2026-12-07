@@ -8,79 +8,76 @@ image: {"path": "/assets/framila/framila-social.png", "width": 1200, "height": 6
 app_subpage: "privacy-policy"
 ---
 
-{% include app-i18n/locale.html %}
+# Personvernerklæring for Framila
 
-# Framila Retningslinjer for personvern
+Gjelder fra 2026-12-10
 
-Framila er en iOS-app for å ramme inn bilder og legge til historier, datoer og håndskrift til personlige kunstverk. I denne personvernerklæringen refererer "**vi**", "**oss**" og "**vår**" til operatøren av Framila. Denne policyen forklarer hvordan informasjon håndteres når du bruker appen eller kontakter oss. Vi vil varsle før vesentlige endringer i informasjonshåndtering der det er påkrevd ved lov.
+Denne erklæringen beskriver hvordan Framila (**Appen**), funksjonene for lokal utforming og tilhørende brukerstøtte (**Tjenesten**) behandler opplysninger.
 
-## 1) Personvernhøydepunkter
+YOUGEN NAN driver Framila og er behandlingsansvarlig.
 
-- **Ingen konto kreves.** Du trenger ikke oppgi navn, telefonnummer eller e-postadresse for å bruke appen.
-- **Lokal behandling og lagring.** Bilder, historier og håndskrift behandles på enheten din. Appen laster ikke opp kunstverkene dine til oss eller bruker eksterne bildebehandlingstjenester.
-- **Ingen annonsering eller sporing.** Appen har ingen SDK-er for annonsering eller tredjepartsanalyse. Vi selger ikke personlig informasjon eller deler den for målrettet annonsering.
-- **Lagre og dele er ditt valg.** Innhold forlater appen når du velger en systemeksport- eller delingshandling, eller gjennom enhetens sikkerhetskopieringsinnstillinger.
-- **Apple håndterer kjøp.** Apple behandler betalinger og abonnementsverifisering. Disse tjenestene kan kreve en internettforbindelse.
+Personvernkontakt [littoraart@gmail.com](mailto:littoraart@gmail.com)
 
-## 2) Informasjon Framila håndtak
+## 1. Opplysninger og formål
 
-### A) Informasjon lagret på enheten din
+### Innhold på enheten
 
-Appen lagrer importerte fotokopier, kunstverkinnstillinger, titler, navn, datoetiketter, historier, steder, håndskrift, tidsstempler og favorittstatus i det lokale biblioteket. Den lagrer også preferanser som språk, utseende og onboarding-status.
+Framila fungerer uten en appkonto. Kopier av valgte bilder, verkstitler, bildetekster, datoer, historier, steder du skriver inn, håndskrevne tegninger, ramme- og layoutvalg, favoritter og opprettelses- og endringsdatoer behandles og lagres på enheten for å lage og administrere verkene dine. Appen lagrer også innstillinger for språk, utseende og introduksjon.
 
-Framila tilbyr ikke sitt eget skysynkronisering eller nettbaserte kunstbibliotek. iOS-sikkerhetskopier kan inkludere appdata i henhold til innstillingene dine.
+Appen sender ikke verkene til oss og har ikke et nettskybibliotek driftet av utvikleren. Den har ingen reklame, sporing eller innebygd bruksanalyse. Et sted i en historie er tekst du skriver; Appen henter ikke enhetens posisjon. Den ber ikke om tilgang til kamera, mikrofon eller kontakter.
 
-### B) Bilder, tillatelser og deling
+### Bilder, eksport og deling
 
-Systembildevelgeren gir appen tilgang til bildene du velger. Lagring av en eksport til Bilder krever tillatelse for å legge til bilder. Du kan endre tillatelser i iOS-innstillinger og bruke systemdeling i stedet for å lagre i Bilder.
+Systemets bildevelger gir bare Appen bildene du velger. Appen lager lokale kopier uten å endre originalene. Bilder som bare finnes i systemets bildesky, må først være tilgjengelige på enheten; nedlasting kan kreve forbindelse til enhetsplattformen.
 
-Stedsnavn legges inn av deg; appen ber ikke om enhetsposisjonstilgang. Bilder lagret kun i iCloud må lastes ned før de kan brukes offline. Eksporterte filer og destinasjoner er underlagt dine valg og destinasjonens personvernpraksis.
+Verk gjengis lokalt som bilder, PDF-er eller lydløse videoer som snur verket, med midlertidige eksportfiler. En eksport kan inneholde bilder, navn, datoer, historie, sted og håndskrift, inkludert baksiden. Kontroller begge sider før deling. Lagring av bilder eller videoer i bildebiblioteket krever tillatelse bare til å legge til; deling eller lagring i Filer bruker systemets delingsmeny og målet du velger.
 
-### C) Teknisk informasjon
+### Kjøp og plattformtjenester
 
-Appen sender ikke kunstverk eller bruksanalyse til oss. Apple kan behandle kjøps-, enhets- eller diagnoseinformasjon i henhold til sine egne retningslinjer og innstillingene dine. Når du åpner en ekstern lenke, sender nettleseren din standard nettverksinformasjon til det nettstedet, hvis personvernpraksis gjelder.
+Enhetens appbutikk behandler betalingen. Appen leser bekreftede transaksjons- og tilgangsopplysninger på enheten for å aktivere, gjenopprette og oppdatere Premium-tilgang. Vi mottar ikke fullstendige betalingskortopplysninger. Kjøp, gjenoppretting og oppdaterte priser krever forbindelse til appbutikken. Systemdiagnostikk og butikkrapporter reguleres av plattformens innstillinger og personvernvilkår.
 
-### D) Kjøp og støtte
+### Henvendelser til brukerstøtte
 
-Appen bruker Apples StoreKit til å lese abonnementsinformasjon, inkludert produktidentifikatorer, transaksjonsstatus og utløpsinformasjon, på enheten din. Vi mottar ikke dine fullstendige betalingskortopplysninger.
+Hvis du kontakter oss på e-post eller gjennom en ekstern støttekanal du velger, mottar vi kontakt- eller kontoopplysninger, meldinger, vedlegg og andre opplysninger du gir. Vi bruker dem til å svare, løse problemer og behandle aktuelle lovbestemte forespørsler. Det er frivillig å kontakte oss. Uten opplysningene som er nødvendige for å forstå henvendelsen, kan vi være ute av stand til å løse den. Ta bare med det som er nødvendig.
 
-Hvis du kontakter oss, mottar vi din e-postadresse, melding, vedlegg og annen informasjon du velger å oppgi. Vennligst inkluder kun informasjon som er nødvendig for forespørselen din.
+## 2. Mottakere og behandlingssteder
 
-## 3) Hvordan vi bruker informasjon
+Delingsmålene du velger, og enhetsplattformen behandler eksporterte filer, bildenedlastinger, kjøp og eventuelle sikkerhetskopier etter sine egne vilkår og dine innstillinger. E-posttjenesten vår og en ekstern støtteplattform du velger, formidler og lagrer korrespondanse. Når du åpner en nettlenke, kobles nettleseren til målnettstedet, som har sine egne personvernrutiner.
 
-Informasjon på enheten brukes til å lage, redigere, organisere og eksportere kunstverk, huske preferanser og aktivere abonnementsfunksjoner.
+Lokalt verksinnhold behandles på enheten din. Henvendelser til brukerstøtte og uavhengig brukte plattformtjenester kan behandles i land der operatøren eller tjenesten driver virksomhet. For internasjonale overføringer vi har ansvar for, bruker vi vernetiltakene gjeldende lov krever.
 
-Informasjon du sender oss brukes til å svare på forespørselen din, løse problemer, føre nødvendige journaler og oppfylle juridiske forpliktelser. Der det er aktuelt, er vi avhengige av å utføre avtalen vår med deg, våre legitime interesser i å gi støtte og løse tvister, eller overholdelse av lov. Vi innhenter samtykke der det er nødvendig og bruker ikke støttemeldinger for annonsering.
+Opplysninger kan også utleveres når loven krever det, eller når det er lovlig og nødvendig for å beskytte Tjenesten, håndtere ulovlig aktivitet eller fastsette, gjøre gjeldende eller forsvare rettskrav. Gjeldende personvernregler gjelder fortsatt.
 
-## 4) Når informasjon deles
+## 3. Lagring og sletting
 
-- **Din kunst:** appen sender den ikke til oss. Du kontrollerer eksport og deling; Apple-sikkerhetskopier avhenger av innstillingene dine.
-- **Apple:** kjøp, systemsikkerhetskopiering og bildetjenester håndteres under [Apples personvernerklæring](https://www.apple.com/legal/privacy/).
-- **Støtteleverandører:** e-postleverandøren vår behandler støttemeldinger for å levere og lagre korrespondanse.
-- **Juridiske avsløringer:** informasjon som holdes av oss kan avsløres når det er rimelig nødvendig for å overholde loven eller beskytte juridiske rettigheter og sikkerhet.
+Lagrede verk blir i det lokale biblioteket til du sletter postene eller Appens data, innenfor enhetens lagringsplass og Appens bibliotekgrenser. Utløpt abonnement sletter ikke lagrede verk.
 
-## 5) Oppbevaring og sletting
+Når et verk slettes, fjernes posten fra biblioteket, og sletting av tilhørende importerte bildekopier og håndskriftfil settes i gang. Originalbilder, eksporterte eller delte filer og separate sikkerhetskopier slettes ikke. Avlasting av Appen kan beholde data. Appen tilbyr ikke driftet sikkerhetskopi, skysynkronisering eller fjernoppretting av det redigerbare biblioteket.
 
-Lokalt kunstverk beholdes til du sletter det i appen, sletter appen eller dens data, eller enheten fjerner dataene. Nedlasting av appen kan beholde dataene. Sletting av et kunstverk sletter ikke originalbildet, eksporterte kopier eller separate sikkerhetskopier; administrere disse gjennom det aktuelle systemet eller tjenesten.
+Vi beholder henvendelser bare så lenge det med rimelighet er nødvendig for behandling, oppfølging, tvisteløsning eller lovpålagte krav. Appbutikken oppbevarer kjøpsdokumentasjon etter egne regler og lovkrav.
 
-Vi oppbevarer supportkorrespondanse bare så lenge det er rimelig nødvendig for å håndtere forespørselen, følge opp, løse tvister eller oppfylle juridiske krav. Apple beholder kjøpsdata under sine egne retningslinjer og juridiske forpliktelser.
+## 4. Valg og lovbestemte rettigheter
 
-Vi kan ikke få ekstern tilgang til ditt lokale kunstverk; du administrerer det direkte i appen.
+Rediger eller slett lagrede verk i **Collection** (Samling). Administrer originalbilder, eksporterte filer og sikkerhetskopier separat med de relevante systemfunksjonene. Tillatelsen til å legge til i bildebiblioteket kan styres i enhetsinnstillingene; å trekke den tilbake fjerner ikke allerede lagrede filer. Enhetens appadministrasjon avgjør om fjerning av Appen også fjerner dataene.
 
-Avhengig av gjeldende lov, kan du be om tilgang, retting, sletting eller portabilitet av informasjon vi har, begrense eller protestere mot behandling, trekke tilbake samtykke eller klage til din lokale personvernmyndighet. Kontakt oss ved å bruke adressen nedenfor. Tilbaketrekking påvirker ikke tidligere lovlig behandling. For Apple sine poster, kontakt Apple.
+Bruk butikkontoen som ble brukt til å kjøpe Premium, for å administrere eller si opp abonnementer. Vi kan ikke fjernåpne eller redigere det lokale verkbiblioteket ditt.
 
-## 6) Internasjonal behandling og sikkerhet
+Avhengig av gjeldende rett og opplysningene det gjelder, kan du ha rett til innsyn og kopi, retting, sletting, begrensning eller protest mot behandling, dataportabilitet, tilbaketrekking av samtykke og overprøving av en avgjørelse om en personvernforespørsel. Lovens vilkår og unntak gjelder. Tilbaketrekking påvirker ikke tidligere lovlig behandling.
 
-Kunstverk behandles lokalt. E-postleverandører, Apple og tjenester du velger kan behandle informasjon i andre land. Der vi kontrollerer en internasjonal overføring av personopplysninger, bruker vi sikkerhetstiltak som kreves av gjeldende lov.
+Bruk personvernadressen ovenfor for å utøve en aktuell rettighet, sende en personvernklage eller be om lovbestemt overprøving. Du kan også klage til din kompetente personvernmyndighet.
 
-Vi tar rimelige tiltak for å beskytte informasjonen vi har. Sikkerheten til innhold på enheten avhenger også av enheten og innstillingene; ingen lagrings- eller overføringsmetode er helt sikker.
+## 5. Ytterligere regional informasjon
 
-## 7) Barns personvern
+For korrespondanse som er underlagt GDPR eller britisk GDPR, bygger vi på oppfyllelse av avtale når det er nødvendig for en avtalerelatert henvendelse, vår berettigede interesse i brukerstøtte og problemløsning der dine rettigheter og interesser ikke veier tyngre, eller rettslige forpliktelser ved lovbestemte forespørsler og dokumentasjon. Når loven krever særskilt samtykke, innhenter vi det for den aktuelle behandlingen.
 
-Framila er en app for et generelt publikum. Når barn bruker appen, blir bildene, historiene og håndskriften deres behandlet og lagret på enheten og blir ikke lastet opp til oss.
+**Rett til å protestere:** For denne korrespondansen kan du av grunner knyttet til din særlige situasjon protestere mot behandling basert på våre berettigede interesser. Bruk personvernadressen ovenfor.
 
-## 8) Kontakt
+## 6. Sikkerhet og alder
 
-Hvis du har spørsmål eller forespørsler knyttet til personvern, kontakt:
+Lokale verk ligger i Appens lagring på enheten. Beskytt enheten og kontroller personlige opplysninger i eksportene. Ingen lagrings- eller overføringsmetode garanterer absolutt sikkerhet.
 
-**E-post:** littoraart@gmail.com
+Framila er et kreativt verktøy for et allment publikum. Lokale funksjoner krever ingen konto eller opplysninger om et barns identitet. Ta bare med nødvendig informasjon ved henvendelser om et barn.
+
+## 7. Endringer
+
+Vi varsler om endringer og innhenter samtykke når gjeldende rett krever det.

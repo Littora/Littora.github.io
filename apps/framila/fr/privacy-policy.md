@@ -8,79 +8,76 @@ image: {"path": "/assets/framila/framila-social.png", "width": 1200, "height": 6
 app_subpage: "privacy-policy"
 ---
 
-{% include app-i18n/locale.html %}
+# Politique de confidentialité de Framila
 
-# Politique de confidentialité Framila
+Date d’entrée en vigueur 2026-12-10
 
-Framila est une application iOS permettant d'encadrer des photos et d'ajouter des histoires, des dates et de l'écriture manuscrite à des œuvres d'art personnelles. Dans cette politique de confidentialité, « **nous** », « **notre** » et « **notre** » font référence à l'opérateur de Framila. Cette politique explique comment les informations sont traitées lorsque vous utilisez l'application ou nous contactez. Nous vous informerons avant tout changement important dans le traitement des informations lorsque la loi l'exige.
+Cette politique explique comment Framila (l’**App**), ses fonctions locales de création et l’assistance associée (le **Service**) traitent les informations.
 
-## 1) Points forts en matière de confidentialité
+L’exploitant de Framila et responsable du traitement est YOUGEN NAN.
 
-- **Aucun compte requis.** Vous n'avez pas besoin de fournir un nom, un numéro de téléphone ou une adresse e-mail pour utiliser l'application.
-- **Traitement et stockage locaux.** Les photos, les histoires et l'écriture manuscrite sont traitées sur votre appareil. L'application ne nous télécharge pas vos illustrations et n'utilise pas de services de traitement d'images à distance.
-- **Pas de publicité ni de suivi.** L'application ne contient aucun SDK de publicité ou d'analyse tiers. Nous ne vendons pas d'informations personnelles et ne les partageons pas à des fins de publicité ciblée.
-- **L'enregistrement et le partage sont votre choix.** Le contenu quitte l'application lorsque vous choisissez une action d'exportation ou de partage du système, ou via les paramètres de sauvegarde de votre appareil.
-- **Apple gère les achats.** Apple traite les paiements et la vérification des abonnements. Ces services peuvent nécessiter une connexion Internet.
+Contact confidentialité [littoraart@gmail.com](mailto:littoraart@gmail.com)
 
-## 2) Informations Poignées Framila
+## 1. Informations et finalités
 
-### A) Informations stockées sur votre appareil
+### Contenu sur l’appareil
 
-L'application stocke les copies de photos importées, les paramètres d'illustration, les titres, les noms, les étiquettes de date, les histoires, les lieux, l'écriture manuscrite, les horodatages et le statut des favoris dans sa bibliothèque locale. Il stocke également les préférences telles que la langue, l’apparence et le statut d’intégration.
+Framila fonctionne sans compte dans l’App. Les copies des photos sélectionnées, titres, légendes, dates, récits, lieux saisis, dessins manuscrits, choix de cadres et de mise en page, favoris et dates de création et de modification sont traités et stockés sur votre appareil pour créer et gérer vos œuvres. L’App conserve aussi les préférences de langue, d’apparence et de présentation initiale.
 
-Framila ne fournit pas sa propre synchronisation cloud ni sa propre bibliothèque d'illustrations en ligne. Les sauvegardes iOS peuvent inclure des données d'application en fonction de vos paramètres.
+L’App ne nous transmet pas vos œuvres et ne propose pas de bibliothèque cloud hébergée par le développeur. Elle n’intègre ni publicité, ni suivi, ni service d’analyse d’utilisation. Un lieu indiqué dans un récit est votre texte ; l’App n’obtient pas la position de votre appareil. Elle ne demande pas l’accès à la caméra, au microphone ou aux contacts.
 
-### B) Photos, autorisations et partage
+### Photos, exportation et partage
 
-Le sélecteur de photos système permet à l'application d'accéder aux photos que vous sélectionnez. L'enregistrement d'une exportation vers Photos nécessite l'autorisation d'ajouter des images. Vous pouvez modifier les autorisations dans les paramètres iOS et utiliser le partage du système au lieu d'enregistrer dans Photos.
+Le sélecteur système fournit uniquement les photos choisies. L’App prépare des copies locales sans modifier les originaux. Les photos présentes uniquement dans le cloud photo du système doivent d’abord être disponibles sur l’appareil ; leur téléchargement peut nécessiter une connexion à la plateforme.
 
-Les noms de lieux sont saisis par vous ; l'application ne demande pas l'accès à la localisation de l'appareil. Les photos stockées uniquement dans iCloud doivent être téléchargées avant de pouvoir être utilisées hors ligne. Les fichiers exportés et les destinations de partage sont soumis à vos choix et aux pratiques de confidentialité de la destination.
+Les œuvres sont rendues localement en images, PDF ou vidéos silencieuses de retournement, avec des fichiers temporaires d’exportation. Un export peut contenir vos photos, noms, dates, récit, lieu et écriture, y compris le verso. Vérifiez les deux faces avant de partager. L’enregistrement d’images ou de vidéos dans la photothèque demande une autorisation d’ajout uniquement ; le partage ou l’enregistrement dans Fichiers utilise la feuille de partage du système et la destination choisie.
 
-### C) Informations techniques
+### Achats et services de la plateforme
 
-L'application ne nous envoie pas d'illustrations ou d'analyses d'utilisation. Apple peut traiter les informations d'achat, d'appareil ou de diagnostic selon ses propres politiques et vos paramètres. Lorsque vous ouvrez un lien externe, votre navigateur envoie des informations réseau standard à ce site Web, dont les pratiques de confidentialité s'appliquent.
+La boutique d’applications de l’appareil traite le paiement. L’App lit sur votre appareil les informations vérifiées de transaction et de droits d’accès pour activer, restaurer et actualiser Premium. Nous ne recevons pas les coordonnées complètes de votre carte de paiement. Les achats, restaurations et prix à jour nécessitent une connexion à la boutique. Les diagnostics du système et les rapports de la boutique relèvent des réglages et conditions de confidentialité de la plateforme.
 
-### D) Achats et support
+### Correspondance d’assistance
 
-L'application utilise le StoreKit de Apple pour lire les informations d'abonnement, y compris les identifiants de produit, l'état de la transaction et les informations d'expiration, sur votre appareil. Nous ne recevons pas les détails complets de votre carte de paiement.
+Si vous nous contactez par e-mail ou par un canal d’assistance externe que vous choisissez, nous recevons les coordonnées ou informations de compte, messages, pièces jointes et autres informations que vous fournissez. Nous les utilisons pour répondre, résoudre les problèmes et traiter les demandes légales applicables. Nous contacter est facultatif. Sans les informations nécessaires pour comprendre votre demande, nous pouvons ne pas être en mesure de la résoudre. Fournissez uniquement ce qui est nécessaire.
 
-Si vous nous contactez, nous recevons votre adresse e-mail, votre message, vos pièces jointes et d'autres informations que vous choisissez de fournir. Veuillez inclure uniquement les informations nécessaires à votre demande.
+## 2. Destinataires et lieux de traitement
 
-## 3) Comment nous utilisons les informations
+Les destinations de partage choisies et la plateforme de l’appareil traitent les fichiers exportés, téléchargements de photos, achats et éventuelles sauvegardes selon leurs propres conditions et vos réglages. Notre service de messagerie et toute plateforme d’assistance externe choisie transmettent et conservent la correspondance. L’ouverture d’un lien connecte votre navigateur au site de destination, soumis à ses propres pratiques de confidentialité.
 
-Les informations sur l'appareil sont utilisées pour créer, modifier, organiser et exporter des illustrations, mémoriser les préférences et activer les fonctionnalités d'abonnement.
+Le contenu local des œuvres est traité sur votre appareil. La correspondance d’assistance et les services de plateforme utilisés indépendamment peuvent être traités dans les pays où l’opérateur ou le service concerné exerce ses activités. Pour les transferts internationaux dont nous sommes responsables, nous utilisons les garanties exigées par le droit applicable.
 
-Les informations que vous nous envoyez sont utilisées pour répondre à votre demande, résoudre les problèmes, conserver les dossiers nécessaires et respecter les obligations légales. Le cas échéant, nous comptons sur l’exécution de notre accord avec vous, sur nos intérêts légitimes à fournir une assistance et à résoudre les litiges, ou sur le respect de la loi. Nous obtenons le consentement lorsque cela est nécessaire et n'utilisons pas les messages d'assistance à des fins publicitaires.
+Des informations peuvent aussi être divulguées lorsque la loi l’exige, ou lorsqu’elle l’autorise et que cela est nécessaire pour protéger le Service, traiter des activités illégales ou constater, exercer ou défendre des droits en justice. Le droit applicable à la confidentialité continue de s’appliquer.
 
-## 4) Lorsque des informations sont partagées
+## 3. Conservation et suppression
 
-- **Votre œuvre :** l'application ne nous l'envoie pas. Vous contrôlez les exports et les partages ; Les sauvegardes Apple dépendent de vos paramètres.
-- **Apple :** les achats, les sauvegardes du système et les services Photos sont traités dans le cadre de la [Politique de confidentialité de Apple](https://www.apple.com/legal/privacy/).
-- **Prestataires d'assistance :** notre fournisseur de messagerie traite les messages d'assistance pour transmettre et stocker la correspondance.
-- **Divulgations légales :** les informations que nous détenons peuvent être divulguées lorsque cela est raisonnablement nécessaire pour se conformer à la loi ou protéger les droits légaux et la sécurité.
+Les œuvres enregistrées restent dans la bibliothèque locale jusqu’à la suppression de leurs enregistrements ou des données de l’App, dans les limites du stockage et de la bibliothèque. L’expiration d’un abonnement ne supprime pas les œuvres enregistrées.
 
-## 5) Conservation et suppression
+La suppression d’une œuvre retire son enregistrement de la bibliothèque et lance la suppression des copies de photos importées et du fichier manuscrit associés. Elle ne supprime pas les photos originales, fichiers exportés ou partagés, ni les sauvegardes distinctes. Le déchargement de l’App peut conserver ses données. L’App ne fournit ni sauvegarde hébergée, ni synchronisation cloud, ni récupération à distance de la bibliothèque modifiable.
 
-Les illustrations locales sont conservées jusqu'à ce que vous les supprimiez dans l'application, que vous supprimiez l'application ou ses données ou que l'appareil supprime les données. Le déchargement de l'application peut conserver ses données. La suppression d'une œuvre d'art ne supprime pas la photo originale, les copies exportées ou les sauvegardes séparées ; gérer ceux-ci via le système ou le service concerné.
+Nous conservons la correspondance d’assistance uniquement pendant la durée raisonnablement nécessaire au traitement, au suivi, à la résolution des litiges ou aux obligations légales. La boutique conserve ses justificatifs d’achat selon ses propres politiques et obligations légales.
 
-Nous conservons la correspondance d'assistance uniquement aussi longtemps que cela est raisonnablement nécessaire pour traiter la demande, assurer le suivi, résoudre les litiges ou répondre aux exigences légales. Apple conserve les enregistrements d'achat conformément à ses propres politiques et obligations légales.
+## 4. Vos choix et droits légaux
 
-Nous ne pouvons pas accéder à distance à vos œuvres d’art locales ; vous le gérez directement dans l'application.
+Modifiez ou supprimez les œuvres dans **Collection**. Gérez séparément les photos originales, fichiers exportés et sauvegardes à l’aide des commandes système correspondantes. L’autorisation d’ajout à la photothèque se gère dans les réglages de l’appareil ; sa révocation n’efface pas les fichiers déjà enregistrés. Les commandes de gestion des apps déterminent si le retrait de l’App supprime aussi ses données.
 
-En fonction de la loi applicable, vous pouvez demander l'accès, la correction, la suppression ou la portabilité des informations que nous détenons, restreindre ou vous opposer au traitement, retirer votre consentement ou vous plaindre auprès de votre autorité locale de protection de la vie privée. Contactez-nous à l'adresse ci-dessous. Le retrait n’affecte pas le traitement licite antérieur. Pour les enregistrements de Apple, contactez Apple.
+Utilisez le compte de la boutique ayant servi à acheter Premium pour gérer ou résilier les abonnements. Nous ne pouvons pas accéder à distance à votre bibliothèque locale ni la modifier.
 
-## 6) Traitement international et sécurité
+Selon le droit applicable et les informations concernées, vos droits peuvent comprendre l’accès et une copie, la rectification, l’effacement, la limitation ou l’opposition au traitement, la portabilité, le retrait du consentement et un recours contre une décision relative à une demande de confidentialité. Les conditions et exceptions prévues par ce droit s’appliquent. Le retrait n’affecte pas la licéité des traitements antérieurs.
 
-Les œuvres d’art sont traitées localement. Les fournisseurs de messagerie, Apple et les services que vous choisissez peuvent traiter des informations dans d'autres pays. Lorsque nous contrôlons un transfert international de renseignements personnels, nous appliquons les garanties requises par la loi applicable.
+Écrivez au contact confidentialité ci-dessus pour exercer un droit applicable, présenter une réclamation ou un recours prévu par la loi. Vous pouvez aussi saisir votre autorité de protection des données compétente.
 
-Nous prenons des mesures raisonnables pour protéger les informations que nous détenons. La sécurité du contenu sur l'appareil dépend également de votre appareil et de ses paramètres ; aucune méthode de stockage ou de transmission n’est totalement sécurisée.
+## 5. Informations régionales complémentaires
 
-## 7) Vie privée des enfants
+Pour la correspondance soumise au RGPD ou au RGPD britannique, nous nous fondons sur l’exécution d’un contrat lorsque cela est nécessaire à une demande contractuelle, sur nos intérêts légitimes à fournir une assistance et à résoudre les problèmes lorsque vos droits et intérêts ne prévalent pas, ou sur nos obligations légales pour les demandes et documents imposés par la loi. Lorsqu’un consentement distinct est légalement requis, nous le recueillons pour le traitement concerné.
 
-Framila est une application grand public. Lorsque les enfants utilisent l'application, leurs photos, histoires et écritures manuscrites sont traitées et stockées sur l'appareil et ne nous sont pas téléchargées.
+**Droit d’opposition :** Pour cette correspondance, vous pouvez vous opposer au traitement fondé sur nos intérêts légitimes pour des raisons tenant à votre situation particulière. Écrivez au contact confidentialité ci-dessus.
 
-## 8) Contacter
+## 6. Sécurité et conditions d’âge
 
-Si vous avez des questions ou des demandes liées à la confidentialité, contactez :
+Les œuvres locales sont conservées dans l’espace de stockage de l’App sur l’appareil. Protégez votre appareil et vérifiez le contenu personnel des exports. Aucune méthode de stockage ou de transmission ne garantit une sécurité absolue.
 
-**Courriel :** littoraart@gmail.com
+Framila est un outil créatif destiné au grand public. Ses fonctions locales n’exigent ni compte ni identité d’un enfant. Pour une demande concernant un enfant, fournissez seulement les informations nécessaires.
+
+## 7. Modifications
+
+Nous informons des modifications et recueillons le consentement lorsque le droit applicable l’exige.

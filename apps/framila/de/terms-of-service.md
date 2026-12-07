@@ -8,108 +8,84 @@ image: {"path": "/assets/framila/framila-social.png", "width": 1200, "height": 6
 app_subpage: "terms-of-service"
 ---
 
-{% include app-i18n/locale.html %}
-
 # Framila Nutzungsbedingungen
 
-**Letzte Aktualisierung:** Oktober 9, 2026
+Gültig ab 2026-12-10
 
-Diese Nutzungsbedingungen („**Bedingungen**“) regeln Ihre Nutzung der Anwendung Framila iOS (der „**Dienst**“). „**Wir**“, „**uns**“ und „**unser**“ beziehen sich auf den Betreiber von Framila.
+Diese Bedingungen gelten für Framila und die nachfolgend beschriebenen zugehörigen Dienste (den **Dienst**), bereitgestellt von **YOUGEN NAN** (**wir**, **uns**, **unser**). Sie müssen diesen Bedingungen zustimmen, um den Dienst zu nutzen. Wenn Sie nicht zustimmen, nutzen Sie ihn nicht.
 
-Durch das Herunterladen oder die Nutzung des Dienstes stimmen Sie diesen Bedingungen zu. Wenn Sie damit nicht einverstanden sind, nutzen Sie den Dienst nicht. Unsere [Datenschutzerklärung]({{ '/apps/framila/de/privacy-policy/' | relative_url }}) erklärt, wie mit Informationen umgegangen wird.
+Kontakt [littoraart@gmail.com](mailto:littoraart@gmail.com)
 
-## 1) Berechtigung
+## 1. Voraussetzungen und Leistungsumfang
 
-Sie müssen rechtlich in der Lage sein, diesen Bedingungen zuzustimmen, oder bei Bedarf die Zustimmung eines Elternteils oder Erziehungsberechtigten einholen. Sie dürfen den Dienst nur dort nutzen, wo dies rechtmäßig und verfügbar ist.
+Sie müssen rechtlich in der Lage sein, diesen Bedingungen zuzustimmen, oder erforderlichenfalls die Zustimmung eines Elternteils oder gesetzlichen Vertreters haben. Die Nutzung ist nur zulässig, wo sie rechtmäßig ist und den einschlägigen Marktplatzregeln entspricht.
 
-## 2) Der Dienst
+Die mit der App über den Geräte-App-Marktplatz bereitgestellte Softwarelizenz regelt Ihre Lizenz an der Software. Diese Bedingungen ergänzen sie und ersetzen weder die Lizenz noch ihre Nutzungsregeln. Unsere [Datenschutzerklärung](https://littora.art/apps/framila/privacy-policy/?lang=de) erklärt die Informationsverarbeitung. Die Zustimmung zu diesen Bedingungen ersetzt keine gesondert gesetzlich erforderliche Einwilligung.
 
-Mit Framila können Sie Fotos rahmen, Text und Handschrift hinzufügen, zwei Fotos kombinieren und digitale Kunstwerke speichern oder exportieren.
+Mit Framila gestalten Sie aus einem oder zwei Fotos digitale Erinnerungsstücke mit Rahmen, Passepartouts, Rändern, Text und Handschrift. Speichern Sie bearbeitbare Werke lokal oder exportieren Sie Bilder, ein PDF mit Vorder- und Rückseite, ein Geschenkkartenbild oder ein lautloses Wendevideo. Verfügbare Formate hängen von App-Version, Gerät und Betriebssystem ab. Der Dienst bietet digitale Werkzeuge und Dateien, keine physische Rahmung, Druck- oder Lieferleistung.
 
-- Es ist kein Framila-Konto erforderlich.
-- Arbeiten offline erstellen, bearbeiten, lokal speichern und exportieren. Apple-Käufe, Wiederherstellung und einige Abonnementüberprüfungen erfordern eine Verbindung; Nur iCloud-Fotos müssen zuerst heruntergeladen werden.
-- Ihre Kunstbibliothek wird auf Ihrem Gerät gespeichert. Framila bietet keine eigene Cloud-Synchronisierung oder Online-Wiederherstellung.
-- Rahmen und Papiertexturen sind digitale Designs. Framila liefert keine physischen Rahmen, keinen Druck oder keine Lieferung.
+Erstellen, Bearbeiten, lokales Speichern und Exportieren funktionieren offline. Marktplatztransaktionen und aktuelle Produktinformationen erfordern eine Verbindung; auch zur Abonnementprüfung kann sich die Plattform verbinden. Fotos, die nur in der Cloud liegen, müssen zuerst heruntergeladen werden. Die Kaufwiederherstellung stellt berechtigten kostenpflichtigen Zugang wieder her, nicht Ihre Werkbibliothek.
 
-## 3) Freier Zugang und Framila Premium
+### Kostenloser Zugang und Premium
 
-Framila umfasst Einzelfotorahmen, Personalisierung und Geschichten auf der Rückseite ohne Abonnement, wobei die in der App verfügbaren Stile und Exportoptionen verwendet werden.
+Die App kennzeichnet kostenlose und Premium-Designs. Vor einem Abonnement können Sie Designs ansehen. Kostenlose Funktionen umfassen Ein-Foto-Werke, ausgewählte Rahmen, Text, Geschichten auf der Rückseite, Handschrift und Exporte in Standardauflösung. Monatliche und jährliche Premium-Abonnements bieten denselben Zugang zu Premium-Rahmen, Zwei-Foto-Werken und höher aufgelösten Exporten. Der kostenpflichtige Zugang beginnt nach Kaufprüfung.
 
-Framila Premium bietet zusätzliche Rahmenstile, Zwei-Foto-Grafiken und Exportoptionen mit höherer Auflösung. Die Funktionen, Limits, Preise und Abrechnungsperioden jedes Plans werden vor dem Kauf in der App beschrieben und sind Teil des Abonnementangebots. Änderungen, die ein kostenpflichtiges Abonnement betreffen, unterliegen weiterhin dem geltenden Recht.
+Nach Ablauf eines Abonnements bleiben gespeicherte Werke mit ihrem bisherigen Rahmen und ihrer Ein- oder Zwei-Foto-Konfiguration bearbeitbar und in Standardauflösung exportierbar. Ein neues Werk mit einem Premium-Rahmen oder zwei Fotos zu speichern, zu einem für das Werk nicht beibehaltenen Premium-Rahmen zu wechseln oder erstmals zwei Fotos zu verwenden, erfordert aktiven Premium-Zugang. Exporte mit höherer Auflösung erfordern stets aktiven Premium-Zugang.
 
-Gespeicherte Premium-Grafiken können nach Ablauf eines Abonnements weiterhin bearbeitet werden und stehen für den Standardexport zur Verfügung. Für die Erstellung neuer Premium-Designs und die Verwendung von Exportoptionen mit höherer Auflösung ist ein aktiver Zugriff erforderlich. Der lokale Speicher unterliegt weiterhin der Gerätekapazität und den Bibliotheksbeschränkungen der App.
+Neue Premium-Designs aus App-Updates sind während eines aktiven Abonnements enthalten. Ein bestimmter Veröffentlichungsplan wird nicht zugesagt. Vor dem Kauf angezeigte Funktionen und Grenzen sind Teil des Angebots.
 
-## 4) Abonnements und Zahlungen
+### Käufe über den japanischen Store
 
-Bei Abonnements handelt es sich um automatisch verlängernde In-App-Käufe über Apple.
+Dienstanbieter ist **YOUGEN NAN**. Für Fragen vor dem Kauf und Anfragen nach Geschäftsadresse und Telefonnummer des Betreibers schreiben Sie an [littoraart@gmail.com](mailto:littoraart@gmail.com). Wir stellen diese Angaben auf Anfrage unverzüglich und rechtzeitig für Ihre Kaufentscheidung bereit.
 
-- Apple belastet Ihren Apple Account, wenn Sie einen Kauf bestätigen. Auf dem Kaufbildschirm werden der lokalisierte Preis, der Abrechnungszeitraum und alle geltenden Angebote angezeigt.
-- Abonnements verlängern sich automatisch, sofern sie nicht mindestens 24 Stunden vor Ablauf des aktuellen Zeitraums gekündigt werden. Apple kann die Verlängerung innerhalb von 24 Stunden vor Ablauf dieses Zeitraums in Rechnung stellen.
-- Sie können Ihr Apple Account-Abonnement in den Einstellungen verwalten oder kündigen. Die Kündigung wird in der Regel zum Ende des bezahlten Zeitraums wirksam.
-- Einkaufsschecks für eine berechtigte Berechtigung mit Apple wiederherstellen; Ihre Grafikbibliothek wird dadurch nicht wiederhergestellt.
-- Apple bearbeitet Rechnungs- und Rückerstattungsanfragen im Rahmen seiner Richtlinien, ohne die geltenden gesetzlichen Rechte einzuschränken. Für jede Testversion oder jedes Angebot gelten die beim Kauf angezeigten Bedingungen.
+### Grenzen von Export und Druck
 
-Durch das Löschen der App wird das Abonnement nicht gekündigt.
+Die Exportqualität hängt vom Originalfoto, Zuschnitt, der Auflösung, dem Gerät und den Ausgabeeinstellungen ab. Eine höhere Auflösung stellt im Original fehlende Details nicht wieder her. Bildschirmvorschauen können hinsichtlich Farben, Rändern oder Erscheinungsbild vom Druck abweichen. Prüfen Sie die Exportdatei und Druckeinstellungen, bevor Sie einen Druck bestellen oder anfertigen.
 
-## 5) Ihr Inhalt und Ihr Bildmaterial
+### Marktplatzabonnements und Käufe
 
-„**Ihre Inhalte**“ bezeichnet die Fotos, Texte, Handschriften und anderen Materialien, die Sie in der App verwenden. Sie behalten alle Rechte, die Sie an Ihren Inhalten haben. Wir erheben keinen Anspruch auf Eigentum an Ihren Inhalten oder Ihren exportierten Kunstwerken. Die App verarbeitet Ihre Inhalte lokal, um die von Ihnen genutzten Funktionen bereitzustellen.
+Preis, Abrechnungszeitraum, Funktionen, Grenzen und vor dem Kauf angezeigte Angebotsbedingungen sind Bestandteil der Kaufbedingungen. Ein automatisch verlängerbares Abonnement verlängert sich und wird über Ihr Marktplatzkonto abgerechnet, sofern Sie nicht vor der geltenden Verlängerungsfrist kündigen. Ein Probe- oder Einführungsangebot geht, falls angeboten, in die angezeigten kostenpflichtigen Bedingungen über, sofern nicht rechtzeitig gekündigt wird.
 
-Sie müssen über die erforderlichen Rechte und Berechtigungen zur Nutzung Ihrer Inhalte verfügen. Sie sind dafür verantwortlich, sicherzustellen, dass das Speichern, Teilen, Drucken oder Veröffentlichen Ihrer Kunstwerke den geltenden Gesetzen sowie den geistigen Eigentums-, Datenschutz- und anderen Rechten anderer entspricht. Durch die Verwendung von Framila werden die Rechte am zugrunde liegenden Material nicht gelöscht.
+Verwalten Sie Verlängerung, Kündigung und Kaufwiederherstellung über das beim Kauf verwendete Marktplatzkonto. Eine Kündigung verhindert im Allgemeinen die nächste Verlängerung. Kaufbildschirm und Marktplatzregeln erläutern den Zugang während des verbleibenden Zeitraums und eine gegebenenfalls abweichende Behandlung von Probeangeboten. **Das Löschen der App oder ihrer lokalen Daten kündigt kein Abonnement.**
 
-## 6) Zulässige Verwendung
+Für Marktplatzkäufe gelten dessen Abrechnungs- und Erstattungsverfahren. Zwingende Kündigungs-, Erstattungs- und Gewährleistungsrechte bleiben bestehen. Preisänderungen unterliegen den Mitteilungs- und Zustimmungsvorgaben des Marktplatzes und geltendem Recht. Funktionen oder Grenzen eines bezahlten Tarifs begründen keinen Anspruch auf zukünftige Tarife oder unbegrenzte Nutzung.
 
-Sie dürfen den Dienst nicht nutzen, um:
+## 2. Ihre Inhalte und erlaubte Nutzung
 
-- gegen Gesetze oder die Rechte einer anderen Person verstoßen, unter anderem durch Betrug, rechtswidrige Belästigung oder Ausbeutung von Minderjährigen;
-- Material verwenden, zu dessen Nutzung Sie nicht berechtigt sind;
-- Schadsoftware einzuführen oder die App oder verwandte Systeme zu beeinträchtigen; oder
-- Umgehen Sie Abonnements oder andere Zugriffskontrollen.
+Sie behalten Ihre bestehenden Rechte an hinzugefügten Fotos, Texten, Handschrift und sonstigen Inhalten. Die App verarbeitet diese lokal für die gewählten Funktionen. Sie müssen über die erforderlichen Rechte und Erlaubnisse zum Nutzen, Anzeigen, Teilen und Drucken verfügen und die Privatsphäre und geistigen Eigentumsrechte anderer respektieren.
 
-Einschränkungen beim Kopieren oder Reverse Engineering unterliegen dem geltenden Recht und der unten beschriebenen Apple-Lizenz.
+Sie dürfen mitgelieferte Designs als Teil der in der App erstellten und exportierten Werke verwenden und diese Werke anzeigen, teilen, drucken oder verschenken. Dies überträgt kein Eigentum an App-Materialien und erlaubt keine Weiterverbreitung als eigenständige Assets oder Vorlagenpakete. Abschnitt 3 steht unter dem Vorbehalt dieser Erlaubnis.
 
-## 7) Geistiges Eigentum
+Sie dürfen den Dienst nicht für rechtswidrige Aktivitäten nutzen, Rechte anderer verletzen, Schadsoftware einbringen, verbundene Systeme stören oder kostenpflichtige Zugangskontrollen umgehen.
 
-Die App, die Software, die enthaltenen Designs und das Branding sind Eigentum des Betreibers von Framila oder seiner Lizenzgeber. Sie können die enthaltenen Designs in den von Ihnen erstellten und exportierten Grafiken verwenden. Dadurch wird weder das Eigentum an den Materialien der App übertragen, noch ist eine Weiterverbreitung dieser als eigenständige Vermögenswerte gestattet.
+Geräteverlust, Beschädigung oder Entfernung von App-Daten können zum Verlust der Bibliothek führen. Bewahren Sie wichtige Inhalte separat auf. Exportierte Bilder, PDFs und Videos stellen die bearbeitbare Werkbibliothek nicht wieder her. Prüfen Sie vor dem Teilen, Drucken oder Verschenken, welche persönlichen Inhalte sichtbar sind.
 
-## 8) Lokaler Speicher und Dienste von Drittanbietern
+## 3. Geistiges Eigentum
 
-Das Löschen der App oder ihrer Daten, ein Geräteverlust, ein Systemausfall oder eine Speicherbeschädigung können zum Verlust von Bildmaterial führen. Führen Sie separate Exporte wichtiger Arbeiten durch. Bei den Exporten PNG und PDF handelt es sich um fertige Grafiken, nicht um Sicherungen, die eine bearbeitbare Bibliothek wiederherstellen.
+Wir oder unsere Lizenzgeber behalten die bestehenden geistigen Eigentumsrechte an Software, mitgelieferten Grafiken, Rahmen- und Layoutdesigns und Markenauftritt der App. Der Zugang überträgt diese Rechte nicht. Sie dürfen diese Materialien nicht kopieren, verbreiten, verkaufen oder verändern, Quellcode extrahieren oder Reverse Engineering betreiben, außer soweit die geltende Softwarelizenz oder zwingendes Recht dies gestatten. Für Open-Source-Komponenten gilt weiterhin deren jeweilige Lizenz.
 
-Ihre Systemeinstellungen umfassen möglicherweise App-Daten in einem Apple-Backup oder synchronisieren exportierte Bilder über Fotos. Für Apple und die von Ihnen ausgewählten Sharing-Ziele gelten eigene Bedingungen und Datenschutzpraktiken. Wir bleiben für unsere eigenen rechtlichen Verpflichtungen verantwortlich.
+## 4. Verfügbarkeit, Änderungen und Aussetzung
 
-## 9) Serviceverfügbarkeit und Änderungen
+Wir können den Dienst aus Sicherheits-, Rechts-, Kompatibilitäts-, Wartungs- oder Betriebsgründen aktualisieren, vorbehaltlich geltenden Rechts und der beim Kauf offengelegten Rechte. Dies hebt den oben beschriebenen Zugang zum Bearbeiten gespeicherter Werke und zum Export in Standardauflösung nicht auf.
 
-Funktionen können durch Gerätekompatibilität, Speicher oder Verfügbarkeit des Apple-Dienstes beeinträchtigt werden. Wir können den Dienst vorbehaltlich des geltenden Rechts aktualisieren, ändern oder einstellen. Bei wesentlichen Änderungen, die sich auf ein kostenpflichtiges Abonnement auswirken, erfolgt eine Mitteilung oder Abhilfe, die gesetzlich und gemäß den geltenden Verfahren von Apple erforderlich sind. Änderungen dieser Bedingungen gelten für die Zukunft, sofern gesetzlich erforderlich, mit vorheriger Ankündigung oder Vereinbarung.
+Wir können den Zugang im vernünftigerweise erforderlichen Umfang wegen eines wesentlichen Verstoßes gegen diese Bedingungen, rechtswidriger Nutzung, eines Sicherheitsrisikos oder einer gesetzlichen Vorgabe einschränken oder aussetzen. Wir können den Dienst aus rechtlichen oder betrieblichen Gründen einstellen, vorbehaltlich geltenden Rechts und der Rechte bei nicht erbrachten bezahlten Leistungen. Bei Sicherheitsvorfällen oder rechtswidriger Tätigkeit können sofortige Schutzmaßnahmen erforderlich sein.
 
-## 10) Kündigung
+Sie können die Nutzung jederzeit beenden. Regeln über geistiges Eigentum, rechtmäßige Inhaltsverarbeitung, bereits entstandene Zahlungspflichten, Haftung und Streitigkeiten gelten nach Nutzungsende weiter, soweit ihre Natur dies erfordert.
 
-Sie können die Nutzung des Dienstes jederzeit beenden. Ihre Lizenz kann vorbehaltlich des geltenden Rechts bei einem wesentlichen Verstoß gegen diese Bedingungen oder gegen den Apple-Standard EULA enden.
+## 5. Gesetzliche Rechte und Haftung
 
-Durch die Beendigung der Nutzung oder Kündigung wird ein Apple-Abonnement nicht automatisch gekündigt; Kündigen Sie über Apple, um zukünftige Verlängerungen zu stoppen.
+**Diese Bedingungen beschränken weder Ihre zwingenden Verbraucher- oder Datenschutzrechte noch schließen oder beschränken sie eine Haftung, die rechtlich nicht ausgeschlossen oder beschränkt werden darf. Diese Schutzbestimmungen gehen jeder entgegenstehenden Bestimmung vor.**
 
-## 11) Serviceerwartungen und Verbraucherrechte
+Vorbehaltlich dieser Schutzbestimmungen wird der Dienst nach Verfügbarkeit ohne zusätzliche freiwillige Garantien für unterbrechungsfreien Betrieb, bestimmte Ergebnisse oder Kompatibilität mit jedem Gerät bereitgestellt.
 
-Die Exportqualität hängt von den Quellfotos, dem Zuschnitt, den Ausgabeeinstellungen und den Druckbedingungen ab. Die Exportgrößen beziehen sich auf die Breite des Bildmaterials und fügen den Quellfotos keine Details hinzu. Eine Garantie für ein bestimmtes Aussehen oder Druckergebnis übernehmen wir nicht.
+Soweit gesetzlich zulässig, haften wir nicht für Verluste, die nicht durch unsere Pflichtverletzung verursacht wurden, bei Vertragsschluss nicht vernünftigerweise vorhersehbar waren oder geschäftliche Verluste aus privater Nutzung sind.
 
-Soweit gesetzlich zulässig, haften wir nicht für indirekte Schäden oder Folgeschäden, die zum Zeitpunkt Ihrer Zustimmung zu diesen Bedingungen nicht vernünftigerweise vorhersehbar waren.
+Für Verbraucher im Vereinigten Königreich oder in Norwegen kann Schadensersatz wegen Vertragsverletzung, soweit gesetzlich zulässig, um den vernünftigerweise vermeidbaren Verlust gemindert werden.
 
-Nichts in diesen Bedingungen schränkt Garantien, Rechtsbehelfe, Verbraucherrechte oder Haftung ein, die nicht gesetzlich eingeschränkt oder ausgeschlossen werden können, einschließlich der Haftung für Betrug, vorsätzliches Fehlverhalten oder Tod oder Körperverletzung, wenn eine solche Beschränkung verboten ist.
+Für Nutzer in den Vereinigten Staaten und nur soweit nach dem auf den Anspruch anwendbaren Recht zulässig ist unsere Gesamthaftung allein wegen einfacher Fahrlässigkeit bei der Erbringung eines bezahlten Dienstes auf die Gebühren begrenzt, die Sie für diesen Dienst in den zwölf Monaten vor dem anspruchsbegründenden Ereignis gezahlt haben. Die Grenze gilt nicht für die oben geschützte Haftung, kostenlose Dienste oder soweit sie rechtswidrig oder unzumutbar wäre.
 
-## 12) Apple App Store Bedingungen
+## 6. Änderungen und weitere Bestimmungen
 
-Die Lizenz für die App unterliegt der [Standard-Endbenutzer-Lizenzvereinbarung von Apple (EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). Diese Bedingungen ergänzen diese Lizenz und ersetzen sie nicht. Der Standard EULA regelt alle Konflikte bezüglich der App-Lizenz, vorbehaltlich zwingender Gesetze.
+Wir können diese Bedingungen an Änderungen des Dienstes, des Rechts, der Sicherheitsanforderungen oder des Betriebs anpassen. Soweit gesetzlich erforderlich, informieren wir oder holen Ihre Zustimmung ein. Wenn Sie einer Änderung nicht zustimmen, beenden Sie die Nutzung des betroffenen Dienstes.
 
-Der Dienst wird vom Betreiber von Framila bereitgestellt, nicht von Apple. Apple ist nicht verpflichtet, Wartung oder Support für die App bereitzustellen.
-
-## 13) Anwendbares Recht und sonstige Bestimmungen
-
-Sofern das geltende Recht nichts anderes vorschreibt, unterliegen diese Bedingungen den Gesetzen der Gerichtsbarkeit, in der der Betreiber von Framila seinen Sitz hat, ohne Rücksicht auf Kollisionsnormen. Nichts in diesen Bedingungen entzieht Ihnen zwingende Verbraucherrechte oder den Zugang zu den Gerichten an Ihrem Wohnort.
-
-Sollte eine Bestimmung nicht durchsetzbar sein, wird sie nur im erforderlichen Umfang eingeschränkt oder aufgehoben und die übrigen Bestimmungen bleiben bestehen. Das Versäumnis, eine Bestimmung durchzusetzen, stellt keinen Verzicht dar.
-
-## 14) Kontakt
-
-Wenn Sie Fragen zu diesen Bedingungen haben, wenden Sie sich an:
-
-**E-Mail:** littoraart@gmail.com
+Ist eine Bestimmung nicht durchsetzbar, gelten die übrigen im gesetzlich zulässigen Umfang weiter. Die Nichtdurchsetzung eines Rechts ist kein Verzicht. Wir können unsere Rechte und Pflichten bei einem rechtmäßigen Verkauf oder einer Übertragung der App oder des Unternehmens übertragen, sofern dies Ihren vertraglichen Schutz oder zwingende Rechte nicht mindert. Diese Bedingungen, einschlägige Kaufangaben und die Softwarelizenz regeln ihre jeweiligen Gegenstände.
