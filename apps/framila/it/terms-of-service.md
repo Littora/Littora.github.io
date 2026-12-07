@@ -8,108 +8,84 @@ image: {"path": "/assets/framila/framila-social.png", "width": 1200, "height": 6
 app_subpage: "terms-of-service"
 ---
 
-{% include app-i18n/locale.html %}
+# Termini di servizio di Framila
 
-# Framila Termini di servizio
+Data di efficacia 2026-12-10
 
-**Ultimo aggiornamento:** ottobre 9, 2026
+Questi Termini regolano Framila e i servizi associati descritti di seguito (il **Servizio**), forniti da **YOUGEN NAN** (**noi**, **ci**, **nostro**). Per usare il Servizio devi accettarli. Se non li accetti, non utilizzare il Servizio.
 
-Questi Termini di Servizio ("**Termini**") regolano l'utilizzo dell'applicazione Framila iOS (l'applicazione "**Servizio**"). "**Noi**," "**ci**" e "**nostro**" si riferiscono all'operatore di Framila.
+Contatto [littoraart@gmail.com](mailto:littoraart@gmail.com)
 
-Scaricando o utilizzando il Servizio, accetti i presenti Termini. Se non sei d'accordo, non utilizzare il Servizio. La nostra [Informativa sulla privacy]({{ '/apps/framila/it/privacy-policy/' | relative_url }}) spiega come vengono gestite le informazioni.
+## 1. Requisiti e ambito del Servizio
 
-## 1) Idoneità
+Devi avere la capacità giuridica di accettare questi Termini o, quando richiesto, ottenere l’accordo di un genitore o tutore. Puoi usare il Servizio solo dove sia lecito e nel rispetto delle regole applicabili dello store.
 
-L'utente deve essere legalmente in grado di accettare i presenti Termini, o avere un genitore o un tutore legale d'accordo ove richiesto. L'utente può utilizzare il Servizio solo se legale e disponibile.
+La licenza software fornita con l’App tramite lo store del dispositivo regola la tua licenza sul software. Questi Termini la integrano senza sostituirla o prevalere sulle sue regole d’uso. La nostra [Informativa sulla privacy](https://littora.art/apps/framila/privacy-policy/?lang=it) spiega il trattamento delle informazioni. Accettare i Termini non sostituisce eventuali consensi separati richiesti dalla legge.
 
-## 2) Il Servizio
+Framila trasforma una o due foto in ricordi digitali con cornici, passe-partout, margini, testo e scrittura a mano. Salva opere modificabili in una libreria locale o esporta immagini, un PDF fronte-retro, un’immagine regalo o un video silenzioso che gira l’opera. I formati disponibili dipendono dalla versione dell’App, dal dispositivo e dal sistema. Il Servizio fornisce strumenti e file digitali, non incorniciatura fisica, stampa o consegna.
 
-Framila ti consente di incorniciare foto, aggiungere testo e grafia, combinare due foto e salvare o esportare opere d'arte digitali.
+Creazione, modifica, salvataggio locale ed esportazione funzionano offline. Transazioni e informazioni aggiornate sui prodotti richiedono una connessione; la piattaforma può collegarsi anche per verificare gli abbonamenti. Le foto solo nel cloud devono prima essere scaricate. Ripristinare un acquisto ripristina l’accesso a pagamento idoneo, non la libreria delle opere.
 
-- Non è richiesto alcun account Framila.
-- Creazione, modifica, salvataggio locale ed esportazione funzionano offline. Gli acquisti Apple, il ripristino e alcune verifiche degli abbonamenti richiedono una connessione; Le foto solo iCloud devono essere prima scaricate.
-- La tua libreria di opere d'arte è memorizzata sul tuo dispositivo. Framila non fornisce la propria sincronizzazione cloud o recupero online.
-- Cornici e trame di carta sono disegni digitali. Framila non fornisce cornici fisiche, stampa o consegna.
+### Accesso gratuito e Premium
 
-## 3) Accesso libero e Framila Premium
+L’App distingue design gratuiti e Premium. Puoi visualizzarli prima di abbonarti. Le funzioni gratuite includono opere con una foto, cornici selezionate, testo, storie sul retro, scrittura a mano ed esportazioni standard. Gli abbonamenti Premium mensili e annuali offrono lo stesso accesso a cornici Premium, opere con due foto ed esportazioni a risoluzione superiore. L’accesso a pagamento inizia dopo la verifica dell’acquisto.
 
-Framila include l'inquadratura di una foto singola, la personalizzazione e le storie sul retro senza abbonamento, utilizzando gli stili e le opzioni di esportazione disponibili nell'app.
+Dopo la scadenza, le opere salvate restano modificabili con la cornice e la configurazione a una o due foto esistenti ed esportabili a risoluzione standard. Salvare una nuova opera con una cornice Premium o due foto, passare a una cornice Premium non mantenuta da quell’opera o attivare una nuova configurazione a due foto richiede Premium attivo. Le esportazioni a risoluzione superiore richiedono sempre Premium attivo.
 
-Framila Premium offre stili di cornice aggiuntivi, grafica per due foto e opzioni di esportazione a risoluzione più elevata. Le funzionalità, i limiti, il prezzo e il periodo di fatturazione di ciascun piano sono descritti nell'app prima dell'acquisto e fanno parte dell'offerta di abbonamento. Le modifiche che riguardano un abbonamento a pagamento rimangono soggette alla legge applicabile.
+I nuovi design Premium resi disponibili negli aggiornamenti sono inclusi durante un abbonamento attivo. Non è promesso alcun calendario di uscita. Funzioni e limiti mostrati prima dell’acquisto fanno parte dell’offerta.
 
-L'artwork Premium salvato rimane modificabile e disponibile per l'esportazione standard dopo la scadenza di un abbonamento. La creazione di nuovi progetti Premium e l'utilizzo di opzioni di esportazione ad alta risoluzione richiedono l'accesso attivo. L'archiviazione locale rimane soggetta alla capacità del dispositivo e ai limiti della libreria dell'app.
+### Acquisti tramite lo store giapponese
 
-## 4) Abbonamenti e pagamenti
+Il fornitore è **YOUGEN NAN**. Per domande prima dell’acquisto e richieste dell’indirizzo professionale e del numero di telefono del gestore, scrivi a [littoraart@gmail.com](mailto:littoraart@gmail.com). Forniamo questi dati tempestivamente su richiesta, in tempo per la tua decisione d’acquisto.
 
-Gli abbonamenti sono acquisti di auto-rinnovamento in-app tramite Apple.
+### Limiti di esportazione e stampa
 
-- Apple addebita il tuo Apple Account quando confermi un acquisto. La schermata di acquisto mostra il prezzo localizzato, il periodo di fatturazione e qualsiasi offerta applicabile.
-- Gli abbonamenti si rinnovano automaticamente a meno che non venga annullata almeno 24 ore prima della fine del periodo attuale. Apple può addebitare il rinnovo entro 24 ore prima della fine del periodo.
-- È possibile gestire o annullare le impostazioni di abbonamento Apple Account. La cancellazione avviene normalmente alla fine del periodo pagato.
-- Ripristinare i controlli degli acquisti per un diritto idoneo con Apple; non ripristina la libreria di opere d'arte.
-- Apple gestisce la fatturazione e le richieste di rimborso in base alle proprie politiche, senza limitare i diritti statutari applicabili. Qualsiasi prova o offerta è regolata dai termini indicati al momento dell'acquisto.
+La qualità dipende dalla foto originale, dal ritaglio, dalla risoluzione, dal dispositivo e dalle impostazioni di uscita. Una risoluzione superiore non recupera dettagli assenti nell’originale. Colori, margini e aspetto stampati possono differire dall’anteprima. Controlla il file esportato e le impostazioni prima di ordinare o realizzare una stampa.
 
-L'eliminazione dell'app non annulla un abbonamento.
+### Abbonamenti e acquisti tramite store
 
-## 5) I tuoi contenuti e la tua grafica
+Prezzo, periodo di fatturazione, funzioni, limiti e condizioni dell’offerta mostrati prima dell’acquisto fanno parte delle condizioni di acquisto. Un abbonamento con rinnovo automatico si rinnova ed è addebitato tramite l’account dello store, salvo annullamento prima del termine applicabile. Una prova o offerta introduttiva, se proposta, diventa a pagamento alle condizioni mostrate salvo annullamento tempestivo.
 
-"**I tuoi contenuti**" indica le foto, il testo, la calligrafia e altro materiale che utilizzi nell'app. Mantieni tutti i diritti che hai sui tuoi contenuti. Non rivendichiamo la proprietà dei tuoi contenuti o delle tue opere d'arte esportate. L'app elabora i tuoi contenuti localmente per fornire le funzionalità che utilizzi.
+Gestisci rinnovo, annullamento e ripristino tramite l’account dello store usato per acquistare. L’annullamento normalmente impedisce il rinnovo successivo. La schermata d’acquisto e le regole dello store spiegano l’accesso nel periodo residuo e l’eventuale diverso trattamento delle prove. **Eliminare l’App o i dati locali non annulla un abbonamento.**
 
-È necessario che tu abbia i diritti e le autorizzazioni necessari per utilizzare i tuoi contenuti. Hai la responsabilità di garantire che il salvataggio, la condivisione, la stampa o la pubblicazione della tua opera sia conforme alla legge applicabile e agli altri diritti di proprietà intellettuale, privacy e altri diritti. L'utilizzo di Framila non chiarisca i diritti nel materiale sottostante.
+Gli acquisti seguono le procedure di fatturazione e rimborso dello store. Restano validi i diritti inderogabili di annullamento, rimborso e garanzia. Le variazioni di prezzo seguono i requisiti di avviso e consenso dello store e la legge applicabile. Le funzioni o i limiti di un piano non attribuiscono diritti a piani futuri o a un uso illimitato.
 
-## 6) Uso accettabile
+## 2. Contenuti dell’utente e uso consentito
 
-Non è possibile utilizzare il Servizio per:
+Conservi i diritti che possiedi su foto, testi, scrittura a mano e altri contenuti aggiunti. L’App li tratta localmente per le funzioni scelte. Devi avere diritti e permessi necessari per usarli, mostrarli, condividerli e stamparli, rispettando privacy e proprietà intellettuale altrui.
 
-- violare la legge o i diritti di un'altra persona, anche mediante frode, molestie illegali o sfruttamento di minori;
-- utilizzare materiale non autorizzato all'uso;
-- introdurre malware o interferire con l'app o i relativi sistemi; oppure
-- bypassare gli abbonamenti o altri controlli di accesso.
+Puoi usare i design inclusi come parte delle opere create ed esportate nell’App, anche per mostrarle, condividerle, stamparle o regalarle. Ciò non trasferisce la proprietà dei materiali dell’App e non ne consente la ridistribuzione come risorse autonome o pacchetti di modelli. La sezione 3 è soggetta a questa autorizzazione.
 
-Le restrizioni alla copia o all'ingegneria inversa sono soggette alla legge applicabile e alla licenza Apple descritta di seguito.
+Non devi usare il Servizio per attività illecite, violare diritti altrui, introdurre malware, interferire con i sistemi associati o aggirare i controlli di accesso a pagamento.
 
-## 7) Proprietà intellettuale
+Perdita del dispositivo, corruzione o rimozione dei dati possono causare la perdita della libreria. Conserva copie separate dei contenuti importanti. Immagini, PDF e video esportati non ripristinano la libreria modificabile. Controlla quali contenuti personali sono visibili prima di condividere, stampare o regalare un’opera.
 
-L'app, il software, i progetti inclusi e il branding appartengono all'operatore di Framila o dei suoi licenziatari. È possibile utilizzare i disegni inclusi in opere d'arte create ed esportate. Ciò non trasferisce la proprietà dei materiali dell'app o permette di ridistribuirli come risorse autonome.
+## 3. Proprietà intellettuale
 
-## 8) Archiviazione locale e servizi di terze parti
+Noi o i nostri licenzianti conserviamo i diritti di proprietà intellettuale esistenti sul software, sulle illustrazioni incluse, sui design delle cornici e delle impaginazioni e sugli elementi del marchio dell’App. L’accesso non trasferisce tali diritti. Non puoi copiare, distribuire, vendere o modificare questi materiali, estrarre il codice sorgente o effettuare reverse engineering, salvo quanto consentito dalla licenza applicabile o da norme inderogabili. Ogni licenza open source applicabile continua a regolare i propri componenti.
 
-L'eliminazione dell'app o dei suoi dati, la perdita del dispositivo, il guasto del sistema o il danneggiamento dello spazio di archiviazione possono causare la perdita della grafica. Mantenere separate le esportazioni di lavori importanti. Le esportazioni PNG e PDF sono opere d'arte finite, non backup che ripristinano una libreria modificabile.
+## 4. Disponibilità, modifiche e sospensione
 
-Le impostazioni di sistema possono includere i dati delle app in un backup Apple o sincronizzare le immagini esportate attraverso le foto. Apple e le destinazioni di condivisione che si sceglie hanno i propri termini e pratiche sulla privacy. Rimaniamo responsabili dei nostri obblighi legali.
+Possiamo aggiornare il Servizio per sicurezza, conformità, compatibilità, manutenzione o ragioni operative, nel rispetto della legge e dei diritti a pagamento dichiarati all’acquisto. Queste disposizioni non eliminano l’accesso descritto sopra alla modifica delle opere salvate e alle esportazioni standard.
 
-## 9) Disponibilità e modifiche del servizio
+Possiamo limitare o sospendere l’accesso nella misura ragionevolmente necessaria per affrontare violazioni sostanziali dei Termini, usi illeciti, rischi di sicurezza o obblighi legali. Possiamo cessare il Servizio per ragioni legali o operative, nel rispetto della legge applicabile e dei diritti per servizi pagati non forniti. Incidenti di sicurezza o attività illecite possono richiedere interventi protettivi immediati.
 
-Le funzionalità potrebbero essere influenzate dalla compatibilità del dispositivo, dallo spazio di archiviazione o dalla disponibilità del servizio Apple. Possiamo aggiornare, modificare o interrompere il Servizio, in conformità alla legge applicabile. Le modifiche sostanziali che influiscono su un abbonamento a pagamento riceveranno qualsiasi avviso o rimedio richiesto dalla legge e dalle procedure applicabili di Apple. Le modifiche alle presenti Condizioni si applicano in modo prospettico, con preavviso o accordo ove richiesto dalla legge.
+Puoi smettere di usare il Servizio in qualsiasi momento. Le regole su proprietà intellettuale, trattamento lecito dei contenuti, pagamenti già dovuti, responsabilità e controversie restano applicabili dopo la cessazione nella misura richiesta dalla loro natura.
 
-## 10) Terminazione
+## 5. Diritti inderogabili e responsabilità
 
-L'utente può interrompere l'utilizzo del Servizio in qualsiasi momento. La licenza può terminare per violazione materiale dei presenti Termini o ai sensi della Apple Standard EULA, fatta salva la legge applicabile.
+**Questi Termini non limitano i diritti inderogabili dei consumatori o sulla privacy, né escludono o limitano responsabilità che non possono essere legalmente escluse o limitate. Tali protezioni prevalgono su qualsiasi disposizione contraria.**
 
-La fine dell'utilizzo o la risoluzione non annullano automaticamente un abbonamento Apple; annullare tramite Apple per interrompere i futuri rinnovi.
+Fatte salve tali protezioni, il Servizio è fornito secondo disponibilità, senza garanzie volontarie aggiuntive di funzionamento ininterrotto, risultati specifici o compatibilità con ogni dispositivo.
 
-## 11) Aspettative di servizio e diritti dei consumatori
+Nei limiti consentiti dalla legge, non rispondiamo di perdite non causate da una nostra violazione, non ragionevolmente prevedibili alla conclusione dell’accordo, o perdite d’impresa derivanti dall’uso personale.
 
-La qualità dell'esportazione dipende dalle foto di origine, dal ritaglio, dalle impostazioni di output e dalle condizioni di stampa. Le dimensioni di esportazione si riferiscono alla larghezza dell'opera d'arte e non aggiungono dettagli alle foto di origine. Non garantiamo un aspetto o un risultato di stampa particolare.
+Per i consumatori nel Regno Unito o in Norvegia, quando consentito dalla legge, il risarcimento per inadempimento contrattuale può essere ridotto dell’importo delle perdite ragionevolmente evitabili.
 
-Nella misura consentita dalla legge, non siamo responsabili per perdite indirette o conseguenti che non erano ragionevolmente prevedibili quando avete accettato i presenti Termini.
+Per gli utenti negli Stati Uniti, e solo nei limiti della legge applicabile alla pretesa, la nostra responsabilità complessiva derivante esclusivamente da negligenza ordinaria nella fornitura di un Servizio a pagamento è limitata agli importi pagati per quel Servizio nei dodici mesi precedenti l’evento da cui nasce la pretesa. Il limite non vale per le responsabilità protette sopra, per un Servizio gratuito o quando sia illegale o iniquo.
 
-Nulla nei presenti Termini limita la garanzia, il rimedio, il diritto al consumatore o la responsabilità che non possono essere legalmente limitati o esclusi, compresa la responsabilità per frode, colpa intenzionale o morte o lesioni personali in caso di divieto di tale limitazione.
+## 6. Modifiche ai Termini e altre disposizioni
 
-## 12) Apple App Store termini
+Possiamo modificare i Termini per riflettere cambiamenti del Servizio, della legge, della sicurezza o dell’organizzazione operativa. Daremo avviso o richiederemo l’accordo quando la legge lo impone. Se non accetti una modifica, smetti di usare il Servizio interessato.
 
-La licenza per l'app è regolata da [Apple Standard End User License Agreement (EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). Questi Termini integrano tale licenza e non la sostituiscono. Lo Standard EULA disciplina qualsiasi conflitto relativo alla licenza dell'app, fatto salvo il diritto obbligatorio.
-
-Il Servizio è fornito dall'operatore di Framila, non Apple. Apple non ha alcun obbligo di fornire manutenzione o supporto per l'app.
-
-## 13) Legge applicabile e termini vari
-
-A meno che la legge applicabile non richieda altrimenti, i presenti Termini sono disciplinati dalle leggi della giurisdizione in cui è stabilito l'operatore di Framila, senza riguardo alle norme di conflitto di legge. Nulla in questi Termini priva l'utente dei diritti obbligatori dei consumatori o dell'accesso ai tribunali disponibili dove vivete.
-
-Se una qualsiasi disposizione è inapplicabile, sarà limitata o rimossa solo nella misura necessaria, e le restanti disposizioni continueranno. Un mancato rispetto di una disposizione non è una deroga.
-
-## 14) Contatto
-
-Se hai domande sui presenti Termini, contatta:
-
-**E-mail:** littoraart@gmail.com
+Se una disposizione non è applicabile, le altre restano valide nei limiti consentiti dalla legge. Il mancato esercizio di un diritto non costituisce rinuncia. Possiamo trasferire i nostri diritti e obblighi nell’ambito di una vendita o cessione lecita dell’App o dell’attività, senza ridurre le tue protezioni contrattuali o i diritti inderogabili. Questi Termini, le informazioni d’acquisto applicabili e la licenza software regolano i rispettivi ambiti.

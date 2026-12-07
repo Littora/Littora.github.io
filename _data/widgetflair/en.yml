@@ -11,13 +11,12 @@ hero:
   - No account
 gallery:
   title: A small space. So many possibilities.
-  body: A favorite moment, your next adventure, a tiny companion. Here are a few favorites
-    from a collection we’ll keep growing with new designs and ideas. Explore the full
-    collection in the app.
-  status: Selected favorites. Discover more in the app.
+  body: This gallery shows a selection of WidgetFlair designs. Explore the full collection
+    in the app.
+  status: Showing featured designs.
   filters:
   - id: all
-    label: All previews
+    label: Featured designs
   - id: clocks
     label: Clocks
   - id: dates
@@ -32,7 +31,7 @@ gallery:
     label: Inspiration
   - id: progress
     label: Progress
-  filter_label: Filter widget collection
+  filter_label: Filter featured widget designs
   category_status: "%category% — selected previews. Discover more in the app."
   image_alt: "%name% — example design rendered by WidgetFlair"
   footnote: These are example designs from the app, shown in English with sample activity
@@ -60,16 +59,12 @@ faq:
   answer: Yes. Browsing, editing, saving, and using your widgets work offline. Purchasing
     or restoring Premium uses Apple’s App Store and needs an internet connection.
     An iCloud-only photo may also need to download before you can use it offline.
-- question: What’s included for free?
-  answer: Start with Studio clock, Soft digital, Calendar tile, Little note, Small
-    victories, Water ritual, Gratitude jar, Pocket companion, Daily perspective, and
-    A little more today. Every palette and Home Screen size is available, and you
-    can preview the full collection for free.
+- question: Can I use WidgetFlair for free?
+  answer: Yes. WidgetFlair is free to use without a subscription. You can create, customize,
+    and add widgets from the free selection, and preview every design in the app.
 - question: What does Premium unlock?
-  answer: Create and customize every design in the full collection, including illustrated
-    clocks, reading progress, playful choices, mood flowers, habit gardens, and more.
-    Premium also includes new Premium designs added while your subscription is active.
-    We’ll continue expanding the collection; we don’t promise a fixed release schedule.
+  answer: With an active Premium subscription, you can create and customize widgets from the
+    full collection. This includes new Premium designs added during your subscription.
 - question: How do I put a widget on my Home Screen?
   answer: Save your design in WidgetFlair first. Touch and hold your Home Screen,
     tap Edit → Add Widget (or +), and choose WidgetFlair. Then touch and hold the
@@ -84,9 +79,6 @@ faq:
     start a focus timer, record a mood, turn a reading page, or pick a little adventure.
     Some entries, such as writing a gratitude note, are edited inside the app. iOS
     controls widget refresh timing.
-- question: What happens if I stop subscribing to Premium?
-  answer: Your saved designs stay in your library, keep working offline, and remain
-    editable. An active Premium subscription is needed to create new Premium designs.
 - question: Which devices and languages are supported?
   answer: WidgetFlair supports iPhone with iOS 17 or later. Choose English, German,
     French, Italian, Japanese, Korean, or Norwegian Bokmål in My widgets → Settings
@@ -205,75 +197,51 @@ closing:
   second_line: feel like you.
   body: A little useful. A little lovely. A little flair.
 templates:
+  worldSakura:
+    description: A carefully composed miniature world, paired with your daily habit streak.
+    name: Sakura sanctuary
   studioClock:
-    name: Studio clock
     description: A timeless face, a fresh palette.
-  digitalClock:
-    name: Soft digital
-    description: The time, beautifully uncomplicated.
-  horizonClock:
-    name: Golden hour
-    description: Your time above a sunlit, paper-cut landscape.
-  windowClock:
-    name: Window hours
-    description: Live time inside a sunlit, illustrated window.
-  worldClock:
-    name: Across time zones
-    description: Stay close, wherever they are.
+    name: Studio clock
+  petFox:
+    description: A companion that grows with each day you show up for your habit.
+    name: Fern the fox
+  lifeWeeks:
+    description: A personal time portrait, measured against the lifespan you choose.
+    name: Life in weeks
+  lifeDashboard:
+    description: Your own daily metrics, beautifully composed. Log them privately offline.
+    name: Life OS
+  cloudClock:
+    description: A soft clay cloud and a beautifully oversized clock.
+    name: Cloud nine
+  galleryBauhaus:
+    description: A rotating exhibition of original procedural art, curated entirely offline.
+    name: Form & function
+  knowledgeTerrarium:
+    description: Plant a little knowledge for every book, idea or learning session you log.
+    name: Terrarium of ideas
   calendar:
-    name: Calendar tile
     description: Your month at a glance.
-  countdown:
-    name: Something to anticipate
-    description: Keep your next good thing close.
-  travelTicket:
-    name: Next stop
-    description: Your next adventure, on a beautifully personal ticket.
-  note:
-    name: Little note
-    description: Words you want to keep in view.
-  checklist:
-    name: Small victories
-    description: A few priorities. A little more clarity.
-  readingShelf:
-    name: Reading shelf
-    description: A bookmark that keeps your reading progress close.
+    name: Calendar tile
   hydration:
-    name: Water ritual
     description: Small sips. A daily rhythm.
-  gratitudeJar:
-    name: Gratitude jar
-    description: Keep one good little moment each day.
-  pocketGarden:
-    name: Pocket garden
-    description: A small habit. A garden that grows with you.
-  moodBloom:
-    name: Mood bloom
-    description: Give today a color. Keep a week of feelings close.
-  pixelPet:
-    name: Pocket companion
-    description: A small pixel friend that reflects how you feel today.
-  decisionPebble:
-    name: Pick a little adventure
-    description: Your possibilities, with a playful little pick.
-  fortuneCookie:
-    name: A little fortune
-    description: Open a small, kind thought for today.
+    name: Water ritual
+  readingShelf:
+    description: A bookmark that keeps your reading progress close.
+    name: Reading shelf
+  keepsakeDays:
+    description: An engraved little keepsake for the days since it began.
+    name: Days to treasure
+  moodSky:
+    description: Sketch your feelings as a little sky, one day at a time.
+    name: Inner weather
   quote:
-    name: Daily perspective
     description: A quiet thought for every day.
-  photo:
-    name: Photo frame
-    description: A favorite photo, always nearby.
-  paperVoyage:
-    name: Paper voyage
-    description: A painted little escape, with words that travel with you.
+    name: Daily perspective
   dayProgress:
-    name: A little more today
     description: Make room for what matters.
-  yearProgress:
-    name: Year in dots
-    description: See the year take shape.
-  waffleDay:
-    name: Waffle day
-    description: Twenty-four little squares. A delicious view of your day.
+    name: A little more today
+  photo:
+    description: A favorite photo, always nearby.
+    name: Photo frame

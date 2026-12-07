@@ -72,17 +72,16 @@ proof:
     body: 위젯 사용
 gallery:
   title: 작은 공간. 무한한 가능성.
-  body: 좋아하는 순간, 다음 여행, 작은 친구. 새로운 디자인과 아이디어로 채워 갈 컬렉션에서 몇 가지를 골랐어요. 전체 컬렉션은 앱에서 만나
-    보세요.
-  status: 엄선한 미리보기입니다. 앱에서 더 만나 보세요.
-  filter_label: 위젯 컬렉션 필터
+  body: 이 갤러리에서는 WidgetFlair 위젯 디자인 중 일부를 소개해요. 전체 컬렉션은 앱에서 둘러볼 수 있어요.
+  status: 추천 디자인을 표시하고 있어요.
+  filter_label: 추천 위젯 디자인 필터
   category_status: "%category% — 엄선한 미리보기입니다. 앱에서 더 만나 보세요."
   image_alt: "%name% — WidgetFlair로 렌더링한 예시 디자인"
   footnote: 앱의 예시 디자인을 영어로 표시하며 샘플 활동과 콘텐츠를 사용합니다. 소형, 중형, 대형으로 꾸밀 수 있고, 호환 디자인은 잠금
     화면에도 사용할 수 있어요.
   filters:
   - id: all
-    label: 전체 미리보기
+    label: 추천 디자인
   - id: clocks
     label: 시계
   - id: dates
@@ -98,78 +97,54 @@ gallery:
   - id: progress
     label: 진행 상황
 templates:
+  worldSakura:
+    description: 정성껏 구성한 작은 세계에 매일의 습관 연속 기록을 담습니다.
+    name: 벚꽃 안식처
   studioClock:
+    description: 시간을 초월한 디자인, 새로운 색감.
     name: 스튜디오 시계
-    description: 변치 않는 시계판에 산뜻한 색감을.
-  digitalClock:
-    name: 부드러운 디지털
-    description: 시간을 아름답고 간결하게.
-  horizonClock:
-    name: 골든 아워
-    description: 햇살 비치는 종이 풍경 위에 나의 시간을.
-  windowClock:
-    name: 창가의 시간
-    description: 햇살 가득한 그림 속 창문에 현재 시간을.
-  worldClock:
-    name: 시간대를 넘어서
-    description: 어디에 있든, 소중한 사람을 가까이.
+  petFox:
+    description: 습관을 실천하는 날마다 함께 자라는 친구입니다.
+    name: 여우 펀
+  lifeWeeks:
+    description: 직접 정한 수명을 기준으로 삶의 시간을 그립니다.
+    name: 주 단위로 보는 삶
+  lifeDashboard:
+    description: 일상의 수치를 아름답게 담습니다. 오프라인에서 비공개로 기록하세요.
+    name: Life OS
+  cloudClock:
+    description: 부드러운 점토 구름과 시원하게 큰 시계.
+    name: 구름 위의 시간
+  galleryBauhaus:
+    description: 독창적인 절차적 예술 작품을 완전한 오프라인으로 번갈아 전시합니다.
+    name: 형태와 기능
+  knowledgeTerrarium:
+    description: 책과 아이디어, 학습 시간을 기록할 때마다 작은 지식을 심어 보세요.
+    name: 아이디어 테라리움
   calendar:
-    name: 달력 타일
     description: 이번 달을 한눈에.
-  countdown:
-    name: 기다리는 날
-    description: 다음 행복한 순간을 가까이 두세요.
-  travelTicket:
-    name: 다음 행선지
-    description: 나만의 티켓에 담는 다음 모험.
-  note:
-    name: 작은 메모
-    description: 곁에 두고 싶은 말.
-  checklist:
-    name: 작은 성취
-    description: 몇 가지 우선순위로 한결 또렷하게.
-  readingShelf:
-    name: 독서 선반
-    description: 독서 진행을 곁에 두는 책갈피.
+    name: 달력 타일
   hydration:
-    name: 물 마시기
-    description: 조금씩 마시며 만드는 매일의 리듬.
-  gratitudeJar:
-    name: 감사 항아리
-    description: 매일 작지만 좋은 순간 하나를 담아요.
-  pocketGarden:
-    name: 주머니 정원
-    description: 작은 습관과 함께 자라는 정원.
-  moodBloom:
-    name: 기분 꽃
-    description: 오늘에 색을 입히고, 일주일의 마음을 곁에.
-  pixelPet:
-    name: 주머니 친구
-    description: 오늘의 기분을 비추는 작은 픽셀 친구.
-  decisionPebble:
-    name: 작은 모험 고르기
-    description: 나의 선택지에 더하는 작은 재미.
-  fortuneCookie:
-    name: 작은 포춘 쿠키
-    description: 오늘을 위한 다정한 한마디를 열어 보세요.
+    description: 조금씩 마시는 일상의 리듬.
+    name: 수분 루틴
+  readingShelf:
+    description: 독서 진행 상황을 가까이 두는 책갈피.
+    name: 독서 책장
+  keepsakeDays:
+    description: 시작된 날부터의 시간을 새긴 작은 기념품.
+    name: 간직할 날들
+  moodSky:
+    description: 하루하루의 감정을 작은 하늘로 그려보세요.
+    name: 마음의 날씨
   quote:
+    description: 매일 함께하는 조용한 생각.
     name: 오늘의 생각
-    description: 매일을 위한 고요한 생각.
-  photo:
-    name: 사진 액자
-    description: 좋아하는 사진을 언제나 가까이.
-  paperVoyage:
-    name: 종이 여행
-    description: 작은 그림 속 여행과 함께하는 말들.
   dayProgress:
-    name: 오늘 조금 더
-    description: 소중한 것에 자리를 내어 주세요.
-  yearProgress:
-    name: 점으로 보는 일 년
-    description: 일 년이 채워지는 모습을 지켜봐요.
-  waffleDay:
-    name: 와플 같은 하루
-    description: 스물네 개의 작은 칸으로 맛있게 보는 하루.
+    description: 소중한 것을 위한 시간을 만들어요.
+    name: 오늘을 조금 더
+  photo:
+    description: 좋아하는 사진을 늘 가까이.
+    name: 사진 액자
 offline:
   title: 보기에도 예쁘게.
   second_line: 어디서나 함께.
@@ -226,12 +201,12 @@ faq:
 - question: WidgetFlair는 오프라인으로 작동하나요?
   answer: 네. 위젯 둘러보기, 편집, 저장, 사용은 오프라인으로 가능합니다. Premium 구매나 복원은 Apple의 App Store를
     사용하므로 인터넷 연결이 필요해요. iCloud에만 있는 사진도 오프라인 사용 전에 다운로드해야 할 수 있습니다.
-- question: 무료로 무엇을 사용할 수 있나요?
-  answer: 스튜디오 시계, 부드러운 디지털, 달력 타일, 작은 메모, 작은 성취, 물 마시기, 감사 항아리, 주머니 친구, 오늘의 생각, 오늘
-    조금 더로 시작하세요. 모든 팔레트와 홈 화면 크기를 사용할 수 있고, 전체 컬렉션을 무료로 미리 볼 수 있어요.
+- question: WidgetFlair를 무료로 사용할 수 있나요?
+  answer: 네. 구독 없이 WidgetFlair를 무료로 사용할 수 있어요. 무료 디자인을 골라 위젯을 만들고 꾸며 추가할 수 있으며, 앱에서 모든 디자인을
+    미리 볼 수 있어요.
 - question: Premium은 무엇을 제공하나요?
-  answer: 그림 시계, 독서 진행, 재미있는 선택, 기분 꽃, 습관 정원 등 전체 컬렉션의 모든 디자인을 만들고 꾸밀 수 있어요. 구독이 활성화된
-    동안 추가되는 새 Premium 디자인도 포함됩니다. 컬렉션을 계속 확장하지만 정해진 출시 일정은 약속하지 않습니다.
+  answer: Premium을 구독하는 동안에는 컬렉션의 모든 디자인으로 위젯을 만들고 꾸밀 수 있어요. 구독 기간 중에 추가되는 새 Premium 디자인도
+    포함돼요.
 - question: 홈 화면에 위젯을 어떻게 추가하나요?
   answer: 먼저 WidgetFlair에서 디자인을 저장하세요. 홈 화면을 길게 누르고 편집 → 위젯 추가(또는 +)를 탭해 WidgetFlair를
     선택하세요. 추가한 위젯을 길게 누르고 위젯 편집에서 저장한 디자인을 고르세요. 앱에서 저장만 해서는 자동으로 추가되지 않습니다.
@@ -241,9 +216,6 @@ faq:
 - question: 위젯에서 직접 조작할 수 있나요?
   answer: 호환 디자인에서 물 마시기, 할 일 완료, 습관 기록, 집중 타이머 시작, 기분 기록, 독서 페이지 넘기기, 작은 모험 고르기를
     할 수 있어요. 감사 메모 작성 등 일부 입력은 앱에서 편집합니다. 위젯 새로 고침 시점은 iOS가 관리합니다.
-- question: Premium 구독을 중단하면 어떻게 되나요?
-  answer: 저장한 디자인은 보관함에 남아 오프라인으로 작동하고 계속 편집할 수 있어요. 새 Premium 디자인을 만들려면 활성 Premium
-    구독이 필요합니다.
 - question: 지원하는 기기와 언어는 무엇인가요?
   answer: WidgetFlair는 iOS 17 이상인 iPhone을 지원합니다. 내 위젯 → 설정 → 앱 언어에서 영어, 독일어, 프랑스어,
     이탈리아어, 일본어, 한국어, 노르웨이어 보크몰을 선택하거나 시스템 언어를 따를 수 있어요.

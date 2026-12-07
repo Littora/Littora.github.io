@@ -1,5 +1,8 @@
 {% assign app = site.data.widgetflair.app %}
 {% include widgetflair/locale.html %}
+{% assign showcase = site.data.widgetflair.showcase %}
+{% assign preview_root = '/assets/widgetflair/previews/' %}
+{% assign water_frames = showcase.water.goal | minus: showcase.water.initial | plus: 2 %}
 <main id="main-content">
   <section class="wf-hero wf-shell" aria-labelledby="wf-hero-title">
     <div class="wf-hero__copy">
@@ -13,15 +16,15 @@
     </div>
     <div class="wf-hero__studio" aria-label="{{ wf_copy.preview.label | escape }}">
       <div class="wf-stage">
-        <div class="wf-stage__clock">{% include widgetflair-widget-preview.html kind='studioClock' palette='butter' live=true label=wf_copy.preview.clock_label %}</div>
-        <div class="wf-stage__quote">{% include widgetflair-widget-preview.html kind='quote' palette='lavender' label=wf_copy.preview.quote_label %}</div>
-        <div class="wf-stage__note">{% include widgetflair-widget-preview.html kind='note' palette='cream' wide=true label=wf_copy.preview.note_label %}</div>
-        <div class="wf-stage__water">{% include widgetflair-widget-preview.html kind='hydration' palette='lavender' interactive=true %}</div>
+        <div class="wf-stage__clock">{% include widgetflair/widget-preview.html root=preview_root kind='clock' frames=showcase.palettes.size label=wf_copy.preview.clock_label %}</div>
+        <div class="wf-stage__quote">{% include widgetflair/widget-preview.html root=preview_root kind='quote' width=510 label=wf_copy.preview.quote_label %}</div>
+        <div class="wf-stage__note">{% include widgetflair/widget-preview.html root=preview_root kind='note' width=1080 label=wf_copy.preview.note_label %}</div>
+        <div class="wf-stage__water">{% include widgetflair/widget-preview.html root=preview_root kind='water' frames=water_frames interactive=true %}</div>
       </div>
       <div class="wf-palette-controls" data-wf-palettes>
-        <div><span>{{ wf_copy.preview.try_color }}</span><strong data-wf-palette-name>{{ wf_copy.palettes.butter }}</strong></div>
+        <div><span>{{ wf_copy.preview.try_color }}</span><strong data-wf-palette-name>{{ wf_copy.palettes[showcase.palettes.first.id] }}</strong></div>
         <div class="wf-swatches" role="group" aria-label="{{ wf_copy.preview.choose_palette | escape }}">
-          {% for palette in app.palettes %}<button type="button" data-wf-palette="{{ palette.id }}" data-wf-palette-label="{{ wf_copy.palettes[palette.id] | escape }}" style="--swatch:{{ palette.color }}" aria-label="{{ wf_copy.preview.palette_label | replace: '%color%', wf_copy.palettes[palette.id] | escape }}" aria-pressed="{% if palette.id == 'butter' %}true{% else %}false{% endif %}" title="{{ wf_copy.palettes[palette.id] | escape }}"><span></span></button>{% endfor %}
+          {% for palette in showcase.palettes %}<button type="button" data-wf-palette="{{ forloop.index0 }}" data-wf-palette-label="{{ wf_copy.palettes[palette.id] | escape }}" style="--swatch:{{ palette.color }}" aria-label="{{ wf_copy.preview.palette_label | replace: '%color%', wf_copy.palettes[palette.id] | escape }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}" title="{{ wf_copy.palettes[palette.id] | escape }}"><span></span></button>{% endfor %}
         </div>
       </div>
       <p class="wf-preview-note">{{ wf_copy.preview.note }}</p>
@@ -38,12 +41,12 @@
       <p class="wf-collection__count" role="status" aria-live="polite" data-wf-filter-status data-wf-all-status="{{ wf_copy.gallery.status | escape }}" data-wf-category-status="{{ wf_copy.gallery.category_status | escape }}">{{ wf_copy.gallery.status }}</p>
     </div>
     <div class="wf-gallery" data-wf-gallery>
-      {% for template in app.featured_templates %}
+      {% for template in showcase.templates %}
         {% assign template_copy = wf_copy.templates[template.id] %}
         <article class="wf-gallery-card" data-wf-category="{{ template.category }}">
-          <div class="wf-gallery-card__preview"><img src="{{ template.preview | relative_url }}" width="510" height="510" alt="{{ wf_copy.gallery.image_alt | replace: '%name%', template_copy.name | escape }}" loading="lazy" decoding="async"></div>
-          <div class="wf-gallery-card__heading"><h3>{{ template_copy.name }}</h3><span class="wf-access{% if template.premium %} wf-access--premium{% endif %}">{% if template.premium %}{{ wf_copy.common.premium }}{% else %}{{ wf_copy.common.free }}{% endif %}</span></div>
-          <p>{{ template_copy.description }}</p>
+          <div class="wf-gallery-card__preview"><img src="{{ preview_root | append: template.id | append: '.png' | relative_url }}" width="510" height="510" alt="{{ wf_copy.gallery.image_alt | replace: '%name%', template_copy.name | escape }}" loading="lazy" decoding="async"></div>
+          <div class="wf-gallery-card__heading"><h3>{{ template_copy.name | escape }}</h3><span class="wf-access{% if template.premium %} wf-access--premium{% endif %}">{% if template.premium %}{{ wf_copy.common.premium }}{% else %}{{ wf_copy.common.free }}{% endif %}</span></div>
+          <p>{{ template_copy.description | escape }}</p>
         </article>
       {% endfor %}
     </div>

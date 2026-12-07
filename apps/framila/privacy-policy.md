@@ -14,75 +14,74 @@ image:
 
 # Framila Privacy Policy
 
-Framila is an iOS app for framing photos and adding stories, dates and handwriting to personal artwork. In this Privacy Policy, "**we**," "**us**" and "**our**" refer to the operator of Framila. This Policy explains how information is handled when you use the app or contact us. We will provide notice before material changes to information handling where required by law.
+Effective date: 2026-12-10
 
-## 1) Privacy highlights
+This policy explains how Framila (the **App**), its local artwork features and related support (the **Service**) handle information.
 
-- **No account required.** You do not need to provide a name, phone number or email address to use the app.
-- **Local processing and storage.** Photos, stories and handwriting are processed on your device. The app does not upload your artwork to us or use remote image-processing services.
-- **No advertising or tracking.** The app has no advertising or third-party analytics SDKs. We do not sell personal information or share it for targeted advertising.
-- **Saving and sharing are your choice.** Content leaves the app when you choose a system export or sharing action, or through your device's backup settings.
-- **Apple handles purchases.** Apple processes payments and subscription verification. These services may require an internet connection.
+Framila's operator and data controller is YOUGEN NAN.
 
-## 2) Information Framila handles
+Privacy contact: [littoraart@gmail.com](mailto:littoraart@gmail.com)
 
-### A) Information stored on your device
+## 1. Information and purposes
 
-The app stores imported photo copies, artwork settings, titles, names, date labels, stories, places, handwriting, timestamps and favorite status in its local library. It also stores preferences such as language, appearance and onboarding status.
+### On-device content
 
-Framila does not provide its own cloud sync or online artwork library. iOS backups may include app data according to your settings.
+Framila works without an App account. Selected photo copies, artwork titles, captions, dates, stories, places you type, handwriting drawings, frame and layout choices, favourites and creation and editing dates are processed and stored on your device to create and manage your artwork. The App also stores language, appearance and onboarding settings.
 
-### B) Photos, permissions and sharing
+The App does not send your artwork to us or operate a developer-hosted cloud library. It has no advertising, tracking or built-in usage analytics service. A place entered in a story is your text; the App does not obtain your device's location. It does not request camera, microphone or contacts access.
 
-The system photo picker gives the app access to the photos you select. Saving an export to Photos requires permission to add images. You can change permissions in iOS Settings and use system sharing instead of saving to Photos.
+### Photos, exports and sharing
 
-Place names are entered by you; the app does not request device location access. Photos stored only in iCloud must be downloaded before they can be used offline. Exported files and sharing destinations are subject to your choices and the destination's privacy practices.
+The system photo picker supplies only the photos you select. The App prepares local photo copies without changing your originals. Photos held only in your system photo cloud must first be available on the device; downloading them can require a connection to the device platform.
 
-### C) Technical information
+Artwork is rendered locally into images, PDFs or silent flip videos, including temporary export files. An export can contain your photos, names, dates, story, place and handwriting, including the back of the artwork. Review both sides before sharing. Saving images or videos to your photo library requests add-only permission; sharing or saving to Files uses the system share sheet and your chosen destination.
 
-The app does not send artwork or usage analytics to us. Apple may process purchase, device or diagnostic information under its own policies and your settings. When you open an external link, your browser sends standard network information to that website, whose privacy practices apply.
+### Purchases and platform services
 
-### D) Purchases and support
+The device marketplace processes payment. The App reads verified transaction and entitlement information on your device to enable, restore and update Premium access. We do not receive your full payment-card details. Purchases, restoration and obtaining current prices require a connection to the marketplace. System-level diagnostics and store reports are governed by the platform's settings and privacy terms.
 
-The app uses Apple's StoreKit to read subscription information, including product identifiers, transaction status and expiration information, on your device. We do not receive your full payment-card details.
+### Support correspondence
 
-If you contact us, we receive your email address, message, attachments and other information you choose to provide. Please include only information needed for your request.
+If you contact us by email or an external support channel you choose, we receive the contact or account details, messages, attachments and other information you provide. We use these to respond, resolve issues and handle applicable legal requests. Contacting us is optional; we may be unable to resolve an enquiry without the information needed to understand it. Please include only what is necessary.
 
-## 3) How we use information
+## 2. Recipients and processing locations
 
-On-device information is used to create, edit, organize and export artwork, remember preferences and enable subscription features.
+Your chosen sharing destinations and the device platform handle exported files, photo downloads, purchases and any device backups under their own terms and your settings. Our email service and any external support platform you choose deliver and store correspondence. Opening a web link connects your browser to the destination website under that site's privacy practices.
 
-Information you send us is used to respond to your request, resolve issues, keep necessary records and meet legal obligations. Where applicable, we rely on performing our agreement with you, our legitimate interests in providing support and resolving disputes, or compliance with law. We obtain consent where required and do not use support messages for advertising.
+Local artwork content is processed on your device. Support correspondence and independently used platform services may be processed in countries where the operator or relevant service operates. For international transfers for which we are responsible, we use the safeguards required by applicable law.
 
-## 4) When information is shared
+Information may also be disclosed where required by law, or where permitted by law and necessary to protect the Service, address unlawful activity, or establish, exercise or defend legal claims. Such a disclosure remains subject to applicable privacy law.
 
-- **Your artwork:** the app does not send it to us. You control exports and sharing; Apple backups depend on your settings.
-- **Apple:** purchases, system backups and Photos services are handled under [Apple's privacy policy](https://www.apple.com/legal/privacy/).
-- **Support providers:** our email provider processes support messages to deliver and store correspondence.
-- **Legal disclosures:** information held by us may be disclosed when reasonably necessary to comply with law or protect legal rights and safety.
+## 3. Retention and removal
 
-## 5) Retention and deletion
+Your saved artwork remains in the local library until you delete its records or the App's data, subject to device storage and the App's library limits. Subscription expiry does not delete saved artwork.
 
-Local artwork is kept until you delete it in the app, delete the app or its data, or the device removes the data. Offloading the app may retain its data. Deleting an artwork does not delete the original photo, exported copies or separate backups; manage those through the relevant system or service.
+Deleting an artwork removes its record from the library and initiates removal of its associated imported photo copies and handwriting file. It does not delete original photos, exported or shared files, or separate device backups. Offloading the App may preserve its data. The App does not provide hosted backup, cloud synchronisation or remote recovery of the editable library.
 
-We keep support correspondence only as long as reasonably needed to handle the request, follow up, resolve disputes or meet legal requirements. Apple retains purchase records under its own policies and legal obligations.
+We retain support correspondence only as long as reasonably needed to handle the request, follow up, resolve disputes or meet legal requirements. The marketplace retains its purchase records under its own policies and legal obligations.
 
-We cannot access your local artwork remotely; you manage it directly in the app.
+## 4. Your choices and legal rights
 
-Depending on applicable law, you may request access, correction, deletion or portability of information we hold, restrict or object to processing, withdraw consent, or complain to your local privacy authority. Contact us using the address below. Withdrawal does not affect earlier lawful processing. For Apple's records, contact Apple.
+Edit or delete saved artwork in **Collection**. Manage original photos, exported files and device backups separately through the relevant system controls. You can manage permission to add items to your photo library in device settings; revoking it does not remove files already saved. Your device's app-management controls determine whether removing the App also removes its data.
 
-## 6) International processing and security
+Use the marketplace account used to purchase Premium to manage or cancel subscriptions. We cannot remotely access or edit your on-device artwork library.
 
-Artwork is processed locally. Email providers, Apple and services you choose may process information in other countries. Where we control an international transfer of personal information, we apply safeguards required by applicable law.
+Depending on the law that applies to you and the information concerned, your rights may include access and a copy, correction, deletion, restriction of or objection to processing, portability, withdrawal of consent, and an appeal against a decision on a privacy request. These rights are subject to the conditions and exceptions in that law. Withdrawal does not affect processing lawfully carried out before withdrawal.
 
-We take reasonable measures to protect information we hold. The security of on-device content also depends on your device and settings; no storage or transmission method is completely secure.
+Email the privacy contact above to exercise an applicable right, raise a privacy complaint, or submit any appeal provided by law. You may also complain to your competent privacy regulator.
 
-## 7) Children's privacy
+## 5. Additional regional information
 
-Framila is a general-audience app. When children use the app, their photos, stories and handwriting are processed and stored on the device and are not uploaded to us.
+For correspondence subject to the GDPR or UK GDPR, we rely on performance of a contract where needed to handle a contractual enquiry, our legitimate interests in providing support and resolving issues where your rights and interests do not override them, or compliance with law for statutory requests and required records. Where a law separately requires consent, we obtain it for that processing.
 
-## 8) Contact
+**Right to object:** For that correspondence, you may object to processing based on our legitimate interests on grounds relating to your particular situation. Email the privacy contact above.
 
-If you have questions or requests related to privacy, contact:
+## 6. Security and age eligibility
 
-**Email:** littoraart@gmail.com
+Local artwork is held in the App's device storage. Protect your device and review the personal content included in exports. No storage or transmission method guarantees absolute security.
+
+Framila is a general-audience creative tool. It does not require an account or ask for a child's identity to provide its local features. Include only information necessary for an enquiry when contacting us about a child.
+
+## 7. Changes
+
+We provide notice and obtain consent for changes where required by applicable law.

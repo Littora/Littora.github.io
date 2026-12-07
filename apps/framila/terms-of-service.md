@@ -14,104 +14,82 @@ image:
 
 # Framila Terms of Service
 
-**Last updated:** October 9, 2026
+Effective date: 2026-12-10
 
-These Terms of Service ("**Terms**") govern your use of the Framila iOS application (the "**Service**"). "**We**," "**us**" and "**our**" refer to the operator of Framila.
+These Terms govern Framila and the associated services described below (the **Service**), provided by **YOUGEN NAN** (**we**, **us**, **our**). You must agree to these Terms to use the Service. If you do not agree, do not use it.
 
-By downloading or using the Service, you agree to these Terms. If you do not agree, do not use the Service. Our [Privacy Policy]({{ '/apps/framila/privacy-policy/' | relative_url }}) explains how information is handled.
+Contact: [littoraart@gmail.com](mailto:littoraart@gmail.com)
 
-## 1) Eligibility
+## 1. Eligibility and service scope
 
-You must be legally able to agree to these Terms, or have a parent or legal guardian agree where required. You may use the Service only where lawful and available.
+You must be legally able to agree to these Terms, or have a parent or legal guardian agree where required. You may use the Service only where lawful and in accordance with the applicable marketplace rules.
 
-## 2) The Service
+The software licence supplied with the App through the device marketplace governs your licence to the software. These Terms supplement that licence and do not replace it or override its usage rules. Our [Privacy Policy](https://littora.art/apps/framila/privacy-policy/) explains information handling. Accepting these Terms does not replace any separate consent required by privacy law.
 
-Framila lets you frame photos, add text and handwriting, combine two photos, and save or export digital artwork.
+Framila lets you turn one or two photos into digital keepsakes with frames, mats, margins, text and handwriting. Save editable artwork in a local library or export images, a front-and-back PDF, a gift-card image or a silent flip video. Available formats depend on the App version, device and operating system. The Service supplies digital tools and files, not physical framing, printing or delivery.
 
-- No Framila account is required.
-- Creating, editing, local saving and exporting work offline. Apple purchases, restoration and some subscription verification require a connection; iCloud-only photos must first be downloaded.
-- Your artwork library is stored on your device. Framila does not provide its own cloud sync or online recovery.
-- Frames and paper textures are digital designs. Framila does not supply physical frames, printing or delivery.
+Creating, editing, local saving and exporting work offline. Marketplace transactions and current product information require a connection; the platform may also connect to verify subscriptions. Cloud-only photos must first be downloaded. Restoring a purchase restores eligible paid access, not your artwork library.
 
-## 3) Free access and Framila Premium
+### Free access and Premium
 
-Framila includes single-photo framing, personalization and stories on the back without a subscription, using the styles and export options available in the app.
+The App identifies free and Premium designs. You can preview designs before subscribing. Free features include single-photo artwork, selected frames, text, back stories and handwriting, and standard-resolution exports. Monthly and yearly Premium plans provide the same access to Premium frames, two-photo artwork and higher-resolution exports. Paid access begins after purchase verification.
 
-Framila Premium provides additional frame styles, two-photo artwork and higher-resolution export options. Each plan's features, limits, price and billing period are described in the app before purchase and form part of the subscription offer. Changes affecting a paid subscription remain subject to applicable law.
+After a subscription expires, saved artwork remains editable using its existing frame and one- or two-photo configuration, and remains exportable at standard resolution. Saving a new artwork with a Premium frame or two-photo configuration, switching to a Premium frame not retained by that artwork, or enabling a new two-photo configuration requires active Premium access. Higher-resolution exports always require active Premium access.
 
-Saved Premium artwork remains editable and available for standard export after a subscription expires. Creating new Premium designs and using higher-resolution export options require active access. Local storage remains subject to device capacity and the app's library limits.
+New Premium designs made available in App updates are included during an active subscription. No particular release schedule is promised. Features and limits shown before purchase form part of the offer.
 
-## 4) Subscriptions and payments
+### Purchases through the Japanese storefront
 
-Subscriptions are auto-renewing in-app purchases through Apple.
+The service provider is **YOUGEN NAN**. For pre-purchase enquiries and requests for the operator's business address and telephone number, email [littoraart@gmail.com](mailto:littoraart@gmail.com). We provide these details promptly on request, in time for your purchase decision.
 
-- Apple charges your Apple Account when you confirm a purchase. The purchase screen shows the localized price, billing period and any applicable offer.
-- Subscriptions renew automatically unless canceled at least 24 hours before the current period ends. Apple may charge for renewal within 24 hours before that period ends.
-- You can manage or cancel in your Apple Account subscription settings. Cancellation normally takes effect at the end of the paid period.
-- Restore purchases checks for an eligible entitlement with Apple; it does not restore your artwork library.
-- Apple handles billing and refund requests under its policies, without limiting applicable statutory rights. Any trial or offer is governed by the terms shown at purchase.
+### Export and printing limitations
 
-Deleting the app does not cancel a subscription.
+Export quality depends on the original photo, crop, chosen resolution, device and output settings. A higher-resolution export cannot recover detail missing from the original. Screen previews may differ from printed colours, margins or appearance. Check the exported file and your print settings before ordering or making a print.
 
-## 5) Your content and artwork
+### Marketplace subscriptions and purchases
 
-"**Your Content**" means the photos, text, handwriting and other material you use in the app. You retain any rights you have in Your Content. We do not claim ownership of Your Content or your exported artwork. The app processes Your Content locally to provide the features you use.
+The price, billing period, features, limits and any offer conditions displayed before purchase form part of the purchase terms. An auto-renewing subscription renews and is charged through your marketplace account unless cancelled before the applicable renewal deadline. A trial or introductory offer, if offered, converts to the displayed paid terms unless cancelled in time.
 
-You must have the rights and permissions needed to use Your Content. You are responsible for ensuring that saving, sharing, printing or publishing your artwork complies with applicable law and others' intellectual-property, privacy and other rights. Using Framila does not clear rights in the underlying material.
+Manage renewal, cancellation and purchase restoration through the marketplace account used to buy. Cancellation generally stops the next renewal; the purchase screen and marketplace rules explain access during the remaining period and any different treatment of trials. **Deleting the App or local data does not cancel a subscription.**
 
-## 6) Acceptable use
+Marketplace purchases use that marketplace's billing and refund procedures. Mandatory cancellation, refund and consumer guarantee rights remain available. Price changes follow the marketplace's notice and consent requirements and applicable law. Features or limits shown for one paid plan do not create an entitlement to future plans or to unlimited use.
 
-You may not use the Service to:
+## 2. Your content and permitted use
 
-- violate law or another person's rights, including through fraud, unlawful harassment or exploitation of minors;
-- use material you are not authorized to use;
-- introduce malware or interfere with the app or related systems; or
-- bypass subscriptions or other access controls.
+You retain any rights you have in the photos, text, handwriting and other content you add. The App processes that content locally to provide the functions you choose. You must have the rights and permissions needed to use, display, share and print it, and respect others' privacy and intellectual property rights.
 
-Restrictions on copying or reverse engineering are subject to applicable law and the Apple license described below.
+You may use the bundled designs as part of artwork you create and export through the App, including displaying, sharing, printing or giving that artwork. This does not transfer ownership of the App's materials or permit their redistribution as standalone assets or template packs. Section 3 is subject to this permission.
 
-## 7) Intellectual property
+You must not use the Service for unlawful activity, violate another person's rights, introduce malware, interfere with related systems or bypass paid-access controls.
 
-The app, software, included designs and branding belong to the operator of Framila or its licensors. You may use the included designs in artwork you create and export. This does not transfer ownership of the app's materials or permit redistributing them as standalone assets.
+Device loss, corruption or removal of App data can cause loss of your library. Keep separate copies of important content. Exported images, PDFs and videos do not restore the editable artwork library. Check what personal content is visible before sharing, printing or giving an artwork.
 
-## 8) Local storage and third-party services
+## 3. Intellectual property
 
-Deleting the app or its data, device loss, system failure or storage corruption may cause loss of artwork. Keep separate exports of important work. PNG and PDF exports are finished artwork, not backups that restore an editable library.
+We or our licensors retain the intellectual property rights that exist in the App's software, bundled artwork, frame and layout designs and branding. Access does not transfer those rights. You may not copy, distribute, sell or modify those materials, extract the software's source code, or reverse engineer it except as permitted by the applicable software licence or mandatory law. Any applicable open source licence continues to govern its own components.
 
-Your system settings may include app data in an Apple backup or sync exported images through Photos. Apple and sharing destinations you choose have their own terms and privacy practices. We remain responsible for our own legal obligations.
+## 4. Availability, changes and suspension
 
-## 9) Service availability and changes
+We may update the Service for security, legal compliance, compatibility, maintenance or operational reasons, subject to applicable law and the paid entitlements disclosed at purchase. These provisions do not remove the saved-artwork editing and standard-export access described above.
 
-Features may be affected by device compatibility, storage or Apple service availability. We may update, modify or discontinue the Service, subject to applicable law. Material changes affecting a paid subscription will receive any notice or remedy required by law and Apple's applicable procedures. Changes to these Terms apply prospectively, with notice or agreement where required by law.
+We may restrict or suspend access to the extent reasonably necessary to address a material breach of these Terms, unlawful use, a security risk, or a legal requirement. We may discontinue the Service for legal or operational reasons, subject to applicable law and rights concerning unprovided paid services. Immediate protective action may be necessary for a security incident or unlawful activity.
 
-## 10) Termination
+You may stop using the Service at any time. Rules concerning intellectual property, lawful content processing, any accrued payment obligations, liability and disputes continue to apply to the extent their nature requires after use ends.
 
-You may stop using the Service at any time. Your license may end for a material breach of these Terms or under the Apple Standard EULA, subject to applicable law.
+## 5. Statutory rights and liability
 
-Ending use or termination does not automatically cancel an Apple subscription; cancel through Apple to stop future renewals.
+**Nothing in these Terms limits your mandatory consumer or privacy rights, or excludes or limits liability that cannot lawfully be excluded or limited. These protections prevail over any conflicting term.**
 
-## 11) Service expectations and consumer rights
+Subject to those protections, the Service is provided on an "as available" basis without additional voluntary guarantees of uninterrupted operation, a particular result, or compatibility with every device.
 
-Export quality depends on the source photos, crop, output settings and printing conditions. Export sizes refer to artwork width and do not add detail to the source photos. We do not guarantee a particular appearance or print result.
+To the extent permitted by applicable law, we are not liable for a loss that was not caused by our breach, was not reasonably foreseeable when the agreement was made, or is a business loss arising from personal use of the Service.
 
-To the extent permitted by law, we are not responsible for indirect or consequential losses that were not reasonably foreseeable when you agreed to these Terms.
+For consumers in the United Kingdom or Norway, where applicable law permits, damages for breach of contract may be reduced by the amount of loss you could reasonably have avoided.
 
-Nothing in these Terms limits any warranty, remedy, consumer right or liability that cannot legally be limited or excluded, including liability for fraud, willful misconduct or death or personal injury where such limitation is prohibited.
+For users in the United States, and only to the extent permitted by the law applicable to the claim, our total liability arising solely from ordinary negligence in providing a paid Service is limited to the fees you paid for that Service in the 12 months before the event giving rise to the claim. This limit does not apply to the protected liabilities above, to a free Service, or where it would be unlawful or unconscionable.
 
-## 12) Apple App Store terms
+## 6. Changes to these Terms and other provisions
 
-The license to the app is governed by [Apple's Standard End User License Agreement (EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). These Terms supplement that license and do not replace it. The Standard EULA governs any conflict concerning the app license, subject to mandatory law.
+We may update these Terms to reflect changes in the Service, law, security requirements or operating arrangements. We provide notice or obtain agreement where required by applicable law. If you disagree with a change, stop using the affected Service.
 
-The Service is provided by the operator of Framila, not Apple. Apple has no obligation to provide maintenance or support for the app.
-
-## 13) Governing law and miscellaneous terms
-
-Unless applicable law requires otherwise, these Terms are governed by the laws of the jurisdiction in which the operator of Framila is established, without regard to conflict-of-law rules. Nothing in these Terms deprives you of mandatory consumer rights or access to courts available where you live.
-
-If any provision is unenforceable, it will be limited or removed only to the extent necessary, and the remaining provisions will continue. A failure to enforce a provision is not a waiver.
-
-## 14) Contact
-
-If you have questions about these Terms, contact:
-
-**Email:** littoraart@gmail.com
+If a provision cannot be enforced, the remainder applies to the extent permitted by law. Failure to enforce a right is not a waiver. We may transfer our rights and obligations with a lawful sale or transfer of the App or business, provided this does not reduce your contractual protections or mandatory rights. These Terms, applicable purchase disclosures and the software licence govern their respective subjects.

@@ -79,6 +79,7 @@
     });
   }
 
+  const clock = document.querySelector(".wf-widget--clock");
   const paletteControls = document.querySelector("[data-wf-palettes]");
   const announcement = document.querySelector("[data-wf-demo-announcement]");
   paletteControls?.addEventListener("click", (event) => {
@@ -88,21 +89,24 @@
     paletteControls.querySelectorAll("button[data-wf-palette]").forEach((button) => {
       button.setAttribute("aria-pressed", String(button === selected));
     });
-    document.querySelectorAll("[data-wf-live-widget]").forEach((widget) => { widget.dataset.palette = selected.dataset.wfPalette; });
+    clock.style.setProperty("--wf-frame", selected.dataset.wfPalette);
     paletteControls.querySelector("[data-wf-palette-name]").textContent = selected.dataset.wfPaletteLabel;
     if (announcement) announcement.textContent = announcement.dataset.wfPaletteMessage.replace("%color%", selected.dataset.wfPaletteLabel);
   });
   document.querySelector("[data-wf-water-add]")?.addEventListener("click", (event) => {
     const button = event.currentTarget;
-    const widget = button.closest(".wf-widget");
-    const counter = widget.querySelector("[data-wf-water-count]");
-    const count = Math.min(8, Number(counter.textContent) + 1);
-    counter.textContent = String(count);
-    widget.querySelector("[data-wf-water-fill]").style.width = `${count / 8 * 100}%`;
-    button.disabled = count === 8;
-    const caption = widget.querySelector("[data-wf-water-caption]");
-    if (count === 8) caption.textContent = caption.dataset.wfGoalCaption;
-    if (announcement) announcement.textContent = announcement.dataset.wfWaterMessage.replace("%count%", count) + (count === 8 ? ` ${caption.dataset.wfGoalCaption}` : "");
+    const widget = button.closest("[data-wf-water]");
+    const goal = Number(widget.dataset.wfWaterGoal);
+    const count = Math.min(goal, Number(widget.dataset.wfWaterCount) + 1);
+    const frame = count - Number(widget.dataset.wfWaterInitial) + 1;
+    widget.dataset.wfWaterCount = String(count);
+    widget.style.setProperty("--wf-frame", String(frame));
+    button.disabled = count === goal;
+    if (button.disabled) button.setAttribute("aria-label", widget.dataset.wfGoalCaption);
+    const message = announcement.dataset.wfWaterMessage.replace("%count%", count)
+      + (button.disabled ? ` ${widget.dataset.wfGoalCaption}` : "");
+    widget.querySelector("[data-wf-water-caption]").textContent = message;
+    announcement.textContent = message;
   });
   const filters = document.querySelector("[data-wf-filters]");
   const cards = Array.from(document.querySelectorAll("[data-wf-category]"));

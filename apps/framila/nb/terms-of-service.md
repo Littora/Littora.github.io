@@ -8,108 +8,84 @@ image: {"path": "/assets/framila/framila-social.png", "width": 1200, "height": 6
 app_subpage: "terms-of-service"
 ---
 
-{% include app-i18n/locale.html %}
+# Bruksvilkår for Framila
 
-# Framila Vilkår for bruk
+Gjelder fra 2026-12-10
 
-**Sist oppdatert:** oktober 9, 2026
+Disse vilkårene gjelder Framila og tilhørende tjenester beskrevet nedenfor (**Tjenesten**), levert av **YOUGEN NAN** (**vi**, **oss**, **vår**). Du må godta vilkårene for å bruke Tjenesten. Ikke bruk den hvis du ikke godtar dem.
 
-Disse vilkårene for bruk ("**Vilkår**") styrer din bruk av Framila iOS-applikasjonen ("**Tjenesten**"). "**Vi**", "**oss**" og "**vår**" refererer til operatøren av Framila.
+Kontakt [littoraart@gmail.com](mailto:littoraart@gmail.com)
 
-Ved å laste ned eller bruke tjenesten godtar du disse vilkårene. Hvis du ikke er enig, ikke bruk tjenesten. Våre [Personvernregler]({{ '/apps/framila/nb/privacy-policy/' | relative_url }}) forklarer hvordan informasjon håndteres.
+## 1. Vilkår for tilgang og tjenestens omfang
 
-## 1) Kvalifisering
+Du må ha rettslig evne til å inngå avtalen, eller ha samtykke fra en forelder eller verge der det kreves. Bruk må være lovlig og følge gjeldende regler for appbutikken.
 
-Du må være juridisk i stand til å godta disse vilkårene, eller ha en forelder eller foresatt samtykke der det er nødvendig. Du kan bare bruke tjenesten der det er lovlig og tilgjengelig.
+Programvarelisensen som følger med Appen gjennom enhetens appbutikk, regulerer lisensen til programvaren. Disse vilkårene supplerer lisensen og erstatter ikke eller overstyrer dens bruksregler. [Personvernerklæringen](https://littora.art/apps/framila/privacy-policy/?lang=nb) forklarer informasjonsbehandlingen. Aksept av vilkårene erstatter ikke særskilt samtykke som kreves ved lov.
 
-## 2) Tjenesten
+Framila lar deg lage digitale minner av ett eller to bilder med rammer, passepartouter, marger, tekst og håndskrift. Lagre redigerbare verk i et lokalt bibliotek, eller eksporter bilder, en PDF med for- og bakside, et gavekortbilde eller en lydløs video som snur verket. Tilgjengelige formater avhenger av appversjon, enhet og operativsystem. Tjenesten leverer digitale verktøy og filer, ikke fysisk innramming, trykking eller levering.
 
-Framila lar deg ramme inn bilder, legge til tekst og håndskrift, kombinere to bilder og lagre eller eksportere digital kunst.
+Oppretting, redigering, lokal lagring og eksport fungerer uten nett. Butikktransaksjoner og oppdatert produktinformasjon krever forbindelse; plattformen kan også koble til for å kontrollere abonnementer. Bilder som bare finnes i skyen, må lastes ned først. Gjenoppretting av kjøp gjenoppretter kvalifisert betalt tilgang, ikke verkbiblioteket.
 
-- Ingen Framila-konto er nødvendig.
-- Oppretting, redigering, lokal lagring og eksport av arbeid offline. Apple kjøp, restaurering og noen abonnementsverifisering krever en tilkobling; iCloud-bilder må først lastes ned.
-- Kunstverkbiblioteket ditt er lagret på enheten din. Framila gir ikke sin egen skysynkronisering eller online gjenoppretting.
-- Rammer og papirteksturer er digitale design. Framila leverer ikke fysiske rammer, trykk eller levering.
+### Gratis tilgang og Premium
 
-## 3) Gratis tilgang og Framila Premium
+Appen merker gratis- og Premium-design. Du kan forhåndsvise design før du abonnerer. Gratis funksjoner omfatter verk med ett bilde, utvalgte rammer, tekst, historier på baksiden, håndskrift og eksport i standardoppløsning. Månedlige og årlige Premium-abonnementer gir samme tilgang til Premium-rammer, verk med to bilder og eksport med høyere oppløsning. Betalt tilgang begynner etter kjøpsbekreftelse.
 
-Framila inkluderer enkeltbildeinnramming, personalisering og historier på baksiden uten abonnement, ved å bruke stilene og eksportalternativene som er tilgjengelige i appen.
+Når abonnementet utløper, kan lagrede verk fortsatt redigeres med eksisterende ramme og oppsett med ett eller to bilder og eksporteres i standardoppløsning. Aktiv Premium kreves for å lagre et nytt verk med Premium-ramme eller to bilder, bytte til en Premium-ramme som ikke er beholdt i verket, eller aktivere et nytt oppsett med to bilder. Eksport med høyere oppløsning krever alltid aktiv Premium.
 
-Framila Premium gir ekstra rammestiler, kunstverk med to bilder og eksportalternativer med høyere oppløsning. Hver plans funksjoner, grenser, pris og faktureringsperiode er beskrevet i appen før kjøp og utgjør en del av abonnementstilbudet. Endringer som påvirker et betalt abonnement forblir underlagt gjeldende lov.
+Nye Premium-design som tilbys i appoppdateringer, er inkludert under et aktivt abonnement. Ingen bestemt utgivelsesplan loves. Funksjoner og grenser vist før kjøpet inngår i tilbudet.
 
-Lagrede Premium-illustrasjoner forblir redigerbare og tilgjengelige for standardeksport etter at et abonnement utløper. Å lage nye Premium-design og bruke eksportalternativer med høyere oppløsning krever aktiv tilgang. Lokal lagring forblir underlagt enhetskapasitet og appens bibliotekgrenser.
+### Kjøp gjennom den japanske butikken
 
-## 4) Abonnementer og betalinger
+Tjenesteleverandøren er **YOUGEN NAN**. For spørsmål før kjøp og forespørsler om operatørens forretningsadresse og telefonnummer, skriv til [littoraart@gmail.com](mailto:littoraart@gmail.com). Vi gir disse opplysningene raskt på forespørsel, i tide før du bestemmer deg for å kjøpe.
 
-Abonnementer er automatisk fornyende kjøp i appen gjennom Apple.
+### Begrensninger ved eksport og utskrift
 
-- Apple lader din Apple Account når du bekrefter et kjøp. Kjøpsskjermen viser den lokaliserte prisen, faktureringsperioden og eventuelle aktuelle tilbud.
-- Abonnementer fornyes automatisk med mindre de kanselleres minst 24 timer før gjeldende periode slutter. Apple kan ta betalt for fornyelse innen 24 timer før denne perioden slutter.
-- Du kan administrere eller kansellere i abonnementsinnstillingene for Apple Account. Avbestilling trer normalt i kraft ved slutten av den betalte perioden.
-- Gjenopprett kjøpssjekker for en kvalifisert rettighet med Apple; det gjenoppretter ikke kunstbiblioteket ditt.
-- Apple håndterer fakturerings- og refusjonsforespørsler i henhold til sine retningslinjer, uten å begrense gjeldende lovfestede rettigheter. Enhver prøveversjon eller ethvert tilbud er underlagt vilkårene som vises ved kjøpet.
+Kvaliteten avhenger av originalbildet, beskjæringen, oppløsningen, enheten og utskriftsinnstillingene. Høyere oppløsning kan ikke gjenopprette detaljer som mangler i originalen. Farger, marger og utseende på utskrift kan avvike fra skjermvisningen. Kontroller eksportfilen og innstillingene før du bestiller eller lager en utskrift.
 
-Sletting av appen kansellerer ikke et abonnement.
+### Abonnementer og kjøp i appbutikken
 
-## 5) Ditt innhold og kunstverk
+Pris, betalingsperiode, funksjoner, begrensninger og tilbudsvilkår som vises før kjøp, inngår i kjøpsvilkårene. Et automatisk fornybart abonnement fornyes og belastes butikkontoen med mindre det sies opp før gjeldende frist. En eventuell prøveperiode eller introduksjonsordning går over til de viste betalte vilkårene dersom den ikke sies opp i tide.
 
-«**Innholdet ditt**» betyr bildene, teksten, håndskriften og annet materiale du bruker i appen. Du beholder alle rettigheter du har til innholdet ditt. Vi gjør ikke krav på eierskap til innholdet ditt eller det eksporterte kunstverket ditt. Appen behandler innholdet ditt lokalt for å gi funksjonene du bruker.
+Administrer fornyelse, oppsigelse og gjenoppretting gjennom kontoen du kjøpte med. Oppsigelse stanser vanligvis neste fornyelse. Kjøpsskjermen og butikkreglene forklarer tilgang i gjenværende periode og eventuell annen behandling av prøveperioder. **Å slette Appen eller lokale data avslutter ikke et abonnement.**
 
-Du må ha rettighetene og tillatelsene som trengs for å bruke innholdet ditt. Du er ansvarlig for å sikre at lagring, deling, utskrift eller publisering av kunstverket ditt er i samsvar med gjeldende lov og andres immaterielle rettigheter, personvern og andre rettigheter. Bruk av Framila fjerner ikke rettigheter i det underliggende materialet.
+Butikkjøp følger butikkens betalings- og refusjonsrutiner. Ufravikelige rettigheter til oppsigelse, refusjon og forbrukergarantier består. Prisendringer følger butikkens krav til varsel og samtykke og gjeldende rett. Funksjoner eller grenser for én betalt plan gir ingen rett til fremtidige planer eller ubegrenset bruk.
 
-## 6) Akseptabel bruk
+## 2. Innholdet ditt og tillatt bruk
 
-Du kan ikke bruke tjenesten til å:
+Du beholder rettighetene du har til bilder, tekst, håndskrift og annet innhold du legger til. Appen behandler innholdet lokalt for funksjonene du velger. Du må ha rettighetene og tillatelsene som trengs for å bruke, vise, dele og skrive det ut, og respektere andres personvern og immaterielle rettigheter.
 
-- bryter loven eller en annen persons rettigheter, inkludert gjennom svindel, ulovlig trakassering eller utnyttelse av mindreårige;
-- bruke materiale du ikke er autorisert til å bruke;
-- introdusere skadelig programvare eller forstyrre appen eller relaterte systemer; eller
-- omgå abonnementer eller andre tilgangskontroller.
+Du kan bruke medfølgende design som del av verk du lager og eksporterer i Appen, blant annet ved å vise, dele, skrive ut eller gi bort verkene. Dette overfører ikke eiendomsretten til Appens materiale og tillater ikke videredistribusjon som frittstående ressurser eller malpakker. Avsnitt 3 gjelder med forbehold om denne tillatelsen.
 
-Restriksjoner på kopiering eller omvendt utvikling er underlagt gjeldende lov og Apple-lisensen beskrevet nedenfor.
+Du må ikke bruke Tjenesten til ulovlige aktiviteter, krenke andres rettigheter, innføre skadevare, forstyrre tilknyttede systemer eller omgå kontroll av betalt tilgang.
 
-## 7) Immaterielle rettigheter
+Tap av enheten, skadde data eller fjerning av appdata kan føre til at biblioteket går tapt. Behold separate kopier av viktig innhold. Eksporterte bilder, PDF-er og videoer gjenoppretter ikke det redigerbare verkbiblioteket. Kontroller personlige opplysninger før du deler, skriver ut eller gir bort et verk.
 
-Appen, programvaren, inkludert design og merkevarebygging tilhører operatøren av Framila eller dets lisensgivere. Du kan bruke de inkluderte designene i kunstverk du lager og eksporterer. Dette overfører ikke eierskapet til appens materiale eller tillater videredistribusjon av dem som frittstående eiendeler.
+## 3. Immaterielle rettigheter
 
-## 8) Lokal lagring og tredjepartstjenester
+Vi eller lisensgiverne våre beholder eksisterende immaterielle rettigheter til Appens programvare, medfølgende illustrasjoner, ramme- og layoutdesign og merkevareelementer. Tilgang overfører ikke rettighetene. Du kan ikke kopiere, distribuere, selge eller endre materialet, trekke ut kildekode eller utføre omvendt utvikling, unntatt der programvarelisensen eller ufravikelig lov tillater det. Gjeldende lisenser for åpen kildekode fortsetter å regulere sine komponenter.
 
-Sletting av appen eller dens data, enhetstap, systemfeil eller lagringskorrupsjon kan føre til tap av kunstverk. Hold separat eksport av viktig arbeid. PNG- og PDF-eksporter er ferdige kunstverk, ikke sikkerhetskopier som gjenoppretter et redigerbart bibliotek.
+## 4. Tilgjengelighet, endringer og suspensjon
 
-Systeminnstillingene dine kan inkludere appdata i en Apple-sikkerhetskopi eller synkronisere eksporterte bilder gjennom Bilder. Apple og delingsdestinasjoner du velger har sine egne vilkår og personvernpraksis. Vi forblir ansvarlige for våre egne juridiske forpliktelser.
+Vi kan oppdatere Tjenesten av hensyn til sikkerhet, lovkrav, kompatibilitet, vedlikehold eller drift, med forbehold om gjeldende lov og de betalte rettighetene opplyst ved kjøpet. Dette fjerner ikke tilgangen beskrevet ovenfor til å redigere lagrede verk og eksportere i standardoppløsning.
 
-## 9) Tjenestetilgjengelighet og endringer
+Vi kan begrense eller suspendere tilgang i den utstrekning som er rimelig nødvendig ved vesentlig vilkårsbrudd, ulovlig bruk, sikkerhetsrisiko eller lovkrav. Vi kan avvikle Tjenesten av rettslige eller driftsmessige grunner, med forbehold om gjeldende rett og rettigheter knyttet til betalt tjeneste som ikke er levert. Sikkerhetshendelser eller ulovlig aktivitet kan kreve umiddelbare beskyttelsestiltak.
 
-Funksjoner kan bli påvirket av enhetskompatibilitet, lagring eller Apple tjenestetilgjengelighet. Vi kan oppdatere, modifisere eller avbryte tjenesten, underlagt gjeldende lov. Vesentlige endringer som påvirker et betalt abonnement vil motta ethvert varsel eller rettsmiddel som kreves av loven og Apples gjeldende prosedyrer. Endringer i disse vilkårene gjelder prospektivt, med varsel eller avtale der loven krever det.
+Du kan slutte å bruke Tjenesten når som helst. Regler om immaterielle rettigheter, lovlig innholdsbehandling, påløpte betalingsplikter, ansvar og tvister gjelder videre i den grad deres art krever det.
 
-## 10) Oppsigelse
+## 5. Lovbestemte rettigheter og ansvar
 
-Du kan slutte å bruke tjenesten når som helst. Din lisens kan opphøre for et vesentlig brudd på disse vilkårene eller under Apple Standard EULA, underlagt gjeldende lov.
+**Vilkårene begrenser ikke dine ufravikelige forbruker- eller personvernrettigheter, og utelukker eller begrenser ikke ansvar som ikke lovlig kan utelukkes eller begrenses. Disse beskyttelsene går foran enhver motstridende bestemmelse.**
 
-Avslutning av bruk eller oppsigelse kansellerer ikke automatisk et Apple-abonnement; avbryt gjennom Apple for å stoppe fremtidige fornyelser.
+Med disse forbeholdene leveres Tjenesten etter tilgjengelighet, uten ekstra frivillige garantier for uavbrutt drift, bestemte resultater eller kompatibilitet med alle enheter.
 
-## 11) Tjenesteforventninger og forbrukerrettigheter
+Så langt loven tillater, er vi ikke ansvarlige for tap som ikke skyldes vårt avtalebrudd, ikke med rimelighet kunne forutses da avtalen ble inngått, eller er næringstap som følge av privat bruk.
 
-Eksportkvaliteten avhenger av kildebildene, beskjæringen, utskriftsinnstillingene og utskriftsforholdene. Eksportstørrelser refererer til kunstverksbredde og legger ikke til detaljer i kildebildene. Vi garanterer ikke et bestemt utseende eller utskriftsresultat.
+For forbrukere i Storbritannia eller Norge kan erstatning for avtalebrudd, når loven tillater det, reduseres med tap som med rimelighet kunne vært unngått.
 
-I den grad loven tillater det, er vi ikke ansvarlige for indirekte tap eller følgetap som ikke var rimelig forutsigbare da du godtok disse vilkårene.
+For brukere i USA, og bare så langt loven som gjelder for kravet tillater det, er vårt samlede ansvar som utelukkende skyldes alminnelig uaktsomhet ved levering av en betalt Tjeneste, begrenset til gebyrene du betalte for denne Tjenesten de siste tolv månedene før den ansvarsbetingende hendelsen. Grensen gjelder ikke det vernede ansvaret ovenfor, en gratis Tjeneste eller der den ville være ulovlig eller urimelig.
 
-Ingenting i disse vilkårene begrenser noen garantier, rettsmidler, forbrukerrettigheter eller ansvar som ikke lovlig kan begrenses eller utelukkes, inkludert ansvar for svindel, forsettlig uredelighet eller død eller personskade der slik begrensning er forbudt.
+## 6. Endring av vilkårene og øvrige bestemmelser
 
-## 12) Apple App Store vilkår
+Vi kan endre vilkårene ved endringer i Tjenesten, loven, sikkerhetskrav eller driftsforhold. Vi varsler eller innhenter aksept når loven krever det. Hvis du ikke godtar en endring, må du slutte å bruke den berørte Tjenesten.
 
-Lisensen til appen er styrt av [Apples standard sluttbrukerlisensavtale (EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). Disse vilkårene supplerer denne lisensen og erstatter den ikke. Standarden EULA regulerer enhver konflikt angående applisensen, underlagt obligatorisk lov.
-
-Tjenesten leveres av operatøren av Framila, ikke Apple. Apple har ingen forpliktelse til å gi vedlikehold eller støtte for appen.
-
-## 13) Gjeldende lov og diverse vilkår
-
-Med mindre gjeldende lov krever noe annet, er disse vilkårene underlagt lovene i jurisdiksjonen der operatøren av Framila er etablert, uten hensyn til lovkonfliktregler. Ingenting i disse vilkårene fratar deg obligatoriske forbrukerrettigheter eller tilgang til domstoler som er tilgjengelige der du bor.
-
-Hvis en bestemmelse ikke kan håndheves, vil den begrenses eller fjernes bare i den grad det er nødvendig, og de gjenværende bestemmelsene vil fortsette. En unnlatelse av å håndheve en bestemmelse er ikke et frafall.
-
-## 14) Kontakt
-
-Hvis du har spørsmål om disse vilkårene, kontakt:
-
-**E-post:** littoraart@gmail.com
+Hvis en bestemmelse ikke kan håndheves, gjelder resten i den utstrekning loven tillater. Manglende håndheving er ikke et avkall. Vi kan overføre våre rettigheter og plikter ved et lovlig salg eller en overføring av Appen eller virksomheten, forutsatt at det ikke reduserer ditt avtalefestede vern eller dine ufravikelige rettigheter. Disse vilkårene, aktuelle kjøpsopplysninger og programvarelisensen regulerer sine respektive områder.

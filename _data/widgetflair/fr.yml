@@ -72,11 +72,10 @@ proof:
     body: hors ligne
 gallery:
   title: Un petit espace. Tant de possibilités.
-  body: Un instant préféré, votre prochaine aventure, un petit compagnon. Voici une
-    sélection d’une collection qui s’enrichira de nouvelles créations et idées. Découvrez-la
-    en entier dans l’app.
-  status: Une sélection de nos favoris. Découvrez-en plus dans l’app.
-  filter_label: Filtrer la collection de widgets
+  body: Cette galerie présente une sélection de créations WidgetFlair. Découvrez la
+    collection complète dans l’app.
+  status: Aperçu de la sélection.
+  filter_label: Filtrer les créations de la sélection
   category_status: "%category% — sélection d’aperçus. Découvrez-en plus dans l’app."
   image_alt: "%name% — exemple de création réalisé avec WidgetFlair"
   footnote: Exemples de créations de l’app, présentés en anglais avec des activités
@@ -84,7 +83,7 @@ gallery:
     compatibles s’adaptent aussi à l’écran verrouillé.
   filters:
   - id: all
-    label: Tous les aperçus
+    label: La sélection
   - id: clocks
     label: Horloges
   - id: dates
@@ -100,78 +99,54 @@ gallery:
   - id: progress
     label: Progression
 templates:
+  worldSakura:
+    description: Un monde miniature composé avec soin, associé à votre série quotidienne d’habitudes.
+    name: Le refuge des cerisiers
   studioClock:
-    name: Horloge Studio
-    description: Un cadran intemporel, une palette fraîche.
-  digitalClock:
-    name: Douceur numérique
-    description: L’heure, en toute simplicité.
-  horizonClock:
-    name: Heure dorée
-    description: Votre heure au-dessus d’un paysage en papier découpé baigné de soleil.
-  windowClock:
-    name: Heures à la fenêtre
-    description: L’heure dans une fenêtre illustrée et ensoleillée.
-  worldClock:
-    name: Au-delà des fuseaux
-    description: Gardez vos proches près de vous, où qu’ils soient.
+    description: Un cadran intemporel, des couleurs fraîches.
+    name: Horloge studio
+  petFox:
+    description: Un compagnon qui grandit chaque jour où vous cultivez votre habitude.
+    name: Fern le renard
+  lifeWeeks:
+    description: Un portrait de votre temps, selon la durée de vie que vous choisissez.
+    name: La vie en semaines
+  lifeDashboard:
+    description: Vos données quotidiennes, joliment présentées. Consignez-les hors ligne, en toute confidentialité.
+    name: Life OS
+  cloudClock:
+    description: Un doux nuage d’argile et une superbe horloge grand format.
+    name: Sur un nuage
+  galleryBauhaus:
+    description: Une exposition renouvelée d’œuvres procédurales originales, entièrement hors ligne.
+    name: Forme et fonction
+  knowledgeTerrarium:
+    description: Plantez un peu de savoir pour chaque livre, idée ou séance d’apprentissage que vous consignez.
+    name: Le terrarium des idées
   calendar:
-    name: Calendrier
     description: Votre mois en un coup d’œil.
-  countdown:
-    name: Vivement demain
-    description: Gardez votre prochain bonheur tout près.
-  travelTicket:
-    name: Prochaine escale
-    description: Votre prochaine aventure sur un billet à votre image.
-  note:
-    name: Petit mot
-    description: Les mots que vous voulez garder sous les yeux.
-  checklist:
-    name: Petites victoires
-    description: Quelques priorités. Un peu plus de clarté.
-  readingShelf:
-    name: Coin lecture
-    description: Un marque-page pour suivre votre lecture.
+    name: Calendrier
   hydration:
-    name: Rituel d’eau
-    description: De petites gorgées. Un rythme quotidien.
-  gratitudeJar:
-    name: Bocal de gratitude
-    description: Gardez chaque jour un petit moment heureux.
-  pocketGarden:
-    name: Jardin de poche
-    description: Une petite habitude. Un jardin qui grandit avec vous.
-  moodBloom:
-    name: Fleur d’humeur
-    description: Une couleur pour aujourd’hui. Une semaine d’émotions près de vous.
-  pixelPet:
-    name: Compagnon de poche
-    description: Un petit ami en pixels qui reflète votre humeur du jour.
-  decisionPebble:
-    name: Petite aventure
-    description: Vos possibilités, avec une petite touche de hasard.
-  fortuneCookie:
-    name: Petit présage
-    description: Une pensée bienveillante à découvrir aujourd’hui.
+    description: Petites gorgées. Un rythme quotidien.
+    name: Rituel d’hydratation
+  readingShelf:
+    description: Un marque-page pour garder votre progression à portée de vue.
+    name: Étagère de lecture
+  keepsakeDays:
+    description: Un petit souvenir gravé pour les jours depuis le début.
+    name: Jours précieux
+  moodSky:
+    description: Dessinez vos émotions dans un petit ciel, jour après jour.
+    name: Météo intérieure
   quote:
-    name: Pensée du jour
     description: Une pensée paisible pour chaque jour.
-  photo:
-    name: Cadre photo
-    description: Une photo préférée, toujours près de vous.
-  paperVoyage:
-    name: Voyage de papier
-    description: Une évasion peinte, avec des mots qui vous accompagnent.
+    name: Pensée du jour
   dayProgress:
+    description: Faites place à l’essentiel.
     name: Un peu plus aujourd’hui
-    description: Faites de la place à ce qui compte.
-  yearProgress:
-    name: L’année en points
-    description: Regardez l’année prendre forme.
-  waffleDay:
-    name: Journée gaufre
-    description: Vingt-quatre petits carrés. Une vue savoureuse de votre journée.
+  photo:
+    description: Une photo préférée, toujours à vos côtés.
+    name: Cadre photo
 offline:
   title: Un joli regard.
   second_line: Partout avec vous.
@@ -237,16 +212,14 @@ faq:
     hors ligne. Acheter ou restaurer Premium passe par l’App Store d’Apple et nécessite
     Internet. Une photo uniquement dans iCloud peut aussi devoir être téléchargée
     avant une utilisation hors ligne.
-- question: Qu’est-ce qui est gratuit ?
-  answer: Commencez avec Horloge Studio, Douceur numérique, Calendrier, Petit mot,
-    Petites victoires, Rituel d’eau, Bocal de gratitude, Compagnon de poche, Pensée
-    du jour et Un peu plus aujourd’hui. Toutes les palettes et tailles d’écran d’accueil
-    sont disponibles, et toute la collection peut être prévisualisée gratuitement.
+- question: Puis-je utiliser WidgetFlair gratuitement ?
+  answer: Oui. Vous pouvez utiliser WidgetFlair gratuitement, sans abonnement. Vous pouvez
+    créer, personnaliser et ajouter des widgets à partir d’une sélection de modèles
+    gratuits, et prévisualiser toute la collection dans l’app.
 - question: Que débloque Premium ?
-  answer: Créez et personnalisez tous les modèles, dont les horloges illustrées, le
-    suivi de lecture, les choix ludiques, les fleurs d’humeur et les jardins d’habitudes.
-    Premium inclut aussi les nouvelles créations Premium ajoutées pendant votre abonnement.
-    La collection continuera de s’agrandir, sans calendrier de sortie garanti.
+  answer: Un abonnement Premium actif vous permet de créer et de personnaliser des widgets à
+    partir de tous les modèles de la collection. Il inclut aussi les nouveaux modèles
+    Premium ajoutés pendant votre abonnement.
 - question: Comment ajouter un widget à l’écran d’accueil ?
   answer: Enregistrez d’abord votre création dans WidgetFlair. Maintenez le doigt
     sur l’écran d’accueil, touchez Modifier → Ajouter un widget (ou +), puis choisissez
@@ -262,10 +235,6 @@ faq:
     priorité, valider une habitude, lancer un minuteur de concentration, noter une
     humeur, tourner une page ou choisir une petite aventure. Certaines saisies, comme
     une note de gratitude, se font dans l’app. iOS contrôle la fréquence d’actualisation.
-- question: Que se passe-t-il si j’arrête Premium ?
-  answer: Vos créations restent dans votre bibliothèque, fonctionnent hors ligne et
-    restent modifiables. Un abonnement Premium actif est nécessaire pour créer de
-    nouvelles créations Premium.
 - question: Quels appareils et langues sont pris en charge ?
   answer: WidgetFlair prend en charge l’iPhone sous iOS 17 ou version ultérieure.
     Choisissez l’anglais, l’allemand, le français, l’italien, le japonais, le coréen

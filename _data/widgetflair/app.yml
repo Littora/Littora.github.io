@@ -10,39 +10,3 @@ icon: /assets/widgetflair/widgetflair-icon.png
 web_icon: /assets/widgetflair/widgetflair-icon-web.png
 share_image: /assets/widgetflair/widgetflair-social.png
 languages: [English, Deutsch, Français, Italiano, 日本語, 한국어, Norsk bokmål]
-palettes:
-  - {id: butter, color: "#ffe399"}
-  - {id: cream, color: "#f7f0de"}
-  - {id: lavender, color: "#e3defa"}
-  - {id: clay, color: "#fca388"}
-  - {id: forest, color: "#26453b"}
-  - {id: midnight, color: "#1f2b45"}
-  - {id: sky, color: "#dbedfa"}
-  - {id: peach, color: "#ffe0c4"}
-  - {id: rose, color: "#fae0e8"}
-# A selection of real app designs, not the complete catalog. Never derive product totals from this list.
-featured_templates:
-  - {"id": "studioClock", "category": "clocks", "palette": "clay", "premium": false, "preview": "/assets/widgetflair/previews/studioClock.png"}
-  - {"id": "digitalClock", "category": "clocks", "palette": "cream", "premium": false, "preview": "/assets/widgetflair/previews/digitalClock.png"}
-  - {"id": "horizonClock", "category": "clocks", "palette": "sky", "premium": true, "preview": "/assets/widgetflair/previews/horizonClock.png"}
-  - {"id": "windowClock", "category": "clocks", "palette": "cream", "premium": true, "preview": "/assets/widgetflair/previews/windowClock.png"}
-  - {"id": "worldClock", "category": "clocks", "palette": "midnight", "premium": true, "preview": "/assets/widgetflair/previews/worldClock.png"}
-  - {"id": "calendar", "category": "dates", "palette": "forest", "premium": false, "preview": "/assets/widgetflair/previews/calendar.png"}
-  - {"id": "countdown", "category": "dates", "palette": "clay", "premium": true, "preview": "/assets/widgetflair/previews/countdown.png"}
-  - {"id": "travelTicket", "category": "dates", "palette": "sky", "premium": true, "preview": "/assets/widgetflair/previews/travelTicket.png"}
-  - {"id": "note", "category": "productivity", "palette": "cream", "premium": false, "preview": "/assets/widgetflair/previews/note.png"}
-  - {"id": "checklist", "category": "productivity", "palette": "cream", "premium": false, "preview": "/assets/widgetflair/previews/checklist.png"}
-  - {"id": "readingShelf", "category": "productivity", "palette": "cream", "premium": true, "preview": "/assets/widgetflair/previews/readingShelf.png"}
-  - {"id": "hydration", "category": "wellbeing", "palette": "lavender", "premium": false, "preview": "/assets/widgetflair/previews/hydration.png"}
-  - {"id": "gratitudeJar", "category": "wellbeing", "palette": "peach", "premium": false, "preview": "/assets/widgetflair/previews/gratitudeJar.png"}
-  - {"id": "pocketGarden", "category": "wellbeing", "palette": "cream", "premium": true, "preview": "/assets/widgetflair/previews/pocketGarden.png"}
-  - {"id": "moodBloom", "category": "wellbeing", "palette": "rose", "premium": true, "preview": "/assets/widgetflair/previews/moodBloom.png"}
-  - {"id": "pixelPet", "category": "playful", "palette": "butter", "premium": false, "preview": "/assets/widgetflair/previews/pixelPet.png"}
-  - {"id": "decisionPebble", "category": "playful", "palette": "peach", "premium": true, "preview": "/assets/widgetflair/previews/decisionPebble.png"}
-  - {"id": "fortuneCookie", "category": "playful", "palette": "butter", "premium": true, "preview": "/assets/widgetflair/previews/fortuneCookie.png"}
-  - {"id": "quote", "category": "inspiration", "palette": "butter", "premium": false, "preview": "/assets/widgetflair/previews/quote.png"}
-  - {"id": "photo", "category": "inspiration", "palette": "cream", "premium": true, "preview": "/assets/widgetflair/previews/photo.png"}
-  - {"id": "paperVoyage", "category": "inspiration", "palette": "sky", "premium": true, "preview": "/assets/widgetflair/previews/paperVoyage.png"}
-  - {"id": "dayProgress", "category": "progress", "palette": "forest", "premium": false, "preview": "/assets/widgetflair/previews/dayProgress.png"}
-  - {"id": "yearProgress", "category": "progress", "palette": "butter", "premium": true, "preview": "/assets/widgetflair/previews/yearProgress.png"}
-  - {"id": "waffleDay", "category": "progress", "palette": "peach", "premium": true, "preview": "/assets/widgetflair/previews/waffleDay.png"}

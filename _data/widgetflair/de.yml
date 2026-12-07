@@ -73,11 +73,10 @@ proof:
     body: offline nutzen
 gallery:
   title: Wenig Platz. So viele Möglichkeiten.
-  body: Ein Lieblingsmoment, dein nächstes Abenteuer, ein kleiner Begleiter. Hier
-    sind ausgewählte Favoriten aus einer Sammlung, die mit neuen Designs und Ideen
-    weiterwächst. Entdecke die ganze Sammlung in der App.
-  status: Ausgewählte Favoriten. Mehr findest du in der App.
-  filter_label: Widget-Sammlung filtern
+  body: Hier siehst du eine Auswahl an WidgetFlair-Designs. Die vollständige Sammlung
+    findest du in der App.
+  status: Ausgewählte Designs werden angezeigt.
+  filter_label: Ausgewählte Widget-Designs filtern
   category_status: "%category% — ausgewählte Vorschauen. Mehr findest du in der App."
   image_alt: "%name% — von WidgetFlair gerendertes Beispieldesign"
   footnote: Beispieldesigns aus der App, auf Englisch mit Beispielaktivitäten und
@@ -85,7 +84,7 @@ gallery:
     auch auf den Sperrbildschirm.
   filters:
   - id: all
-    label: Alle Vorschauen
+    label: Ausgewählte Designs
   - id: clocks
     label: Uhren
   - id: dates
@@ -101,78 +100,54 @@ gallery:
   - id: progress
     label: Fortschritt
 templates:
+  worldSakura:
+    description: Eine liebevoll gestaltete Miniaturwelt, verbunden mit deiner täglichen Gewohnheitsserie.
+    name: Kirschblütenoase
   studioClock:
+    description: Zeitloses Zifferblatt, frische Farben.
     name: Studiouhr
-    description: Ein zeitloses Zifferblatt, eine frische Farbpalette.
-  digitalClock:
-    name: Sanfte Digitaluhr
-    description: Die Uhrzeit, schön unkompliziert.
-  horizonClock:
-    name: Goldene Stunde
-    description: Deine Zeit über einer sonnigen Scherenschnittlandschaft.
-  windowClock:
-    name: Fensterstunden
-    description: Die aktuelle Zeit in einem sonnigen, illustrierten Fenster.
-  worldClock:
-    name: Über Zeitzonen hinweg
-    description: Bleib deinen Lieben nah, wo immer sie sind.
+  petFox:
+    description: Ein Begleiter, der mit jedem Tag wächst, an dem du deine Gewohnheit pflegst.
+    name: Fern, der Fuchs
+  lifeWeeks:
+    description: Ein persönliches Zeitporträt, gemessen an der von dir gewählten Lebensspanne.
+    name: Das Leben in Wochen
+  lifeDashboard:
+    description: Deine täglichen Werte, schön gestaltet. Trage sie privat und offline ein.
+    name: Life OS
+  cloudClock:
+    description: Eine weiche Tonwolke und eine wunderschön große Uhr.
+    name: Wolke sieben
+  galleryBauhaus:
+    description: Eine wechselnde Ausstellung algorithmisch gestalteter Originalkunst, vollständig offline.
+    name: Form und Funktion
+  knowledgeTerrarium:
+    description: Pflanze Wissen für jedes Buch, jede Idee oder jede Lerneinheit, die du festhältst.
+    name: Ideenterrarium
   calendar:
-    name: Kalenderkachel
     description: Dein Monat auf einen Blick.
-  countdown:
-    name: Vorfreude
-    description: Behalte das nächste schöne Ereignis im Blick.
-  travelTicket:
-    name: Nächster Halt
-    description: Dein nächstes Abenteuer auf einem ganz persönlichen Ticket.
-  note:
-    name: Kleine Notiz
-    description: Worte, die du im Blick behalten möchtest.
-  checklist:
-    name: Kleine Erfolge
-    description: Ein paar Prioritäten. Etwas mehr Klarheit.
-  readingShelf:
-    name: Leseregal
-    description: Ein Lesezeichen für deinen Lesefortschritt.
+    name: Kalenderkachel
   hydration:
-    name: Trinkritual
     description: Kleine Schlucke. Ein täglicher Rhythmus.
-  gratitudeJar:
-    name: Dankbarkeitsglas
-    description: Bewahre jeden Tag einen kleinen schönen Moment.
-  pocketGarden:
-    name: Taschengarten
-    description: Eine kleine Gewohnheit. Ein Garten, der mit dir wächst.
-  moodBloom:
-    name: Stimmungsblüte
-    description: Gib dem Tag eine Farbe. Behalte eine Woche voller Gefühle bei dir.
-  pixelPet:
-    name: Taschenbegleiter
-    description: Ein kleiner Pixelfreund, der deine heutige Stimmung widerspiegelt.
-  decisionPebble:
-    name: Ein kleines Abenteuer
-    description: Deine Möglichkeiten, mit einer spielerischen Auswahl.
-  fortuneCookie:
-    name: Ein kleiner Glückskeks
-    description: Entdecke einen kleinen, freundlichen Gedanken für heute.
+    name: Wasserritual
+  readingShelf:
+    description: Ein Lesezeichen, das deinen Lesefortschritt festhält.
+    name: Leseregal
+  keepsakeDays:
+    description: Ein graviertes Andenken an die Tage seit eurem Anfang.
+    name: Kostbare Tage
+  moodSky:
+    description: Zeichne deine Gefühle als kleinen Himmel, Tag für Tag.
+    name: Inneres Wetter
   quote:
-    name: Tagesgedanke
     description: Ein stiller Gedanke für jeden Tag.
-  photo:
-    name: Fotorahmen
-    description: Ein Lieblingsfoto, immer in deiner Nähe.
-  paperVoyage:
-    name: Papierreise
-    description: Eine kleine gemalte Auszeit, mit Worten, die dich begleiten.
+    name: Täglicher Gedanke
   dayProgress:
-    name: Heute ein wenig mehr
-    description: Mach Platz für das, was zählt.
-  yearProgress:
-    name: Jahr in Punkten
-    description: Sieh zu, wie das Jahr Gestalt annimmt.
-  waffleDay:
-    name: Waffeltag
-    description: Vierundzwanzig kleine Quadrate. Ein köstlicher Blick auf deinen Tag.
+    description: Raum für das Wesentliche.
+    name: Heute ein Stück weiter
+  photo:
+    description: Ein Lieblingsfoto, immer in deiner Nähe.
+    name: Fotorahmen
 offline:
   title: Sieht schön aus.
   second_line: Funktioniert überall.
@@ -237,16 +212,14 @@ faq:
     offline. Premium-Käufe und Wiederherstellungen erfolgen über Apples App Store
     und benötigen Internet. Ein nur in iCloud gespeichertes Foto muss möglicherweise
     zuerst geladen werden.
-- question: Was ist kostenlos enthalten?
-  answer: Starte mit Studiouhr, Sanfte Digitaluhr, Kalenderkachel, Kleine Notiz, Kleine
-    Erfolge, Trinkritual, Dankbarkeitsglas, Taschenbegleiter, Tagesgedanke und Heute
-    ein wenig mehr. Alle Farbpaletten und Home-Bildschirm-Größen sind verfügbar. Die
-    gesamte Sammlung lässt sich kostenlos ansehen.
+- question: Kann ich WidgetFlair kostenlos nutzen?
+  answer: Ja. Du kannst WidgetFlair kostenlos und ohne Abonnement nutzen. Mit den
+    kostenlosen Designs kannst du Widgets erstellen, anpassen und hinzufügen. Eine Vorschau
+    aller Designs findest du in der App.
 - question: Was schaltet Premium frei?
-  answer: Erstelle und gestalte jedes Design der Sammlung, darunter illustrierte Uhren,
-    Lesefortschritt, spielerische Entscheidungen, Stimmungsblüten und Gewohnheitsgärten.
-    Neue Premium-Designs während deines aktiven Abonnements sind ebenfalls enthalten.
-    Wir erweitern die Sammlung ohne festen Veröffentlichungsplan.
+  answer: Mit einem aktiven Premium-Abonnement kannst du Widgets aus der gesamten Sammlung
+    erstellen und anpassen. Neue Premium-Designs, die während deines Abonnements
+    hinzukommen, sind ebenfalls enthalten.
 - question: Wie füge ich ein Widget zum Home-Bildschirm hinzu?
   answer: Speichere zuerst dein Design in WidgetFlair. Halte den Home-Bildschirm gedrückt,
     tippe auf Bearbeiten → Widget hinzufügen (oder +) und wähle WidgetFlair. Halte
@@ -261,9 +234,6 @@ faq:
     markieren, einen Fokustimer starten, eine Stimmung speichern, eine Leseseite weiterblättern
     oder ein kleines Abenteuer auswählen. Manche Eingaben, etwa Dankbarkeitsnotizen,
     bearbeitest du in der App. iOS steuert die Aktualisierung.
-- question: Was passiert, wenn ich Premium kündige?
-  answer: Deine gespeicherten Designs bleiben in deiner Sammlung, funktionieren offline
-    und bleiben bearbeitbar. Neue Premium-Designs erfordern ein aktives Premium-Abonnement.
 - question: Welche Geräte und Sprachen werden unterstützt?
   answer: WidgetFlair unterstützt iPhone mit iOS 17 oder neuer. Wähle unter Meine
     Widgets → Einstellungen → App-Sprache Englisch, Deutsch, Französisch, Italienisch,

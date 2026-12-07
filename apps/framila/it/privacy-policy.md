@@ -8,79 +8,76 @@ image: {"path": "/assets/framila/framila-social.png", "width": 1200, "height": 6
 app_subpage: "privacy-policy"
 ---
 
-{% include app-i18n/locale.html %}
+# Informativa sulla privacy di Framila
 
-# Framila Informativa sulla privacy
+Data di efficacia 2026-12-10
 
-Framila è un'app iOS per incorniciare foto e aggiungere storie, date e grafia a opere d'arte personali. Nella presente Informativa sulla privacy, "**noi**", "**noi**" e "**nostro**" si riferiscono all'operatore di Framila. Questa politica spiega come vengono gestite le informazioni quando utilizzi l'app o ci contatti. Forniremo un avviso prima di modifiche sostanziali alla gestione delle informazioni ove richiesto dalla legge.
+Questa informativa descrive come Framila (l’**App**), le sue funzioni creative locali e la relativa assistenza (il **Servizio**) trattano le informazioni.
 
-## 1) Punti salienti sulla privacy
+Il gestore di Framila e titolare del trattamento è YOUGEN NAN.
 
-- **Nessun account richiesto.** Non è necessario fornire un nome, un numero di telefono o un indirizzo e-mail per utilizzare l'app.
-- **Elaborazione e archiviazione locale.** Foto, storie e grafia vengono elaborati sul tuo dispositivo. L'app non carica la tua opera d'arte su di noi né utilizza servizi di elaborazione remota delle immagini.
-- **Nessuna pubblicità o tracciamento.** L'app non dispone di SDK pubblicitari o di analisi di terze parti. Non vendiamo informazioni personali né le condividiamo per pubblicità mirata.
-- **Salvataggio e condivisione sono una tua scelta.** Il contenuto lascia l'app quando scegli un'azione di esportazione o condivisione del sistema oppure tramite le impostazioni di backup del tuo dispositivo.
-- **Apple gestisce gli acquisti.** Apple elabora i pagamenti e la verifica dell'abbonamento. Questi servizi potrebbero richiedere una connessione Internet.
+Contatto privacy [littoraart@gmail.com](mailto:littoraart@gmail.com)
 
-## 2) Informazioni Framila maniglie
+## 1. Informazioni e finalità
 
-### A) Informazioni memorizzate sul tuo dispositivo
+### Contenuti sul dispositivo
 
-L'app memorizza copie di foto importate, impostazioni di opere d'arte, titoli, nomi, etichette data, storie, luoghi, calligrafia, timestamp e stato preferito nella sua libreria locale. Inoltre memorizza preferenze come la lingua, l'aspetto e lo stato di bordo.
+Framila funziona senza un account nell’App. Copie delle foto selezionate, titoli, didascalie, date, storie, luoghi digitati, disegni manoscritti, scelte di cornice e impaginazione, preferiti e date di creazione e modifica vengono trattati e salvati sul dispositivo per creare e gestire le opere. L’App salva anche le impostazioni di lingua, aspetto e introduzione iniziale.
 
-Framila non fornisce la propria sincronizzazione cloud o una libreria di grafica online. I backup iOS possono includere dati dell'app in base alle tue impostazioni.
+L’App non ci invia le opere e non offre una libreria cloud ospitata dallo sviluppatore. Non include pubblicità, tracciamento o analisi dell’utilizzo. Un luogo scritto in una storia è un tuo testo; l’App non rileva la posizione del dispositivo. Non richiede accesso a fotocamera, microfono o contatti.
 
-### B) Foto, permessi e condivisione
+### Foto, esportazioni e condivisione
 
-Il selettore di foto di sistema consente all'app di accedere alle foto selezionate. Salvare un'esportazione in foto richiede il permesso di aggiungere immagini. È possibile modificare le autorizzazioni in iOS Impostazioni e utilizzare la condivisione di sistema invece di salvare in foto.
+Il selettore di foto del sistema fornisce solo le foto che scegli. L’App prepara copie locali senza modificare gli originali. Le foto presenti solo nel cloud fotografico del sistema devono prima essere disponibili sul dispositivo; scaricarle può richiedere una connessione alla piattaforma.
 
-I nomi dei luoghi vengono inseriti dall'utente; l'app non richiede l'accesso alla posizione del dispositivo. Le foto memorizzate solo in iCloud devono essere scaricate prima di poter essere utilizzate offline. I file esportati e le destinazioni di condivisione sono soggette alle vostre scelte e alle pratiche sulla privacy della destinazione.
+Le opere vengono renderizzate localmente come immagini, PDF o video silenziosi che ne mostrano il fronte e il retro, creando anche file temporanei di esportazione. Un’esportazione può includere foto, nomi, date, storia, luogo e scrittura, compreso il retro. Controlla entrambi i lati prima di condividere. Il salvataggio di immagini o video nella libreria foto richiede il permesso di sola aggiunta; la condivisione o il salvataggio in File usa il pannello di condivisione del sistema e la destinazione scelta.
 
-### C) Informazioni tecniche
+### Acquisti e servizi della piattaforma
 
-Apple può elaborare informazioni sull'acquisto, il dispositivo o la diagnostica secondo le proprie politiche e impostazioni. Quando si apre un link esterno, il browser invia informazioni di rete standard a tale sito web, le cui pratiche sulla privacy si applicano.
+Lo store del dispositivo gestisce il pagamento. L’App legge sul dispositivo informazioni verificate su transazioni e diritti di accesso per attivare, ripristinare e aggiornare Premium. Non riceviamo i dati completi della carta di pagamento. Acquisti, ripristini e prezzi aggiornati richiedono una connessione allo store. La diagnostica di sistema e i report dello store sono regolati dalle impostazioni e dalle condizioni sulla privacy della piattaforma.
 
-### D) Acquisti e supporto
+### Corrispondenza di assistenza
 
-L'app utilizza Apple StoreKit per leggere le informazioni sull'abbonamento, compresi gli identificatori dei prodotti, lo stato delle transazioni e le informazioni sulla scadenza, sul dispositivo. Non riceviamo i dati completi della carta di pagamento.
+Se ci contatti per e-mail o tramite un canale di assistenza esterno che scegli, riceviamo i dati di contatto o dell’account, i messaggi, gli allegati e le altre informazioni che fornisci. Li usiamo per rispondere, risolvere problemi e gestire richieste previste dalla legge. Contattarci è facoltativo. Senza le informazioni necessarie a comprendere la richiesta potremmo non riuscire a risolverla. Includi solo quanto necessario.
 
-Se ci contattate, riceveremo il vostro indirizzo e-mail, messaggio, allegati e altre informazioni che scegliete di fornire. Si prega di includere solo le informazioni necessarie per la vostra richiesta.
+## 2. Destinatari e luoghi del trattamento
 
-## 3) Come utilizziamo le informazioni
+Le destinazioni di condivisione scelte e la piattaforma del dispositivo trattano file esportati, download di foto, acquisti ed eventuali backup secondo i propri termini e le tue impostazioni. Il nostro servizio email e qualsiasi piattaforma esterna di assistenza che scegli trasmettono e conservano la corrispondenza. Aprire un link collega il browser al sito di destinazione, soggetto alle sue pratiche di privacy.
 
-Le informazioni sul dispositivo vengono utilizzate per creare, modificare, organizzare ed esportare opere d'arte, ricordare le preferenze e abilitare le funzionalità di abbonamento.
+I contenuti locali delle opere sono trattati sul dispositivo. La corrispondenza di assistenza e i servizi di piattaforma usati indipendentemente possono essere trattati nei paesi in cui opera il gestore o il relativo servizio. Per i trasferimenti internazionali di cui siamo responsabili, adottiamo le garanzie richieste dalla legge applicabile.
 
-Le informazioni che ci inviate sono utilizzate per rispondere alla vostra richiesta, risolvere i problemi, mantenere i registri necessari e rispettare gli obblighi di legge. Se del caso, contiamo sull'adempimento del nostro accordo con voi, i nostri legittimi interessi nel fornire supporto e risolvere le controversie, o il rispetto della legge. Otteniamo il consenso, ove richiesto e non usiamo messaggi di supporto per la pubblicità.
+Le informazioni possono anche essere comunicate quando la legge lo richiede oppure quando è consentito e necessario per proteggere il Servizio, affrontare attività illecite o accertare, esercitare o difendere diritti in sede giudiziaria. Resta applicabile la normativa sulla privacy.
 
-## 4) Quando le informazioni vengono condivise
+## 3. Conservazione e rimozione
 
-- **La tua opera d'arte:** l'app non ce la invia. Sei tu a controllare le esportazioni e la condivisione; I backup Apple dipendono dalle impostazioni.
-- **Apple:** gli acquisti, i backup di sistema e i servizi fotografici sono gestiti secondo [l'informativa sulla privacy di Apple](https://www.apple.com/legal/privacy/).
-- **Fornitori di supporto:** il nostro provider di posta elettronica elabora i messaggi di supporto per consegnare e archiviare la corrispondenza.
-- **Divulgazioni legali:** le informazioni in nostro possesso possono essere divulgate quando ragionevolmente necessario per conformarsi alla legge o proteggere i diritti legali e la sicurezza.
+Le opere salvate restano nella libreria locale fino alla cancellazione dei relativi record o dei dati dell’App, entro i limiti di archiviazione e della libreria. La scadenza dell’abbonamento non elimina le opere salvate.
 
-## 5) Conservazione e cancellazione
+Eliminare un’opera ne rimuove il record dalla libreria e avvia la rimozione delle copie importate delle foto e del file manoscritto associati. Non elimina foto originali, file esportati o condivisi, né backup separati. La rimozione dell’App con conservazione dei dati può mantenerli. L’App non offre backup ospitati, sincronizzazione cloud o recupero remoto della libreria modificabile.
 
-L'opera d'arte locale viene conservata fino a quando non la si elimina nell'app, l'app o i suoi dati, o il dispositivo rimuove i dati. Lo scarico dell'app può conservare i suoi dati. L'eliminazione di un'opera d'arte non elimina la foto originale, le copie esportate o i backup separati; le gestisce attraverso il sistema o il servizio pertinente.
+Conserviamo la corrispondenza di assistenza solo per il tempo ragionevolmente necessario a gestire la richiesta, darvi seguito, risolvere controversie o rispettare obblighi legali. Lo store conserva i propri documenti d’acquisto secondo le sue politiche e obblighi legali.
 
-Manteniamo la corrispondenza di supporto solo per il tempo ragionevolmente necessario per gestire la richiesta, seguire, risolvere le controversie o soddisfare i requisiti legali. Apple conserva i record di acquisto secondo le proprie politiche e obblighi legali.
+## 4. Scelte e diritti
 
-Non possiamo accedere alla tua opera d'arte locale da remoto; la gestisci direttamente nell'app.
+Modifica o elimina le opere salvate in **Collection** (Raccolta). Gestisci separatamente foto originali, file esportati e backup con i relativi controlli di sistema. Il permesso di aggiungere elementi alla libreria foto si gestisce nelle impostazioni; revocarlo non elimina i file già salvati. I controlli di gestione delle app determinano se la rimozione dell’App elimina anche i suoi dati.
 
-A seconda della legge applicabile, puoi richiedere l'accesso, la correzione, la cancellazione o la portabilità delle informazioni in nostro possesso, limitare o opporti al trattamento, revocare il consenso o presentare un reclamo all'autorità locale per la privacy. Contattaci utilizzando l'indirizzo sottostante. Il recesso non pregiudica il trattamento lecito precedente. Per i record di Apple, contattare Apple.
+Usa l’account dello store utilizzato per acquistare Premium per gestire o annullare gli abbonamenti. Non possiamo accedere o modificare da remoto la libreria locale delle opere.
 
-## 6) Elaborazione e sicurezza internazionali
+A seconda della legge applicabile e delle informazioni interessate, potresti avere diritto ad accesso e copia, rettifica, cancellazione, limitazione od opposizione al trattamento, portabilità, revoca del consenso e ricorso contro una decisione su una richiesta relativa alla privacy. Si applicano le condizioni e le eccezioni previste dalla legge. La revoca non incide sulla liceità del trattamento precedente.
 
-La grafica viene elaborata localmente. I provider di posta elettronica, Apple e i servizi scelti dall'utente potrebbero elaborare le informazioni in altri paesi. Laddove controlliamo un trasferimento internazionale di informazioni personali, applichiamo le garanzie richieste dalla legge applicabile.
+Scrivi al contatto privacy sopra indicato per esercitare un diritto applicabile, presentare un reclamo o un ricorso previsto dalla legge. Puoi anche rivolgerti all’autorità di protezione dei dati competente.
 
-Prendiamo misure ragionevoli per proteggere le informazioni in nostro possesso. La sicurezza dei contenuti on-device dipende anche dal dispositivo e dalle impostazioni; nessun metodo di memorizzazione o trasmissione è completamente sicuro.
+## 5. Informazioni regionali aggiuntive
 
-## 7) Privacy dei bambini
+Per la corrispondenza soggetta al GDPR o al GDPR britannico ci basiamo sull’esecuzione di un contratto quando necessaria per richieste contrattuali, sul nostro legittimo interesse a fornire assistenza e risolvere problemi quando non prevalgono i tuoi diritti e interessi, oppure su obblighi legali per richieste e registrazioni imposte dalla legge. Quando la legge richiede separatamente il consenso, lo raccogliamo per quel trattamento.
 
-Framila è un'app per un pubblico generale. Quando i bambini utilizzano l'app, le loro foto, storie e scritte a mano vengono elaborate e archiviate sul dispositivo e non vengono caricate su di noi.
+**Diritto di opposizione:** Per questa corrispondenza, puoi opporti al trattamento basato sui nostri legittimi interessi per motivi connessi alla tua situazione particolare. Scrivi al contatto privacy sopra indicato.
 
-## 8) Contatto
+## 6. Sicurezza ed età
 
-In caso di domande o richieste relative alla privacy, contattare:
+Le opere locali sono conservate nello spazio dell’App sul dispositivo. Proteggi il dispositivo e controlla i contenuti personali nelle esportazioni. Nessun metodo di archiviazione o trasmissione garantisce sicurezza assoluta.
 
-**E-mail:** littoraart@gmail.com
+Framila è uno strumento creativo per il pubblico generale. Le funzioni locali non richiedono account o l’identità di un bambino. Per richieste riguardanti un bambino, includi solo le informazioni necessarie.
+
+## 7. Modifiche
+
+Forniamo avviso delle modifiche e raccogliamo il consenso quando richiesto dalla legge applicabile.
