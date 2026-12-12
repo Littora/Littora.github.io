@@ -9,6 +9,23 @@ widgetflair_subpage: "whats-new"
 
 # Novità
 
+## Versione 1.2.0 — Nuovi widget, nuove idee
+
+**Trova il tuo widget preferito. Immagina il prossimo.**
+
+Esplora i nuovi design e raccontaci quale widget vorresti vedere sul tuo iPhone.
+
+### Miglioramenti della versione 1.2.0
+
+- **Più spazio al tuo stile.** Scopri i nuovi widget a tema festivo, i design ispirati agli anime e molto altro.
+- **Suggerisci un widget.** Ora puoi inviarci le tue idee in modo semplice e veloce direttamente dall’app.
+- **Una navigazione più semplice.** Abbiamo rivisto la scheda Esplora e altre schermate per aiutarti a trovare i design che ami.
+- **Ancora più cura nei dettagli.** Abbiamo perfezionato i widget esistenti per rendere più fluido l’uso quotidiano.
+- **Confronta a colpo d’occhio.** Nella schermata dell’abbonamento è più facile capire cosa puoi fare gratis e quali vantaggi offre in più Premium.
+- **Un po’ di tranquillità in più.** Abbiamo migliorato la verifica dell’età e corretto alcuni bug per rendere l’app più affidabile.
+
+Fai un po’ di spazio al tuo prossimo widget preferito.
+
 ## Versione 1.1.0 — Un tocco di stile in più
 
 **Più da scoprire. Più fluidità.**

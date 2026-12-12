@@ -9,6 +9,23 @@ permalink: /apps/widgetflair/whats-new/
 
 # What’s New
 
+## Version 1.2.0 — New widgets, fresh ideas
+
+**Find a favorite. Imagine the next one.**
+
+Explore new designs and tell us what widget you’d love to see on your iPhone.
+
+### What’s improved in 1.2.0
+
+- **More ways to show your style.** Discover new widgets with holiday themes, anime-inspired designs and more.
+- **Suggest a widget.** It’s now quick and easy to send us your ideas right from the app.
+- **Easier browsing.** We’ve refined the Explore tab and other screens to help you find designs you love.
+- **A little extra polish.** We’ve fine-tuned existing widgets for smoother everyday use.
+- **Compare at a glance.** The subscription screen makes it easier to see what’s free and what Premium adds.
+- **A little more peace of mind.** We’ve improved age checks and fixed a few bugs to make the app more reliable.
+
+Make a little room for your next favorite.
+
 ## Version 1.1.0 — A little more flair
 
 **More to explore. Smoother to use.**
