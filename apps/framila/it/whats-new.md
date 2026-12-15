@@ -11,6 +11,23 @@ app_subpage: "whats-new"
 {% include app-i18n/locale.html %}
 
 # Che cosa è nuovo
+
+## Versione 1.1.0 — Più modi per incorniciare e condividere le tue foto
+
+**Una cornice per il momento. Un ricordo da condividere.**
+
+Che tu voglia esporre una foto o fare un regalo a una persona speciale, con Framila ora è più facile dare forma alla tua idea.
+
+### In questo aggiornamento
+
+- **Trova la cornice giusta.** Scopri nuovi stili e apprezza meglio i dettagli di ogni cornice. Ora tutti possono vedere in anteprima la propria foto in tutte le cornici.
+- **Fai un regalo personale.** Ora puoi esportare la tua creazione come biglietto o video.
+- **Lasciati ispirare dall’occasione.** Nuovi punti di partenza ti aiutano a scegliere cosa creare in base all’occasione.
+- **Prendi subito confidenza con Framila.** Una presentazione rinnovata e suggerimenti più chiari ti guidano mentre crei.
+- **Goditi un’esperienza più fluida.** Abbiamo perfezionato il design e corretto alcuni errori.
+
+Prova una nuova cornice con una foto che ami.
+
 ## Versione 1.0.0 Hoppenstedt Presentazione Framila
 
 **Una foto che vale la pena conservare. Una storia che vale la pena raccontare.**

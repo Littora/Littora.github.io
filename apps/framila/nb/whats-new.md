@@ -11,6 +11,23 @@ app_subpage: "whats-new"
 {% include app-i18n/locale.html %}
 
 # Hva er nytt
+
+## Versjon 1.1.0 — Flere måter å ramme inn og dele bildene dine på
+
+**En ramme for øyeblikket. Et minne å dele.**
+
+Enten du vil sette frem et bilde eller gi en gave til noen du er glad i, er det nå enklere å gjøre ideen din til virkelighet med Framila.
+
+### I denne oppdateringen
+
+- **Finn den rette rammen.** Utforsk nye stiler og se detaljene i hver ramme tydeligere. Nå kan alle forhåndsvise sitt eget bilde i alle rammene.
+- **Gi en personlig gave.** Nå kan du eksportere det du har laget, som et kort eller en video.
+- **Ta utgangspunkt i anledningen.** Nye måter å komme i gang på gjør det lettere å velge hva du vil lage til ulike anledninger.
+- **Bli raskere kjent med Framila.** En oppdatert introduksjon og tydeligere tips hjelper deg underveis.
+- **Få bedre flyt når du skaper.** Vi har finpusset designet og rettet noen feil.
+
+Prøv en ny ramme på et bilde du er glad i.
+
 ## Versjon 1.0.0 — Vi introduserer Framila
 
 **Et bilde verdt å beholde. En historie verdt å fortelle.**
