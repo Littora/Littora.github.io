@@ -2,7 +2,7 @@
 layout: framila
 lang: en-US
 title: "Framila — Some moments deserve a frame."
-description: "Turn meaningful photos into beautifully framed keepsakes, with stories and handwriting on the back. Create offline on iPhone. Three free frame styles."
+description: "Frame a favorite photo on iPhone and add a handwritten note on the back. Create offline and share a card, a short video, or a print without a watermark."
 permalink: /apps/framila/
 image:
   path: /assets/framila/framila-social.png

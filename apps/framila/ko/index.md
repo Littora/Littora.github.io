@@ -1,10 +1,10 @@
 ---
 layout: "framila"
 lang: "ko-KR"
-title: "Framila — 어떤 순간에는 프레임이 필요합니다."
-description: "의미 있는 사진을 뒷면에 스토리와 손글씨로 담아 아름다운 액자에 담긴 기념품으로 바꿔보세요. iPhone에서 오프라인으로 생성하세요. 세 가지 무료 프레임 스타일."
+title: "Framila — 소중한 순간에 어울리는 액자를."
+description: "iPhone에서 좋아하는 사진에 액자를 고르고 뒷면에 손글씨를 남겨 보세요. 인터넷 연결 없이 만들고 워터마크 없는 카드나 영상, 인쇄물로 선물할 수 있어요."
 permalink: "/apps/framila/ko/"
-image: {"path": "/assets/framila/framila-social.png", "width": 1200, "height": 630, "alt": "Framila — 어떤 순간에는 프레임이 필요합니다"}
+image: {"path": "/assets/framila/framila-social.png", "width": 1200, "height": 630, "alt": "Framila — 소중한 순간에 어울리는 액자를"}
 framila_home: true
 ---
 
