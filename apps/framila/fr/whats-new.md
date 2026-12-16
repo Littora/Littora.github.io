@@ -11,6 +11,23 @@ app_subpage: "whats-new"
 {% include app-i18n/locale.html %}
 
 # Quoi de neuf
+
+## Version 1.1.0 — Plus de façons d’encadrer et de partager vos photos
+
+**Un cadre pour l’instant. Un souvenir à partager.**
+
+Que vous souhaitiez exposer une photo ou offrir un cadeau à un être cher, Framila vous aide à donner vie à votre idée plus facilement.
+
+### Dans cette mise à jour
+
+- **Trouvez le bon cadre.** Découvrez de nouveaux styles et appréciez mieux les détails de chaque cadre. Tout le monde peut désormais voir un aperçu de sa photo dans chacun des cadres.
+- **Offrez un cadeau personnel.** Vous pouvez désormais exporter votre création sous forme de carte ou de vidéo.
+- **Laissez-vous inspirer par l’occasion.** De nouveaux points de départ vous aident à choisir quoi créer selon l’occasion.
+- **Familiarisez-vous plus vite avec Framila.** Une présentation revue et des conseils plus clairs vous guident tout au long de la création.
+- **Profitez d’une expérience plus fluide.** Nous avons peaufiné le design et corrigé quelques problèmes.
+
+Essayez un nouveau cadre avec une photo que vous aimez.
+
 ## Version 1.0.0 — Présentation de Framila
 
 **Une photo à conserver. Une histoire qui vaut la peine d'être racontée.**

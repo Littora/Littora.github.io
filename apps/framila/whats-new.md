@@ -13,6 +13,23 @@ image:
 ---
 
 # What’s New
+
+## Version 1.1.0 — More ways to frame and share your photos
+
+**A frame for the moment. A keepsake to share.**
+
+From a photo you’d love to display to a gift for someone special, Framila now makes it easier to bring your idea to life.
+
+### In this update
+
+- **Find the right frame.** Explore new styles and see each frame more clearly. Everyone can now preview how their photo looks in every frame.
+- **Share a personal gift.** You can now export your artwork as a card or a video.
+- **Start with the occasion.** New starting points help you choose what to create based on the occasion.
+- **Get to know Framila faster.** A refreshed introduction and clearer tips guide you as you create.
+- **Enjoy a smoother experience.** We’ve refined the design and fixed a few bugs.
+
+Try a new frame on a photo you love.
+
 ## Version 1.0.0 — Introducing Framila
 
 **A photo worth keeping. A story worth telling.**

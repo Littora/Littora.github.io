@@ -11,6 +11,23 @@ app_subpage: "whats-new"
 {% include app-i18n/locale.html %}
 
 # Was ist neu?
+
+## Version 1.1.0 — Mehr Möglichkeiten, deine Fotos zu rahmen und zu teilen
+
+**Ein Rahmen für den Moment. Eine Erinnerung zum Teilen.**
+
+Ob du ein Foto aufstellen oder einem lieben Menschen etwas schenken möchtest, mit Framila kannst du deine Idee jetzt leichter umsetzen.
+
+### In diesem Update
+
+- **Finde den passenden Rahmen.** Entdecke neue Stile und sieh dir die Details der Rahmen noch genauer an. Die Vorschau steht jetzt allen zur Verfügung und zeigt das eigene Foto in jedem Rahmen.
+- **Verschenke etwas Persönliches.** Du kannst dein Werk jetzt als Karte oder Video exportieren.
+- **Lass dich vom Anlass inspirieren.** Neue Einstiegsmöglichkeiten helfen dir, je nach Anlass zu entscheiden, was du gestalten möchtest.
+- **Lerne Framila schneller kennen.** Eine überarbeitete Einführung und klarere Tipps begleiten dich beim Gestalten.
+- **Geniesse einen flüssigeren Ablauf.** Wir haben das Design verfeinert und einige Fehler behoben.
+
+Probiere einen neuen Rahmen mit einem deiner Lieblingsfotos aus.
+
 ## Version 1.0.0 – Wir stellen vor: Framila
 
 **Ein Foto, das es wert ist, aufbewahrt zu werden. Eine Geschichte, die es wert ist, erzählt zu werden.**
