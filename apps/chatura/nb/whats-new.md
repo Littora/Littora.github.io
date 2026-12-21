@@ -8,6 +8,17 @@ whats_new_heading: "Hva er nytt"
 permalink: /apps/chatura/nb/whats-new/
 ---
 
+## Versjon 1.4.2 — Bli bedre kjent med KI-vennene og utforsk Premium
+
+Denne oppdateringen gjør det enklere å sammenligne KI-vennene i Chatura og se hva som følger med Premium.
+
+### Forbedringer i versjon 1.4.2
+
+- **Sammenlign KI-venner**: Med den nye funksjonen kan du sammenligne flere KI-venner samtidig og raskt få et inntrykk av hva som gjør hver av dem unik.
+- **Bedre oversikt over Premium-fordelene**: Vi har gitt abonnementssiden et nytt design som gjør det tydeligere hva du får med Premium.
+
+Takk for at du er her — vi fortsetter å finpusse Chatura med omtanke, slik at du lettere kan finne det som passer for deg.
+
 ## Versjon 1.4.1 — En mer stabil opplevelse, litt mer å utforske
 
 Denne oppdateringen retter feil for mer pålitelig bruk i hverdagen og gir deg litt mer å utforske med nye appanbefalinger.

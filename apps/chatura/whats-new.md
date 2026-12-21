@@ -8,6 +8,17 @@ whats_new_heading: "What’s New"
 permalink: /apps/chatura/whats-new/
 ---
 
+## Version 1.4.2 — Get to know your companions and explore Premium
+
+This update makes it easier to compare Chatura’s AI companions and see what Premium includes.
+
+### What’s improved in 1.4.2
+
+- **Compare companions**: use this new feature to compare several companions at once and quickly get a feel for what makes each one different.
+- **Premium benefits at a glance**: we redesigned the subscription screen so you can see more clearly what you get with Premium.
+
+Thank you for being here — we’re continuing to refine Chatura with care so you can find what feels right for you.
+
 ## Version 1.4.1 — A steadier experience, a little more to explore
 
 This update brings fixes for more reliable everyday use, plus a little more to explore with new app recommendations.
