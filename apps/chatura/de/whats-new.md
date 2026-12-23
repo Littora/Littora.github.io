@@ -8,6 +8,17 @@ whats_new_heading: "Neuigkeiten"
 permalink: /apps/chatura/de/whats-new/
 ---
 
+## Version 1.4.2 — Lerne die KI-Freunde kennen und entdecke Premium
+
+Mit diesem Update kannst du die KI-Freunde in Chatura leichter vergleichen und siehst besser, was Premium bietet.
+
+### Verbesserungen in Version 1.4.2
+
+- **KI-Freunde vergleichen**: Mit der neuen Funktion kannst du mehrere KI-Freunde auf einmal vergleichen und schnell erkennen, was jeden von ihnen ausmacht.
+- **Premium-Vorteile auf einen Blick**: Wir haben die Abo-Seite neu gestaltet, damit du klarer siehst, welche Vorteile dir Premium bietet.
+
+Danke, dass du hier bist — wir verfeinern Chatura weiterhin mit Sorgfalt, damit du leichter findest, was zu dir passt.
+
 ## Version 1.4.1 — Ein stabileres Erlebnis, mehr zum Entdecken
 
 Dieses Update bringt Fehlerbehebungen für eine zuverlässigere Nutzung im Alltag und neue App-Empfehlungen, die zum Stöbern einladen.
