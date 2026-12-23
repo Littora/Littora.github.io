@@ -9,6 +9,19 @@ permalink: /apps/widgetflair/whats-new/
 
 # What’s New
 
+## Version 1.2.1 — A first look at your Home Screen
+
+**See it first. Make it yours.**
+
+Get a feel for how a widget will look on your iPhone before you add it.
+
+### What’s improved in 1.2.1
+
+- **New Home Screen Preview.** See your widget as part of a Home Screen layout.
+- **Smoother everyday use.** We’ve fine-tuned select widgets to make them easier to use.
+
+Find the look that feels like you.
+
 ## Version 1.2.0 — New widgets, fresh ideas
 
 **Find a favorite. Imagine the next one.**

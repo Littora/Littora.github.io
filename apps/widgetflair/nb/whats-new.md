@@ -9,6 +9,19 @@ widgetflair_subpage: "whats-new"
 
 # Nyheter
 
+## Versjon 1.2.1 — En sniktitt på Hjem-skjermen
+
+**Ta en titt. Sett ditt eget preg.**
+
+Se hvordan en widget vil se ut på iPhonen din før du legger den til.
+
+### Forbedringer i versjon 1.2.1
+
+- **Ny forhåndsvisning av Hjem-skjermen.** Se hvordan widgeten passer inn i oppsettet på Hjem-skjermen.
+- **Smidigere i hverdagen.** Vi har finpusset enkelte widgeter for å gjøre dem enklere å bruke.
+
+Finn en stil som passer deg.
+
 ## Versjon 1.2.0 — Nye widgeter, nye ideer
 
 **Finn en favoritt. Se for deg den neste.**

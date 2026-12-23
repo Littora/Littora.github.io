@@ -9,6 +9,19 @@ widgetflair_subpage: "whats-new"
 
 # Nouveautés
 
+## Version 1.2.1 — Un aperçu de votre écran d’accueil
+
+**Jetez un coup d’œil. Ajoutez votre touche.**
+
+Voyez à quoi ressemblera un widget sur votre iPhone avant de l’ajouter.
+
+### Améliorations de la version 1.2.1
+
+- **Nouvel aperçu de l’écran d’accueil.** Voyez comment votre widget s’intègre à l’ensemble de l’écran d’accueil.
+- **Plus de fluidité au quotidien.** Nous avons peaufiné certains widgets pour les rendre plus faciles à utiliser.
+
+Trouvez le style qui vous ressemble.
+
 ## Version 1.2.0 — De nouveaux widgets, de nouvelles idées
 
 **Trouvez votre widget préféré. Imaginez le prochain.**

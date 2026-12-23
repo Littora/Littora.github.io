@@ -9,6 +9,19 @@ widgetflair_subpage: "whats-new"
 
 # Novità
 
+## Versione 1.2.1 — Un primo sguardo alla schermata Home
+
+**Dai un’occhiata. Aggiungi il tuo tocco.**
+
+Scopri come apparirà un widget sul tuo iPhone prima di aggiungerlo.
+
+### Miglioramenti della versione 1.2.1
+
+- **Nuova anteprima della schermata Home.** Guarda come si inserisce il tuo widget nel layout della schermata Home.
+- **Più fluidità ogni giorno.** Abbiamo perfezionato alcuni widget per renderli più semplici da usare.
+
+Trova lo stile che ti rispecchia.
+
 ## Versione 1.2.0 — Nuovi widget, nuove idee
 
 **Trova il tuo widget preferito. Immagina il prossimo.**
